@@ -17,18 +17,20 @@ Static home portal for Gicowd, with a lightweight Chess section.
 1. Open **Settings → Pages** in this repository.
 2. Under **Build and deployment**, choose **Deploy from a branch**.
 3. Select branch `main` and folder `/ (root)`, then Save.
-4. GitHub will publish this project at `https://misterkvadrat.github.io/gicowd-home/`.
+4. In the Pages custom-domain field, enter `gicowd.cyou` and save.
+5. At the domain DNS provider, point the apex domain to GitHub Pages using the A records listed in GitHub's current documentation. Keep any existing MX and mail-related TXT records.
+6. Wait for DNS verification and then enable **Enforce HTTPS** in Pages.
 
-The custom domain `gicowd.cyou` is intentionally not configured here. It has existing VPS/mail infrastructure. Do not add a CNAME or change DNS as part of this deployment. The project URL above can be tested independently first.
+The repository includes a `CNAME` file for `gicowd.cyou`. DNS is managed separately at the domain provider; no VPS or mail-server settings are changed by this repository.
+
+GitHub Pages project URL (useful for testing before DNS propagates): `https://misterkvadrat.github.io/gicowd-home/`.
 
 ## Routes
 
-- `/gicowd-home/` — Gicowd home (GitHub Pages project URL)
-- `/gicowd-home/chess/` — Chess hub
-- `/gicowd-home/chess/puzzle/` — Daily Puzzle
-- `/gicowd-home/chess/tv/` — Lichess TV embed
-
-When the root domain is intentionally moved to GitHub Pages later, the same relative routes work as `/`, `/chess/`, `/chess/puzzle/` and `/chess/tv/`.
+- `/` — Gicowd home
+- `/chess/` — Chess hub
+- `/chess/puzzle/` — Daily Puzzle
+- `/chess/tv/` — Lichess TV embed
 
 ## Puzzle data
 
