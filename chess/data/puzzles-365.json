@@ -1,0 +1,6221 @@
+{
+  "name": "Gicowd Casual Chess Puzzles",
+  "version": "1.0.1",
+  "count": 365,
+  "license": "CC0-1.0",
+  "generatedAt": "2026-11-29",
+  "provenance": "Original synthetic endgame positions generated for Gicowd. No Lichess or Chess.com puzzle records or APIs were used.",
+  "description": "A year of casual mate-in-one puzzles. Each position is a synthetic endgame with kings and a small attacking force; every puzzle has exactly one legal mating move.",
+  "format": {
+    "fen": "FEN of the position with the solver to move",
+    "solutionUci": "The single correct move in UCI notation",
+    "solutionSan": "The single correct move in SAN notation"
+  },
+  "puzzles": [
+    {
+      "id": "gicowd-0001",
+      "day": 1,
+      "fen": "8/8/8/2Q5/8/5K2/8/4k3 w - - 0 1",
+      "sideToMove": "white",
+      "goal": "mate_in_1",
+      "solutionUci": [
+        "c5c1"
+      ],
+      "solutionSan": [
+        "Qc1#"
+      ],
+      "theme": "mate-in-one",
+      "material": "Q",
+      "attackingPiece": "queen",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gicowd-0002",
+      "day": 2,
+      "fen": "8/8/8/K1k5/8/8/5q2/8 b - - 0 1",
+      "sideToMove": "black",
+      "goal": "mate_in_1",
+      "solutionUci": [
+        "f2a2"
+      ],
+      "solutionSan": [
+        "Qa2#"
+      ],
+      "theme": "mate-in-one",
+      "material": "Q",
+      "attackingPiece": "queen",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gicowd-0003",
+      "day": 3,
+      "fen": "7k/8/3Q4/8/1K2B3/8/8/8 w - - 0 1",
+      "sideToMove": "white",
+      "goal": "mate_in_1",
+      "solutionUci": [
+        "d6f8"
+      ],
+      "solutionSan": [
+        "Qf8#"
+      ],
+      "theme": "mate-in-one",
+      "material": "QB",
+      "attackingPiece": "queen",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gicowd-0004",
+      "day": 4,
+      "fen": "4K3/8/1q2k3/8/8/8/8/8 b - - 0 1",
+      "sideToMove": "black",
+      "goal": "mate_in_1",
+      "solutionUci": [
+        "b6b8"
+      ],
+      "solutionSan": [
+        "Qb8#"
+      ],
+      "theme": "mate-in-one",
+      "material": "Q",
+      "attackingPiece": "queen",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gicowd-0005",
+      "day": 5,
+      "fen": "8/8/8/3R4/8/5K1k/8/8 w - - 0 1",
+      "sideToMove": "white",
+      "goal": "mate_in_1",
+      "solutionUci": [
+        "d5h5"
+      ],
+      "solutionSan": [
+        "Rh5#"
+      ],
+      "theme": "mate-in-one",
+      "material": "R",
+      "attackingPiece": "rook",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gicowd-0006",
+      "day": 6,
+      "fen": "8/8/q7/8/8/5n2/8/5k1K b - - 0 1",
+      "sideToMove": "black",
+      "goal": "mate_in_1",
+      "solutionUci": [
+        "a6h6"
+      ],
+      "solutionSan": [
+        "Qh6#"
+      ],
+      "theme": "mate-in-one",
+      "material": "QN",
+      "attackingPiece": "queen",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gicowd-0007",
+      "day": 7,
+      "fen": "8/2Q5/8/5K2/8/7k/7B/8 w - - 0 1",
+      "sideToMove": "white",
+      "goal": "mate_in_1",
+      "solutionUci": [
+        "c7g3"
+      ],
+      "solutionSan": [
+        "Qg3#"
+      ],
+      "theme": "mate-in-one",
+      "material": "QB",
+      "attackingPiece": "queen",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gicowd-0008",
+      "day": 8,
+      "fen": "8/K1k5/8/2r5/8/8/8/8 b - - 0 1",
+      "sideToMove": "black",
+      "goal": "mate_in_1",
+      "solutionUci": [
+        "c5a5"
+      ],
+      "solutionSan": [
+        "Ra5#"
+      ],
+      "theme": "mate-in-one",
+      "material": "R",
+      "attackingPiece": "rook",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gicowd-0009",
+      "day": 9,
+      "fen": "2K5/k7/8/5Q2/8/8/8/8 w - - 0 1",
+      "sideToMove": "white",
+      "goal": "mate_in_1",
+      "solutionUci": [
+        "f5a5"
+      ],
+      "solutionSan": [
+        "Qa5#"
+      ],
+      "theme": "mate-in-one",
+      "material": "Q",
+      "attackingPiece": "queen",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gicowd-0010",
+      "day": 10,
+      "fen": "6r1/5k2/7K/8/8/8/q7/8 b - - 0 1",
+      "sideToMove": "black",
+      "goal": "mate_in_1",
+      "solutionUci": [
+        "a2h2"
+      ],
+      "solutionSan": [
+        "Qh2#"
+      ],
+      "theme": "mate-in-one",
+      "material": "QR",
+      "attackingPiece": "queen",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gicowd-0011",
+      "day": 11,
+      "fen": "4NQ2/7k/8/8/8/8/8/3K4 w - - 0 1",
+      "sideToMove": "white",
+      "goal": "mate_in_1",
+      "solutionUci": [
+        "f8g7"
+      ],
+      "solutionSan": [
+        "Qg7#"
+      ],
+      "theme": "mate-in-one",
+      "material": "QN",
+      "attackingPiece": "queen",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gicowd-0012",
+      "day": 12,
+      "fen": "5r2/8/8/8/8/8/8/5k1K b - - 0 1",
+      "sideToMove": "black",
+      "goal": "mate_in_1",
+      "solutionUci": [
+        "f8h8"
+      ],
+      "solutionSan": [
+        "Rh8#"
+      ],
+      "theme": "mate-in-one",
+      "material": "R",
+      "attackingPiece": "rook",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gicowd-0013",
+      "day": 13,
+      "fen": "5k2/8/5K2/8/8/3Q4/6R1/8 w - - 0 1",
+      "sideToMove": "white",
+      "goal": "mate_in_1",
+      "solutionUci": [
+        "d3d8"
+      ],
+      "solutionSan": [
+        "Qd8#"
+      ],
+      "theme": "mate-in-one",
+      "material": "QR",
+      "attackingPiece": "queen",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gicowd-0014",
+      "day": 14,
+      "fen": "6K1/r7/8/8/2k5/8/3q4/8 b - - 0 1",
+      "sideToMove": "black",
+      "goal": "mate_in_1",
+      "solutionUci": [
+        "d2d8"
+      ],
+      "solutionSan": [
+        "Qd8#"
+      ],
+      "theme": "mate-in-one",
+      "material": "QR",
+      "attackingPiece": "queen",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gicowd-0015",
+      "day": 15,
+      "fen": "k7/8/1K6/8/8/8/4R3/8 w - - 0 1",
+      "sideToMove": "white",
+      "goal": "mate_in_1",
+      "solutionUci": [
+        "e2e8"
+      ],
+      "solutionSan": [
+        "Re8#"
+      ],
+      "theme": "mate-in-one",
+      "material": "R",
+      "attackingPiece": "rook",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gicowd-0016",
+      "day": 16,
+      "fen": "1r6/8/8/5k1K/8/8/8/8 b - - 0 1",
+      "sideToMove": "black",
+      "goal": "mate_in_1",
+      "solutionUci": [
+        "b8h8"
+      ],
+      "solutionSan": [
+        "Rh8#"
+      ],
+      "theme": "mate-in-one",
+      "material": "R",
+      "attackingPiece": "rook",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gicowd-0017",
+      "day": 17,
+      "fen": "8/8/1Q6/5N2/8/1K6/8/k7 w - - 0 1",
+      "sideToMove": "white",
+      "goal": "mate_in_1",
+      "solutionUci": [
+        "b6g1"
+      ],
+      "solutionSan": [
+        "Qg1#"
+      ],
+      "theme": "mate-in-one",
+      "material": "QN",
+      "attackingPiece": "queen",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gicowd-0018",
+      "day": 18,
+      "fen": "4K3/2kr4/8/8/8/8/8/r7 b - - 0 1",
+      "sideToMove": "black",
+      "goal": "mate_in_1",
+      "solutionUci": [
+        "a1a8"
+      ],
+      "solutionSan": [
+        "Ra8#"
+      ],
+      "theme": "mate-in-one",
+      "material": "RR",
+      "attackingPiece": "rook",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gicowd-0019",
+      "day": 19,
+      "fen": "k7/8/8/8/6K1/8/5Q2/1R6 w - - 0 1",
+      "sideToMove": "white",
+      "goal": "mate_in_1",
+      "solutionUci": [
+        "f2a2"
+      ],
+      "solutionSan": [
+        "Qa2#"
+      ],
+      "theme": "mate-in-one",
+      "material": "QR",
+      "attackingPiece": "queen",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gicowd-0020",
+      "day": 20,
+      "fen": "2q5/8/8/8/8/1k6/8/K7 b - - 0 1",
+      "sideToMove": "black",
+      "goal": "mate_in_1",
+      "solutionUci": [
+        "c8c1"
+      ],
+      "solutionSan": [
+        "Qc1#"
+      ],
+      "theme": "mate-in-one",
+      "material": "Q",
+      "attackingPiece": "queen",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gicowd-0021",
+      "day": 21,
+      "fen": "8/8/2R5/8/8/k1K5/8/8 w - - 0 1",
+      "sideToMove": "white",
+      "goal": "mate_in_1",
+      "solutionUci": [
+        "c6a6"
+      ],
+      "solutionSan": [
+        "Ra6#"
+      ],
+      "theme": "mate-in-one",
+      "material": "R",
+      "attackingPiece": "rook",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gicowd-0022",
+      "day": 22,
+      "fen": "8/8/5r2/8/8/7k/8/7K b - - 0 1",
+      "sideToMove": "black",
+      "goal": "mate_in_1",
+      "solutionUci": [
+        "f6f1"
+      ],
+      "solutionSan": [
+        "Rf1#"
+      ],
+      "theme": "mate-in-one",
+      "material": "R",
+      "attackingPiece": "rook",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gicowd-0023",
+      "day": 23,
+      "fen": "8/7k/8/8/6Q1/3K4/2R5/8 w - - 0 1",
+      "sideToMove": "white",
+      "goal": "mate_in_1",
+      "solutionUci": [
+        "c2h2"
+      ],
+      "solutionSan": [
+        "Rh2#"
+      ],
+      "theme": "mate-in-one",
+      "material": "QR",
+      "attackingPiece": "rook",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gicowd-0024",
+      "day": 24,
+      "fen": "3K4/8/2k5/8/5q2/8/8/6r1 b - - 0 1",
+      "sideToMove": "black",
+      "goal": "mate_in_1",
+      "solutionUci": [
+        "f4f8"
+      ],
+      "solutionSan": [
+        "Qf8#"
+      ],
+      "theme": "mate-in-one",
+      "material": "QR",
+      "attackingPiece": "queen",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gicowd-0025",
+      "day": 25,
+      "fen": "8/R7/8/8/8/7K/8/7k w - - 0 1",
+      "sideToMove": "white",
+      "goal": "mate_in_1",
+      "solutionUci": [
+        "a7a1"
+      ],
+      "solutionSan": [
+        "Ra1#"
+      ],
+      "theme": "mate-in-one",
+      "material": "R",
+      "attackingPiece": "rook",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gicowd-0026",
+      "day": 26,
+      "fen": "3n4/K7/4k3/8/8/8/8/1q6 b - - 0 1",
+      "sideToMove": "black",
+      "goal": "mate_in_1",
+      "solutionUci": [
+        "b1b7"
+      ],
+      "solutionSan": [
+        "Qb7#"
+      ],
+      "theme": "mate-in-one",
+      "material": "QN",
+      "attackingPiece": "queen",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gicowd-0027",
+      "day": 27,
+      "fen": "5k2/3Q4/4K3/8/8/8/8/8 w - - 0 1",
+      "sideToMove": "white",
+      "goal": "mate_in_1",
+      "solutionUci": [
+        "d7f7"
+      ],
+      "solutionSan": [
+        "Qf7#"
+      ],
+      "theme": "mate-in-one",
+      "material": "Q",
+      "attackingPiece": "queen",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gicowd-0028",
+      "day": 28,
+      "fen": "4r3/5K2/8/5k2/8/8/8/4q3 b - - 0 1",
+      "sideToMove": "black",
+      "goal": "mate_in_1",
+      "solutionUci": [
+        "e1e7"
+      ],
+      "solutionSan": [
+        "Qe7#"
+      ],
+      "theme": "mate-in-one",
+      "material": "QR",
+      "attackingPiece": "queen",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gicowd-0029",
+      "day": 29,
+      "fen": "5K1k/8/8/8/8/5R2/8/8 w - - 0 1",
+      "sideToMove": "white",
+      "goal": "mate_in_1",
+      "solutionUci": [
+        "f3h3"
+      ],
+      "solutionSan": [
+        "Rh3#"
+      ],
+      "theme": "mate-in-one",
+      "material": "R",
+      "attackingPiece": "rook",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gicowd-0030",
+      "day": 30,
+      "fen": "8/8/5q2/K1k5/8/8/8/8 b - - 0 1",
+      "sideToMove": "black",
+      "goal": "mate_in_1",
+      "solutionUci": [
+        "f6a1"
+      ],
+      "solutionSan": [
+        "Qa1#"
+      ],
+      "theme": "mate-in-one",
+      "material": "Q",
+      "attackingPiece": "queen",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gicowd-0031",
+      "day": 31,
+      "fen": "8/8/8/7k/8/6R1/8/2K1Q3 w - - 0 1",
+      "sideToMove": "white",
+      "goal": "mate_in_1",
+      "solutionUci": [
+        "e1h1"
+      ],
+      "solutionSan": [
+        "Qh1#"
+      ],
+      "theme": "mate-in-one",
+      "material": "QR",
+      "attackingPiece": "queen",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gicowd-0032",
+      "day": 32,
+      "fen": "8/8/8/8/5k1K/8/3q4/8 b - - 0 1",
+      "sideToMove": "black",
+      "goal": "mate_in_1",
+      "solutionUci": [
+        "d2h2"
+      ],
+      "solutionSan": [
+        "Qh2#"
+      ],
+      "theme": "mate-in-one",
+      "material": "Q",
+      "attackingPiece": "queen",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gicowd-0033",
+      "day": 33,
+      "fen": "8/6R1/8/8/8/k1K5/8/8 w - - 0 1",
+      "sideToMove": "white",
+      "goal": "mate_in_1",
+      "solutionUci": [
+        "g7a7"
+      ],
+      "solutionSan": [
+        "Ra7#"
+      ],
+      "theme": "mate-in-one",
+      "material": "R",
+      "attackingPiece": "rook",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gicowd-0034",
+      "day": 34,
+      "fen": "8/8/8/2q5/8/1k6/8/1K6 b - - 0 1",
+      "sideToMove": "black",
+      "goal": "mate_in_1",
+      "solutionUci": [
+        "c5g1"
+      ],
+      "solutionSan": [
+        "Qg1#"
+      ],
+      "theme": "mate-in-one",
+      "material": "Q",
+      "attackingPiece": "queen",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gicowd-0035",
+      "day": 35,
+      "fen": "8/6R1/8/4K3/8/R7/8/7k w - - 0 1",
+      "sideToMove": "white",
+      "goal": "mate_in_1",
+      "solutionUci": [
+        "a3h3"
+      ],
+      "solutionSan": [
+        "Rh3#"
+      ],
+      "theme": "mate-in-one",
+      "material": "RR",
+      "attackingPiece": "rook",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gicowd-0036",
+      "day": 36,
+      "fen": "8/8/7r/8/8/1k6/8/1K6 b - - 0 1",
+      "sideToMove": "black",
+      "goal": "mate_in_1",
+      "solutionUci": [
+        "h6h1"
+      ],
+      "solutionSan": [
+        "Rh1#"
+      ],
+      "theme": "mate-in-one",
+      "material": "R",
+      "attackingPiece": "rook",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gicowd-0037",
+      "day": 37,
+      "fen": "5k2/8/4K3/8/8/8/8/7Q w - - 0 1",
+      "sideToMove": "white",
+      "goal": "mate_in_1",
+      "solutionUci": [
+        "h1h8"
+      ],
+      "solutionSan": [
+        "Qh8#"
+      ],
+      "theme": "mate-in-one",
+      "material": "Q",
+      "attackingPiece": "queen",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gicowd-0038",
+      "day": 38,
+      "fen": "8/8/8/K1k5/4q3/8/8/8 b - - 0 1",
+      "sideToMove": "black",
+      "goal": "mate_in_1",
+      "solutionUci": [
+        "e4a8"
+      ],
+      "solutionSan": [
+        "Qa8#"
+      ],
+      "theme": "mate-in-one",
+      "material": "Q",
+      "attackingPiece": "queen",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gicowd-0039",
+      "day": 39,
+      "fen": "8/8/2Q5/8/5K2/7k/4N3/8 w - - 0 1",
+      "sideToMove": "white",
+      "goal": "mate_in_1",
+      "solutionUci": [
+        "c6h1"
+      ],
+      "solutionSan": [
+        "Qh1#"
+      ],
+      "theme": "mate-in-one",
+      "material": "QN",
+      "attackingPiece": "queen",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gicowd-0040",
+      "day": 40,
+      "fen": "3k4/8/7r/8/8/8/1q6/3K4 b - - 0 1",
+      "sideToMove": "black",
+      "goal": "mate_in_1",
+      "solutionUci": [
+        "h6h1"
+      ],
+      "solutionSan": [
+        "Rh1#"
+      ],
+      "theme": "mate-in-one",
+      "material": "QR",
+      "attackingPiece": "rook",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gicowd-0041",
+      "day": 41,
+      "fen": "6k1/8/6K1/8/8/8/7R/2R5 w - - 0 1",
+      "sideToMove": "white",
+      "goal": "mate_in_1",
+      "solutionUci": [
+        "c1c8"
+      ],
+      "solutionSan": [
+        "Rc8#"
+      ],
+      "theme": "mate-in-one",
+      "material": "RR",
+      "attackingPiece": "rook",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gicowd-0042",
+      "day": 42,
+      "fen": "8/1k6/8/8/8/8/q7/4n1K1 b - - 0 1",
+      "sideToMove": "black",
+      "goal": "mate_in_1",
+      "solutionUci": [
+        "a2g2"
+      ],
+      "solutionSan": [
+        "Qg2#"
+      ],
+      "theme": "mate-in-one",
+      "material": "QN",
+      "attackingPiece": "queen",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gicowd-0043",
+      "day": 43,
+      "fen": "k7/8/K7/4R3/8/8/8/8 w - - 0 1",
+      "sideToMove": "white",
+      "goal": "mate_in_1",
+      "solutionUci": [
+        "e5e8"
+      ],
+      "solutionSan": [
+        "Re8#"
+      ],
+      "theme": "mate-in-one",
+      "material": "R",
+      "attackingPiece": "rook",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gicowd-0044",
+      "day": 44,
+      "fen": "8/8/8/1k6/q7/3K4/8/2b5 b - - 0 1",
+      "sideToMove": "black",
+      "goal": "mate_in_1",
+      "solutionUci": [
+        "a4c4"
+      ],
+      "solutionSan": [
+        "Qc4#"
+      ],
+      "theme": "mate-in-one",
+      "material": "QB",
+      "attackingPiece": "queen",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gicowd-0045",
+      "day": 45,
+      "fen": "8/5R2/8/8/8/8/k1K5/8 w - - 0 1",
+      "sideToMove": "white",
+      "goal": "mate_in_1",
+      "solutionUci": [
+        "f7a7"
+      ],
+      "solutionSan": [
+        "Ra7#"
+      ],
+      "theme": "mate-in-one",
+      "material": "R",
+      "attackingPiece": "rook",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gicowd-0046",
+      "day": 46,
+      "fen": "1K6/5r2/8/4k3/3r4/8/8/8 b - - 0 1",
+      "sideToMove": "black",
+      "goal": "mate_in_1",
+      "solutionUci": [
+        "d4d8"
+      ],
+      "solutionSan": [
+        "Rd8#"
+      ],
+      "theme": "mate-in-one",
+      "material": "RR",
+      "attackingPiece": "rook",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gicowd-0047",
+      "day": 47,
+      "fen": "5B2/8/8/3K4/8/2k5/8/1Q6 w - - 0 1",
+      "sideToMove": "white",
+      "goal": "mate_in_1",
+      "solutionUci": [
+        "f8b4"
+      ],
+      "solutionSan": [
+        "Bb4#"
+      ],
+      "theme": "mate-in-one",
+      "material": "QB",
+      "attackingPiece": "bishop",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gicowd-0048",
+      "day": 48,
+      "fen": "1q6/8/8/8/8/7K/5k2/8 b - - 0 1",
+      "sideToMove": "black",
+      "goal": "mate_in_1",
+      "solutionUci": [
+        "b8g3"
+      ],
+      "solutionSan": [
+        "Qg3#"
+      ],
+      "theme": "mate-in-one",
+      "material": "Q",
+      "attackingPiece": "queen",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gicowd-0049",
+      "day": 49,
+      "fen": "7k/8/8/8/1K4Q1/8/8/4R3 w - - 0 1",
+      "sideToMove": "white",
+      "goal": "mate_in_1",
+      "solutionUci": [
+        "e1h1"
+      ],
+      "solutionSan": [
+        "Rh1#"
+      ],
+      "theme": "mate-in-one",
+      "material": "QR",
+      "attackingPiece": "rook",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gicowd-0050",
+      "day": 50,
+      "fen": "8/8/8/8/8/r3k3/8/4K3 b - - 0 1",
+      "sideToMove": "black",
+      "goal": "mate_in_1",
+      "solutionUci": [
+        "a3a1"
+      ],
+      "solutionSan": [
+        "Ra1#"
+      ],
+      "theme": "mate-in-one",
+      "material": "R",
+      "attackingPiece": "rook",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gicowd-0051",
+      "day": 51,
+      "fen": "8/8/8/2R5/8/K7/8/k7 w - - 0 1",
+      "sideToMove": "white",
+      "goal": "mate_in_1",
+      "solutionUci": [
+        "c5c1"
+      ],
+      "solutionSan": [
+        "Rc1#"
+      ],
+      "theme": "mate-in-one",
+      "material": "R",
+      "attackingPiece": "rook",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gicowd-0052",
+      "day": 52,
+      "fen": "6K1/8/6k1/8/1q6/8/8/8 b - - 0 1",
+      "sideToMove": "black",
+      "goal": "mate_in_1",
+      "solutionUci": [
+        "b4b8"
+      ],
+      "solutionSan": [
+        "Qb8#"
+      ],
+      "theme": "mate-in-one",
+      "material": "Q",
+      "attackingPiece": "queen",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gicowd-0053",
+      "day": 53,
+      "fen": "4k3/5R2/7Q/2K5/8/8/8/8 w - - 0 1",
+      "sideToMove": "white",
+      "goal": "mate_in_1",
+      "solutionUci": [
+        "h6f8"
+      ],
+      "solutionSan": [
+        "Qf8#"
+      ],
+      "theme": "mate-in-one",
+      "material": "QR",
+      "attackingPiece": "queen",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gicowd-0054",
+      "day": 54,
+      "fen": "2K5/8/2k5/8/8/8/4q3/8 b - - 0 1",
+      "sideToMove": "black",
+      "goal": "mate_in_1",
+      "solutionUci": [
+        "e2e8"
+      ],
+      "solutionSan": [
+        "Qe8#"
+      ],
+      "theme": "mate-in-one",
+      "material": "Q",
+      "attackingPiece": "queen",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gicowd-0055",
+      "day": 55,
+      "fen": "8/8/7K/Q7/8/8/1R6/5k2 w - - 0 1",
+      "sideToMove": "white",
+      "goal": "mate_in_1",
+      "solutionUci": [
+        "a5a1"
+      ],
+      "solutionSan": [
+        "Qa1#"
+      ],
+      "theme": "mate-in-one",
+      "material": "QR",
+      "attackingPiece": "queen",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gicowd-0056",
+      "day": 56,
+      "fen": "2k5/K7/8/6q1/8/8/8/8 b - - 0 1",
+      "sideToMove": "black",
+      "goal": "mate_in_1",
+      "solutionUci": [
+        "g5a5"
+      ],
+      "solutionSan": [
+        "Qa5#"
+      ],
+      "theme": "mate-in-one",
+      "material": "Q",
+      "attackingPiece": "queen",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gicowd-0057",
+      "day": 57,
+      "fen": "k3K3/5R2/4Q3/8/8/8/8/8 w - - 0 1",
+      "sideToMove": "white",
+      "goal": "mate_in_1",
+      "solutionUci": [
+        "e6c8"
+      ],
+      "solutionSan": [
+        "Qc8#"
+      ],
+      "theme": "mate-in-one",
+      "material": "QR",
+      "attackingPiece": "queen",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gicowd-0058",
+      "day": 58,
+      "fen": "8/8/1bq5/8/5k2/7K/8/8 b - - 0 1",
+      "sideToMove": "black",
+      "goal": "mate_in_1",
+      "solutionUci": [
+        "c6h1"
+      ],
+      "solutionSan": [
+        "Qh1#"
+      ],
+      "theme": "mate-in-one",
+      "material": "QB",
+      "attackingPiece": "queen",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gicowd-0059",
+      "day": 59,
+      "fen": "3k4/5Q2/8/4N3/8/8/2K5/8 w - - 0 1",
+      "sideToMove": "white",
+      "goal": "mate_in_1",
+      "solutionUci": [
+        "f7d7"
+      ],
+      "solutionSan": [
+        "Qd7#"
+      ],
+      "theme": "mate-in-one",
+      "material": "QN",
+      "attackingPiece": "queen",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gicowd-0060",
+      "day": 60,
+      "fen": "6K1/4r3/8/1r6/6k1/8/8/8 b - - 0 1",
+      "sideToMove": "black",
+      "goal": "mate_in_1",
+      "solutionUci": [
+        "b5b8"
+      ],
+      "solutionSan": [
+        "Rb8#"
+      ],
+      "theme": "mate-in-one",
+      "material": "RR",
+      "attackingPiece": "rook",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gicowd-0061",
+      "day": 61,
+      "fen": "6R1/1Q6/8/8/8/8/5K2/k7 w - - 0 1",
+      "sideToMove": "white",
+      "goal": "mate_in_1",
+      "solutionUci": [
+        "g8a8"
+      ],
+      "solutionSan": [
+        "Ra8#"
+      ],
+      "theme": "mate-in-one",
+      "material": "QR",
+      "attackingPiece": "rook",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gicowd-0062",
+      "day": 62,
+      "fen": "8/8/K1k5/8/8/8/4r3/8 b - - 0 1",
+      "sideToMove": "black",
+      "goal": "mate_in_1",
+      "solutionUci": [
+        "e2a2"
+      ],
+      "solutionSan": [
+        "Ra2#"
+      ],
+      "theme": "mate-in-one",
+      "material": "R",
+      "attackingPiece": "rook",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gicowd-0063",
+      "day": 63,
+      "fen": "5k2/6RK/8/8/3Q4/8/8/8 w - - 0 1",
+      "sideToMove": "white",
+      "goal": "mate_in_1",
+      "solutionUci": [
+        "d4d8"
+      ],
+      "solutionSan": [
+        "Qd8#"
+      ],
+      "theme": "mate-in-one",
+      "material": "QR",
+      "attackingPiece": "queen",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gicowd-0064",
+      "day": 64,
+      "fen": "8/8/8/8/K7/2kq4/8/8 b - - 0 1",
+      "sideToMove": "black",
+      "goal": "mate_in_1",
+      "solutionUci": [
+        "d3a6"
+      ],
+      "solutionSan": [
+        "Qa6#"
+      ],
+      "theme": "mate-in-one",
+      "material": "Q",
+      "attackingPiece": "queen",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gicowd-0065",
+      "day": 65,
+      "fen": "7k/8/6K1/5R2/8/8/8/8 w - - 0 1",
+      "sideToMove": "white",
+      "goal": "mate_in_1",
+      "solutionUci": [
+        "f5f8"
+      ],
+      "solutionSan": [
+        "Rf8#"
+      ],
+      "theme": "mate-in-one",
+      "material": "R",
+      "attackingPiece": "rook",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gicowd-0066",
+      "day": 66,
+      "fen": "8/8/8/3q1k1K/8/8/8/1b6 b - - 0 1",
+      "sideToMove": "black",
+      "goal": "mate_in_1",
+      "solutionUci": [
+        "d5h1"
+      ],
+      "solutionSan": [
+        "Qh1#"
+      ],
+      "theme": "mate-in-one",
+      "material": "QB",
+      "attackingPiece": "queen",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gicowd-0067",
+      "day": 67,
+      "fen": "5k2/2Q5/8/7R/8/3K4/8/8 w - - 0 1",
+      "sideToMove": "white",
+      "goal": "mate_in_1",
+      "solutionUci": [
+        "h5h8"
+      ],
+      "solutionSan": [
+        "Rh8#"
+      ],
+      "theme": "mate-in-one",
+      "material": "QR",
+      "attackingPiece": "rook",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gicowd-0068",
+      "day": 68,
+      "fen": "8/8/4n3/3k1K2/8/8/8/2q5 b - - 0 1",
+      "sideToMove": "black",
+      "goal": "mate_in_1",
+      "solutionUci": [
+        "c1g5"
+      ],
+      "solutionSan": [
+        "Qg5#"
+      ],
+      "theme": "mate-in-one",
+      "material": "QN",
+      "attackingPiece": "queen",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gicowd-0069",
+      "day": 69,
+      "fen": "8/1R6/8/k7/8/8/2Q5/K7 w - - 0 1",
+      "sideToMove": "white",
+      "goal": "mate_in_1",
+      "solutionUci": [
+        "c2a2"
+      ],
+      "solutionSan": [
+        "Qa2#"
+      ],
+      "theme": "mate-in-one",
+      "material": "QR",
+      "attackingPiece": "queen",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gicowd-0070",
+      "day": 70,
+      "fen": "8/k1q3r1/8/7K/8/8/8/8 b - - 0 1",
+      "sideToMove": "black",
+      "goal": "mate_in_1",
+      "solutionUci": [
+        "c7h2"
+      ],
+      "solutionSan": [
+        "Qh2#"
+      ],
+      "theme": "mate-in-one",
+      "material": "QR",
+      "attackingPiece": "queen",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gicowd-0071",
+      "day": 71,
+      "fen": "k1K5/8/8/8/8/8/8/7R w - - 0 1",
+      "sideToMove": "white",
+      "goal": "mate_in_1",
+      "solutionUci": [
+        "h1a1"
+      ],
+      "solutionSan": [
+        "Ra1#"
+      ],
+      "theme": "mate-in-one",
+      "material": "R",
+      "attackingPiece": "rook",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gicowd-0072",
+      "day": 72,
+      "fen": "8/K7/8/8/8/1r6/6rk/8 b - - 0 1",
+      "sideToMove": "black",
+      "goal": "mate_in_1",
+      "solutionUci": [
+        "g2a2"
+      ],
+      "solutionSan": [
+        "Ra2#"
+      ],
+      "theme": "mate-in-one",
+      "material": "RR",
+      "attackingPiece": "rook",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gicowd-0073",
+      "day": 73,
+      "fen": "8/k7/6K1/4R3/1Q6/8/8/8 w - - 0 1",
+      "sideToMove": "white",
+      "goal": "mate_in_1",
+      "solutionUci": [
+        "e5a5"
+      ],
+      "solutionSan": [
+        "Ra5#"
+      ],
+      "theme": "mate-in-one",
+      "material": "QR",
+      "attackingPiece": "rook",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gicowd-0074",
+      "day": 74,
+      "fen": "8/2k5/K7/8/7q/8/8/8 b - - 0 1",
+      "sideToMove": "black",
+      "goal": "mate_in_1",
+      "solutionUci": [
+        "h4a4"
+      ],
+      "solutionSan": [
+        "Qa4#"
+      ],
+      "theme": "mate-in-one",
+      "material": "Q",
+      "attackingPiece": "queen",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gicowd-0075",
+      "day": 75,
+      "fen": "8/8/8/8/8/2K3NQ/8/4k3 w - - 0 1",
+      "sideToMove": "white",
+      "goal": "mate_in_1",
+      "solutionUci": [
+        "h3f1"
+      ],
+      "solutionSan": [
+        "Qf1#"
+      ],
+      "theme": "mate-in-one",
+      "material": "QN",
+      "attackingPiece": "queen",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gicowd-0076",
+      "day": 76,
+      "fen": "8/8/8/8/8/2r5/k3r3/6K1 b - - 0 1",
+      "sideToMove": "black",
+      "goal": "mate_in_1",
+      "solutionUci": [
+        "c3c1"
+      ],
+      "solutionSan": [
+        "Rc1#"
+      ],
+      "theme": "mate-in-one",
+      "material": "RR",
+      "attackingPiece": "rook",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gicowd-0077",
+      "day": 77,
+      "fen": "4k3/7Q/8/8/8/8/1K6/2R5 w - - 0 1",
+      "sideToMove": "white",
+      "goal": "mate_in_1",
+      "solutionUci": [
+        "c1c8"
+      ],
+      "solutionSan": [
+        "Rc8#"
+      ],
+      "theme": "mate-in-one",
+      "material": "QR",
+      "attackingPiece": "rook",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gicowd-0078",
+      "day": 78,
+      "fen": "8/8/8/8/8/k7/5r2/K7 b - - 0 1",
+      "sideToMove": "black",
+      "goal": "mate_in_1",
+      "solutionUci": [
+        "f2f1"
+      ],
+      "solutionSan": [
+        "Rf1#"
+      ],
+      "theme": "mate-in-one",
+      "material": "R",
+      "attackingPiece": "rook",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gicowd-0079",
+      "day": 79,
+      "fen": "8/8/7Q/8/8/4K3/8/4k3 w - - 0 1",
+      "sideToMove": "white",
+      "goal": "mate_in_1",
+      "solutionUci": [
+        "h6h1"
+      ],
+      "solutionSan": [
+        "Qh1#"
+      ],
+      "theme": "mate-in-one",
+      "material": "Q",
+      "attackingPiece": "queen",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gicowd-0080",
+      "day": 80,
+      "fen": "8/2r5/8/8/8/4r3/5k1K/8 b - - 0 1",
+      "sideToMove": "black",
+      "goal": "mate_in_1",
+      "solutionUci": [
+        "c7h7"
+      ],
+      "solutionSan": [
+        "Rh7#"
+      ],
+      "theme": "mate-in-one",
+      "material": "RR",
+      "attackingPiece": "rook",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gicowd-0081",
+      "day": 81,
+      "fen": "8/8/4R3/8/8/7K/5Q2/2k5 w - - 0 1",
+      "sideToMove": "white",
+      "goal": "mate_in_1",
+      "solutionUci": [
+        "e6e1"
+      ],
+      "solutionSan": [
+        "Re1#"
+      ],
+      "theme": "mate-in-one",
+      "material": "QR",
+      "attackingPiece": "rook",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gicowd-0082",
+      "day": 82,
+      "fen": "8/b4q2/7K/8/8/8/8/5k2 b - - 0 1",
+      "sideToMove": "black",
+      "goal": "mate_in_1",
+      "solutionUci": [
+        "a7e3"
+      ],
+      "solutionSan": [
+        "Be3#"
+      ],
+      "theme": "mate-in-one",
+      "material": "QB",
+      "attackingPiece": "bishop",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gicowd-0083",
+      "day": 83,
+      "fen": "8/5K2/7k/8/8/8/2Q3N1/8 w - - 0 1",
+      "sideToMove": "white",
+      "goal": "mate_in_1",
+      "solutionUci": [
+        "c2g6"
+      ],
+      "solutionSan": [
+        "Qg6#"
+      ],
+      "theme": "mate-in-one",
+      "material": "QN",
+      "attackingPiece": "queen",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gicowd-0084",
+      "day": 84,
+      "fen": "7K/8/6r1/4r3/8/8/8/7k b - - 0 1",
+      "sideToMove": "black",
+      "goal": "mate_in_1",
+      "solutionUci": [
+        "e5h5"
+      ],
+      "solutionSan": [
+        "Rh5#"
+      ],
+      "theme": "mate-in-one",
+      "material": "RR",
+      "attackingPiece": "rook",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gicowd-0085",
+      "day": 85,
+      "fen": "8/8/8/8/8/8/R1KR4/6k1 w - - 0 1",
+      "sideToMove": "white",
+      "goal": "mate_in_1",
+      "solutionUci": [
+        "a2a1"
+      ],
+      "solutionSan": [
+        "Ra1#"
+      ],
+      "theme": "mate-in-one",
+      "material": "RR",
+      "attackingPiece": "rook",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gicowd-0086",
+      "day": 86,
+      "fen": "7K/8/7k/8/8/8/8/2r5 b - - 0 1",
+      "sideToMove": "black",
+      "goal": "mate_in_1",
+      "solutionUci": [
+        "c1c8"
+      ],
+      "solutionSan": [
+        "Rc8#"
+      ],
+      "theme": "mate-in-one",
+      "material": "R",
+      "attackingPiece": "rook",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gicowd-0087",
+      "day": 87,
+      "fen": "8/8/8/8/7k/5K2/6Q1/8 w - - 0 1",
+      "sideToMove": "white",
+      "goal": "mate_in_1",
+      "solutionUci": [
+        "g2g4"
+      ],
+      "solutionSan": [
+        "Qg4#"
+      ],
+      "theme": "mate-in-one",
+      "material": "Q",
+      "attackingPiece": "queen",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gicowd-0088",
+      "day": 88,
+      "fen": "4K3/7r/3k4/8/8/q7/8/8 b - - 0 1",
+      "sideToMove": "black",
+      "goal": "mate_in_1",
+      "solutionUci": [
+        "a3a8"
+      ],
+      "solutionSan": [
+        "Qa8#"
+      ],
+      "theme": "mate-in-one",
+      "material": "QR",
+      "attackingPiece": "queen",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gicowd-0089",
+      "day": 89,
+      "fen": "8/8/Q7/8/5K1k/8/8/8 w - - 0 1",
+      "sideToMove": "white",
+      "goal": "mate_in_1",
+      "solutionUci": [
+        "a6h6"
+      ],
+      "solutionSan": [
+        "Qh6#"
+      ],
+      "theme": "mate-in-one",
+      "material": "Q",
+      "attackingPiece": "queen",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gicowd-0090",
+      "day": 90,
+      "fen": "8/8/5q2/8/2n5/3k4/K7/8 b - - 0 1",
+      "sideToMove": "black",
+      "goal": "mate_in_1",
+      "solutionUci": [
+        "f6b2"
+      ],
+      "solutionSan": [
+        "Qb2#"
+      ],
+      "theme": "mate-in-one",
+      "material": "QN",
+      "attackingPiece": "queen",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gicowd-0091",
+      "day": 91,
+      "fen": "8/2K1k3/8/6N1/8/1Q6/8/8 w - - 0 1",
+      "sideToMove": "white",
+      "goal": "mate_in_1",
+      "solutionUci": [
+        "b3f7"
+      ],
+      "solutionSan": [
+        "Qf7#"
+      ],
+      "theme": "mate-in-one",
+      "material": "QN",
+      "attackingPiece": "queen",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gicowd-0092",
+      "day": 92,
+      "fen": "8/8/8/8/8/5k2/3q4/7K b - - 0 1",
+      "sideToMove": "black",
+      "goal": "mate_in_1",
+      "solutionUci": [
+        "d2g2"
+      ],
+      "solutionSan": [
+        "Qg2#"
+      ],
+      "theme": "mate-in-one",
+      "material": "Q",
+      "attackingPiece": "queen",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gicowd-0093",
+      "day": 93,
+      "fen": "8/8/8/8/5K1k/8/8/5Q2 w - - 0 1",
+      "sideToMove": "white",
+      "goal": "mate_in_1",
+      "solutionUci": [
+        "f1h1"
+      ],
+      "solutionSan": [
+        "Qh1#"
+      ],
+      "theme": "mate-in-one",
+      "material": "Q",
+      "attackingPiece": "queen",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gicowd-0094",
+      "day": 94,
+      "fen": "8/4r3/8/8/8/2k5/K7/6r1 b - - 0 1",
+      "sideToMove": "black",
+      "goal": "mate_in_1",
+      "solutionUci": [
+        "e7a7"
+      ],
+      "solutionSan": [
+        "Ra7#"
+      ],
+      "theme": "mate-in-one",
+      "material": "RR",
+      "attackingPiece": "rook",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gicowd-0095",
+      "day": 95,
+      "fen": "8/8/8/4Q3/8/5K2/8/5k2 w - - 0 1",
+      "sideToMove": "white",
+      "goal": "mate_in_1",
+      "solutionUci": [
+        "e5a1"
+      ],
+      "solutionSan": [
+        "Qa1#"
+      ],
+      "theme": "mate-in-one",
+      "material": "Q",
+      "attackingPiece": "queen",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gicowd-0096",
+      "day": 96,
+      "fen": "8/2r5/8/6r1/8/k7/8/7K b - - 0 1",
+      "sideToMove": "black",
+      "goal": "mate_in_1",
+      "solutionUci": [
+        "c7h7"
+      ],
+      "solutionSan": [
+        "Rh7#"
+      ],
+      "theme": "mate-in-one",
+      "material": "RR",
+      "attackingPiece": "rook",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gicowd-0097",
+      "day": 97,
+      "fen": "8/8/8/8/4N3/8/5Q2/2K4k w - - 0 1",
+      "sideToMove": "white",
+      "goal": "mate_in_1",
+      "solutionUci": [
+        "e4g3"
+      ],
+      "solutionSan": [
+        "Ng3#"
+      ],
+      "theme": "mate-in-one",
+      "material": "QN",
+      "attackingPiece": "knight",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gicowd-0098",
+      "day": 98,
+      "fen": "8/4k3/8/6r1/8/8/r7/4K3 b - - 0 1",
+      "sideToMove": "black",
+      "goal": "mate_in_1",
+      "solutionUci": [
+        "g5g1"
+      ],
+      "solutionSan": [
+        "Rg1#"
+      ],
+      "theme": "mate-in-one",
+      "material": "RR",
+      "attackingPiece": "rook",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gicowd-0099",
+      "day": 99,
+      "fen": "8/8/8/8/k7/2K5/1Q6/8 w - - 0 1",
+      "sideToMove": "white",
+      "goal": "mate_in_1",
+      "solutionUci": [
+        "b2b4"
+      ],
+      "solutionSan": [
+        "Qb4#"
+      ],
+      "theme": "mate-in-one",
+      "material": "Q",
+      "attackingPiece": "queen",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gicowd-0100",
+      "day": 100,
+      "fen": "8/7K/8/8/k1q5/8/8/6r1 b - - 0 1",
+      "sideToMove": "black",
+      "goal": "mate_in_1",
+      "solutionUci": [
+        "c4h4"
+      ],
+      "solutionSan": [
+        "Qh4#"
+      ],
+      "theme": "mate-in-one",
+      "material": "QR",
+      "attackingPiece": "queen",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gicowd-0101",
+      "day": 101,
+      "fen": "8/8/k1K5/8/7Q/8/8/8 w - - 0 1",
+      "sideToMove": "white",
+      "goal": "mate_in_1",
+      "solutionUci": [
+        "h4a4"
+      ],
+      "solutionSan": [
+        "Qa4#"
+      ],
+      "theme": "mate-in-one",
+      "material": "Q",
+      "attackingPiece": "queen",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gicowd-0102",
+      "day": 102,
+      "fen": "3r4/8/8/8/7K/1k6/6q1/8 b - - 0 1",
+      "sideToMove": "black",
+      "goal": "mate_in_1",
+      "solutionUci": [
+        "d8h8"
+      ],
+      "solutionSan": [
+        "Rh8#"
+      ],
+      "theme": "mate-in-one",
+      "material": "QR",
+      "attackingPiece": "rook",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gicowd-0103",
+      "day": 103,
+      "fen": "k7/8/1K6/8/8/6R1/8/8 w - - 0 1",
+      "sideToMove": "white",
+      "goal": "mate_in_1",
+      "solutionUci": [
+        "g3g8"
+      ],
+      "solutionSan": [
+        "Rg8#"
+      ],
+      "theme": "mate-in-one",
+      "material": "R",
+      "attackingPiece": "rook",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gicowd-0104",
+      "day": 104,
+      "fen": "8/8/q7/8/8/3k4/8/3K4 b - - 0 1",
+      "sideToMove": "black",
+      "goal": "mate_in_1",
+      "solutionUci": [
+        "a6a1"
+      ],
+      "solutionSan": [
+        "Qa1#"
+      ],
+      "theme": "mate-in-one",
+      "material": "Q",
+      "attackingPiece": "queen",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gicowd-0105",
+      "day": 105,
+      "fen": "8/8/4Q3/3R4/k7/2K5/8/8 w - - 0 1",
+      "sideToMove": "white",
+      "goal": "mate_in_1",
+      "solutionUci": [
+        "e6a6"
+      ],
+      "solutionSan": [
+        "Qa6#"
+      ],
+      "theme": "mate-in-one",
+      "material": "QR",
+      "attackingPiece": "queen",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gicowd-0106",
+      "day": 106,
+      "fen": "8/6k1/K7/3n4/1q6/8/8/8 b - - 0 1",
+      "sideToMove": "black",
+      "goal": "mate_in_1",
+      "solutionUci": [
+        "b4b6"
+      ],
+      "solutionSan": [
+        "Qb6#"
+      ],
+      "theme": "mate-in-one",
+      "material": "QN",
+      "attackingPiece": "queen",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gicowd-0107",
+      "day": 107,
+      "fen": "4k3/7Q/N4K2/8/8/8/8/8 w - - 0 1",
+      "sideToMove": "white",
+      "goal": "mate_in_1",
+      "solutionUci": [
+        "h7e7"
+      ],
+      "solutionSan": [
+        "Qe7#"
+      ],
+      "theme": "mate-in-one",
+      "material": "QN",
+      "attackingPiece": "queen",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gicowd-0108",
+      "day": 108,
+      "fen": "8/2r5/8/8/1k6/8/K7/6q1 b - - 0 1",
+      "sideToMove": "black",
+      "goal": "mate_in_1",
+      "solutionUci": [
+        "c7c2"
+      ],
+      "solutionSan": [
+        "Rc2#"
+      ],
+      "theme": "mate-in-one",
+      "material": "QR",
+      "attackingPiece": "rook",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gicowd-0109",
+      "day": 109,
+      "fen": "8/3Q4/8/8/8/5K2/8/5k2 w - - 0 1",
+      "sideToMove": "white",
+      "goal": "mate_in_1",
+      "solutionUci": [
+        "d7d1"
+      ],
+      "solutionSan": [
+        "Qd1#"
+      ],
+      "theme": "mate-in-one",
+      "material": "Q",
+      "attackingPiece": "queen",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gicowd-0110",
+      "day": 110,
+      "fen": "5r2/8/7K/1k6/8/8/6r1/8 b - - 0 1",
+      "sideToMove": "black",
+      "goal": "mate_in_1",
+      "solutionUci": [
+        "f8h8"
+      ],
+      "solutionSan": [
+        "Rh8#"
+      ],
+      "theme": "mate-in-one",
+      "material": "RR",
+      "attackingPiece": "rook",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gicowd-0111",
+      "day": 111,
+      "fen": "8/8/8/8/k1K5/8/8/2Q5 w - - 0 1",
+      "sideToMove": "white",
+      "goal": "mate_in_1",
+      "solutionUci": [
+        "c1a1"
+      ],
+      "solutionSan": [
+        "Qa1#"
+      ],
+      "theme": "mate-in-one",
+      "material": "Q",
+      "attackingPiece": "queen",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gicowd-0112",
+      "day": 112,
+      "fen": "3n1K2/8/8/7q/2k5/8/8/8 b - - 0 1",
+      "sideToMove": "black",
+      "goal": "mate_in_1",
+      "solutionUci": [
+        "h5f7"
+      ],
+      "solutionSan": [
+        "Qf7#"
+      ],
+      "theme": "mate-in-one",
+      "material": "QN",
+      "attackingPiece": "queen",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gicowd-0113",
+      "day": 113,
+      "fen": "7R/8/8/8/8/8/k1K5/8 w - - 0 1",
+      "sideToMove": "white",
+      "goal": "mate_in_1",
+      "solutionUci": [
+        "h8a8"
+      ],
+      "solutionSan": [
+        "Ra8#"
+      ],
+      "theme": "mate-in-one",
+      "material": "R",
+      "attackingPiece": "rook",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gicowd-0114",
+      "day": 114,
+      "fen": "8/5k1K/8/8/8/2r5/8/8 b - - 0 1",
+      "sideToMove": "black",
+      "goal": "mate_in_1",
+      "solutionUci": [
+        "c3h3"
+      ],
+      "solutionSan": [
+        "Rh3#"
+      ],
+      "theme": "mate-in-one",
+      "material": "R",
+      "attackingPiece": "rook",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gicowd-0115",
+      "day": 115,
+      "fen": "4R3/8/8/8/5K1k/8/8/8 w - - 0 1",
+      "sideToMove": "white",
+      "goal": "mate_in_1",
+      "solutionUci": [
+        "e8h8"
+      ],
+      "solutionSan": [
+        "Rh8#"
+      ],
+      "theme": "mate-in-one",
+      "material": "R",
+      "attackingPiece": "rook",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gicowd-0116",
+      "day": 116,
+      "fen": "8/6r1/8/K1k5/8/8/8/8 b - - 0 1",
+      "sideToMove": "black",
+      "goal": "mate_in_1",
+      "solutionUci": [
+        "g7a7"
+      ],
+      "solutionSan": [
+        "Ra7#"
+      ],
+      "theme": "mate-in-one",
+      "material": "R",
+      "attackingPiece": "rook",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gicowd-0117",
+      "day": 117,
+      "fen": "k7/8/K7/8/7R/8/8/8 w - - 0 1",
+      "sideToMove": "white",
+      "goal": "mate_in_1",
+      "solutionUci": [
+        "h4h8"
+      ],
+      "solutionSan": [
+        "Rh8#"
+      ],
+      "theme": "mate-in-one",
+      "material": "R",
+      "attackingPiece": "rook",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gicowd-0118",
+      "day": 118,
+      "fen": "8/8/3q1k2/8/8/8/5r2/6K1 b - - 0 1",
+      "sideToMove": "black",
+      "goal": "mate_in_1",
+      "solutionUci": [
+        "d6h2"
+      ],
+      "solutionSan": [
+        "Qh2#"
+      ],
+      "theme": "mate-in-one",
+      "material": "QR",
+      "attackingPiece": "queen",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gicowd-0119",
+      "day": 119,
+      "fen": "8/8/8/2Q5/8/6K1/8/5k2 w - - 0 1",
+      "sideToMove": "white",
+      "goal": "mate_in_1",
+      "solutionUci": [
+        "c5f2"
+      ],
+      "solutionSan": [
+        "Qf2#"
+      ],
+      "theme": "mate-in-one",
+      "material": "Q",
+      "attackingPiece": "queen",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gicowd-0120",
+      "day": 120,
+      "fen": "5K2/2r5/6q1/7k/8/8/8/8 b - - 0 1",
+      "sideToMove": "black",
+      "goal": "mate_in_1",
+      "solutionUci": [
+        "g6f7"
+      ],
+      "solutionSan": [
+        "Qf7#"
+      ],
+      "theme": "mate-in-one",
+      "material": "QR",
+      "attackingPiece": "queen",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gicowd-0121",
+      "day": 121,
+      "fen": "1K5R/8/8/8/8/8/6R1/3k4 w - - 0 1",
+      "sideToMove": "white",
+      "goal": "mate_in_1",
+      "solutionUci": [
+        "h8h1"
+      ],
+      "solutionSan": [
+        "Rh1#"
+      ],
+      "theme": "mate-in-one",
+      "material": "RR",
+      "attackingPiece": "rook",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gicowd-0122",
+      "day": 122,
+      "fen": "8/7r/1q6/8/8/4k3/8/3K4 b - - 0 1",
+      "sideToMove": "black",
+      "goal": "mate_in_1",
+      "solutionUci": [
+        "b6b1"
+      ],
+      "solutionSan": [
+        "Qb1#"
+      ],
+      "theme": "mate-in-one",
+      "material": "QR",
+      "attackingPiece": "queen",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gicowd-0123",
+      "day": 123,
+      "fen": "2k5/8/1K6/8/8/8/7Q/8 w - - 0 1",
+      "sideToMove": "white",
+      "goal": "mate_in_1",
+      "solutionUci": [
+        "h2c7"
+      ],
+      "solutionSan": [
+        "Qc7#"
+      ],
+      "theme": "mate-in-one",
+      "material": "Q",
+      "attackingPiece": "queen",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gicowd-0124",
+      "day": 124,
+      "fen": "8/7K/5k2/8/8/8/6q1/8 b - - 0 1",
+      "sideToMove": "black",
+      "goal": "mate_in_1",
+      "solutionUci": [
+        "g2g7"
+      ],
+      "solutionSan": [
+        "Qg7#"
+      ],
+      "theme": "mate-in-one",
+      "material": "Q",
+      "attackingPiece": "queen",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gicowd-0125",
+      "day": 125,
+      "fen": "k7/8/1R6/7K/8/8/8/3R4 w - - 0 1",
+      "sideToMove": "white",
+      "goal": "mate_in_1",
+      "solutionUci": [
+        "d1a1"
+      ],
+      "solutionSan": [
+        "Ra1#"
+      ],
+      "theme": "mate-in-one",
+      "material": "RR",
+      "attackingPiece": "rook",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gicowd-0126",
+      "day": 126,
+      "fen": "8/8/K7/2k5/8/8/1q6/8 b - - 0 1",
+      "sideToMove": "black",
+      "goal": "mate_in_1",
+      "solutionUci": [
+        "b2b6"
+      ],
+      "solutionSan": [
+        "Qb6#"
+      ],
+      "theme": "mate-in-one",
+      "material": "Q",
+      "attackingPiece": "queen",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gicowd-0127",
+      "day": 127,
+      "fen": "8/8/8/3R4/2Q5/7k/8/6K1 w - - 0 1",
+      "sideToMove": "white",
+      "goal": "mate_in_1",
+      "solutionUci": [
+        "d5d3"
+      ],
+      "solutionSan": [
+        "Rd3#"
+      ],
+      "theme": "mate-in-one",
+      "material": "QR",
+      "attackingPiece": "rook",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gicowd-0128",
+      "day": 128,
+      "fen": "8/4r3/8/K1k5/8/8/8/8 b - - 0 1",
+      "sideToMove": "black",
+      "goal": "mate_in_1",
+      "solutionUci": [
+        "e7a7"
+      ],
+      "solutionSan": [
+        "Ra7#"
+      ],
+      "theme": "mate-in-one",
+      "material": "R",
+      "attackingPiece": "rook",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gicowd-0129",
+      "day": 129,
+      "fen": "k7/7R/1K6/8/8/8/8/8 w - - 0 1",
+      "sideToMove": "white",
+      "goal": "mate_in_1",
+      "solutionUci": [
+        "h7h8"
+      ],
+      "solutionSan": [
+        "Rh8#"
+      ],
+      "theme": "mate-in-one",
+      "material": "R",
+      "attackingPiece": "rook",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gicowd-0130",
+      "day": 130,
+      "fen": "8/7k/3q4/8/8/8/4r3/1K6 b - - 0 1",
+      "sideToMove": "black",
+      "goal": "mate_in_1",
+      "solutionUci": [
+        "d6d1"
+      ],
+      "solutionSan": [
+        "Qd1#"
+      ],
+      "theme": "mate-in-one",
+      "material": "QR",
+      "attackingPiece": "queen",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gicowd-0131",
+      "day": 131,
+      "fen": "3k4/8/3K4/8/8/1R6/8/8 w - - 0 1",
+      "sideToMove": "white",
+      "goal": "mate_in_1",
+      "solutionUci": [
+        "b3b8"
+      ],
+      "solutionSan": [
+        "Rb8#"
+      ],
+      "theme": "mate-in-one",
+      "material": "R",
+      "attackingPiece": "rook",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gicowd-0132",
+      "day": 132,
+      "fen": "8/8/8/8/6q1/8/K7/2k5 b - - 0 1",
+      "sideToMove": "black",
+      "goal": "mate_in_1",
+      "solutionUci": [
+        "g4a4"
+      ],
+      "solutionSan": [
+        "Qa4#"
+      ],
+      "theme": "mate-in-one",
+      "material": "Q",
+      "attackingPiece": "queen",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gicowd-0133",
+      "day": 133,
+      "fen": "8/3Q4/8/8/8/7K/8/7k w - - 0 1",
+      "sideToMove": "white",
+      "goal": "mate_in_1",
+      "solutionUci": [
+        "d7d1"
+      ],
+      "solutionSan": [
+        "Qd1#"
+      ],
+      "theme": "mate-in-one",
+      "material": "Q",
+      "attackingPiece": "queen",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gicowd-0134",
+      "day": 134,
+      "fen": "8/8/4q3/8/8/1k6/8/1K3n2 b - - 0 1",
+      "sideToMove": "black",
+      "goal": "mate_in_1",
+      "solutionUci": [
+        "e6e1"
+      ],
+      "solutionSan": [
+        "Qe1#"
+      ],
+      "theme": "mate-in-one",
+      "material": "QN",
+      "attackingPiece": "queen",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gicowd-0135",
+      "day": 135,
+      "fen": "8/8/1R6/7R/3K4/k7/8/8 w - - 0 1",
+      "sideToMove": "white",
+      "goal": "mate_in_1",
+      "solutionUci": [
+        "h5a5"
+      ],
+      "solutionSan": [
+        "Ra5#"
+      ],
+      "theme": "mate-in-one",
+      "material": "RR",
+      "attackingPiece": "rook",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gicowd-0136",
+      "day": 136,
+      "fen": "8/7b/8/8/8/8/2q5/K6k b - - 0 1",
+      "sideToMove": "black",
+      "goal": "mate_in_1",
+      "solutionUci": [
+        "c2b1"
+      ],
+      "solutionSan": [
+        "Qb1#"
+      ],
+      "theme": "mate-in-one",
+      "material": "QB",
+      "attackingPiece": "queen",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gicowd-0137",
+      "day": 137,
+      "fen": "6k1/4Q3/5K2/8/8/8/8/5R2 w - - 0 1",
+      "sideToMove": "white",
+      "goal": "mate_in_1",
+      "solutionUci": [
+        "e7g7"
+      ],
+      "solutionSan": [
+        "Qg7#"
+      ],
+      "theme": "mate-in-one",
+      "material": "QR",
+      "attackingPiece": "queen",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gicowd-0138",
+      "day": 138,
+      "fen": "2K5/8/1k1q4/8/8/8/8/8 b - - 0 1",
+      "sideToMove": "black",
+      "goal": "mate_in_1",
+      "solutionUci": [
+        "d6c7"
+      ],
+      "solutionSan": [
+        "Qc7#"
+      ],
+      "theme": "mate-in-one",
+      "material": "Q",
+      "attackingPiece": "queen",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gicowd-0139",
+      "day": 139,
+      "fen": "7k/8/8/1Q6/8/4K1R1/8/8 w - - 0 1",
+      "sideToMove": "white",
+      "goal": "mate_in_1",
+      "solutionUci": [
+        "b5h5"
+      ],
+      "solutionSan": [
+        "Qh5#"
+      ],
+      "theme": "mate-in-one",
+      "material": "QR",
+      "attackingPiece": "queen",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gicowd-0140",
+      "day": 140,
+      "fen": "8/8/8/q7/8/8/k7/1nK5 b - - 0 1",
+      "sideToMove": "black",
+      "goal": "mate_in_1",
+      "solutionUci": [
+        "a5d2"
+      ],
+      "solutionSan": [
+        "Qd2#"
+      ],
+      "theme": "mate-in-one",
+      "material": "QN",
+      "attackingPiece": "queen",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gicowd-0141",
+      "day": 141,
+      "fen": "8/4R3/8/8/8/7K/8/7k w - - 0 1",
+      "sideToMove": "white",
+      "goal": "mate_in_1",
+      "solutionUci": [
+        "e7e1"
+      ],
+      "solutionSan": [
+        "Re1#"
+      ],
+      "theme": "mate-in-one",
+      "material": "R",
+      "attackingPiece": "rook",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gicowd-0142",
+      "day": 142,
+      "fen": "8/4qk2/7K/8/8/8/8/8 b - - 0 1",
+      "sideToMove": "black",
+      "goal": "mate_in_1",
+      "solutionUci": [
+        "e7h4"
+      ],
+      "solutionSan": [
+        "Qh4#"
+      ],
+      "theme": "mate-in-one",
+      "material": "Q",
+      "attackingPiece": "queen",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gicowd-0143",
+      "day": 143,
+      "fen": "8/1Q6/4K3/5R2/8/k7/8/8 w - - 0 1",
+      "sideToMove": "white",
+      "goal": "mate_in_1",
+      "solutionUci": [
+        "f5a5"
+      ],
+      "solutionSan": [
+        "Ra5#"
+      ],
+      "theme": "mate-in-one",
+      "material": "QR",
+      "attackingPiece": "rook",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gicowd-0144",
+      "day": 144,
+      "fen": "2K5/5r2/8/8/7k/8/q7/8 b - - 0 1",
+      "sideToMove": "black",
+      "goal": "mate_in_1",
+      "solutionUci": [
+        "a2a8"
+      ],
+      "solutionSan": [
+        "Qa8#"
+      ],
+      "theme": "mate-in-one",
+      "material": "QR",
+      "attackingPiece": "queen",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gicowd-0145",
+      "day": 145,
+      "fen": "8/Q7/7k/5K2/8/8/4R3/8 w - - 0 1",
+      "sideToMove": "white",
+      "goal": "mate_in_1",
+      "solutionUci": [
+        "e2h2"
+      ],
+      "solutionSan": [
+        "Rh2#"
+      ],
+      "theme": "mate-in-one",
+      "material": "QR",
+      "attackingPiece": "rook",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gicowd-0146",
+      "day": 146,
+      "fen": "K1k5/8/8/8/2r5/8/8/8 b - - 0 1",
+      "sideToMove": "black",
+      "goal": "mate_in_1",
+      "solutionUci": [
+        "c4a4"
+      ],
+      "solutionSan": [
+        "Ra4#"
+      ],
+      "theme": "mate-in-one",
+      "material": "R",
+      "attackingPiece": "rook",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gicowd-0147",
+      "day": 147,
+      "fen": "7k/5K2/8/8/8/8/R7/8 w - - 0 1",
+      "sideToMove": "white",
+      "goal": "mate_in_1",
+      "solutionUci": [
+        "a2h2"
+      ],
+      "solutionSan": [
+        "Rh2#"
+      ],
+      "theme": "mate-in-one",
+      "material": "R",
+      "attackingPiece": "rook",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gicowd-0148",
+      "day": 148,
+      "fen": "8/8/8/8/4n3/7K/8/4qk2 b - - 0 1",
+      "sideToMove": "black",
+      "goal": "mate_in_1",
+      "solutionUci": [
+        "e1g3"
+      ],
+      "solutionSan": [
+        "Qg3#"
+      ],
+      "theme": "mate-in-one",
+      "material": "QN",
+      "attackingPiece": "queen",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gicowd-0149",
+      "day": 149,
+      "fen": "7k/5R2/7K/8/8/8/8/8 w - - 0 1",
+      "sideToMove": "white",
+      "goal": "mate_in_1",
+      "solutionUci": [
+        "f7f8"
+      ],
+      "solutionSan": [
+        "Rf8#"
+      ],
+      "theme": "mate-in-one",
+      "material": "R",
+      "attackingPiece": "rook",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gicowd-0150",
+      "day": 150,
+      "fen": "7K/8/8/8/5r2/6qk/8/8 b - - 0 1",
+      "sideToMove": "black",
+      "goal": "mate_in_1",
+      "solutionUci": [
+        "f4h4"
+      ],
+      "solutionSan": [
+        "Rh4#"
+      ],
+      "theme": "mate-in-one",
+      "material": "QR",
+      "attackingPiece": "rook",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gicowd-0151",
+      "day": 151,
+      "fen": "4R3/7k/2Q2K2/8/8/8/8/8 w - - 0 1",
+      "sideToMove": "white",
+      "goal": "mate_in_1",
+      "solutionUci": [
+        "c6h1"
+      ],
+      "solutionSan": [
+        "Qh1#"
+      ],
+      "theme": "mate-in-one",
+      "material": "QR",
+      "attackingPiece": "queen",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gicowd-0152",
+      "day": 152,
+      "fen": "K7/2k5/5r2/8/8/8/8/8 b - - 0 1",
+      "sideToMove": "black",
+      "goal": "mate_in_1",
+      "solutionUci": [
+        "f6a6"
+      ],
+      "solutionSan": [
+        "Ra6#"
+      ],
+      "theme": "mate-in-one",
+      "material": "R",
+      "attackingPiece": "rook",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gicowd-0153",
+      "day": 153,
+      "fen": "8/8/8/7R/8/1K6/8/k7 w - - 0 1",
+      "sideToMove": "white",
+      "goal": "mate_in_1",
+      "solutionUci": [
+        "h5h1"
+      ],
+      "solutionSan": [
+        "Rh1#"
+      ],
+      "theme": "mate-in-one",
+      "material": "R",
+      "attackingPiece": "rook",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gicowd-0154",
+      "day": 154,
+      "fen": "4k2K/3q4/8/8/6r1/8/8/8 b - - 0 1",
+      "sideToMove": "black",
+      "goal": "mate_in_1",
+      "solutionUci": [
+        "d7g7"
+      ],
+      "solutionSan": [
+        "Qg7#"
+      ],
+      "theme": "mate-in-one",
+      "material": "QR",
+      "attackingPiece": "queen",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gicowd-0155",
+      "day": 155,
+      "fen": "5k2/Q7/6K1/8/8/8/8/8 w - - 0 1",
+      "sideToMove": "white",
+      "goal": "mate_in_1",
+      "solutionUci": [
+        "a7f7"
+      ],
+      "solutionSan": [
+        "Qf7#"
+      ],
+      "theme": "mate-in-one",
+      "material": "Q",
+      "attackingPiece": "queen",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gicowd-0156",
+      "day": 156,
+      "fen": "3K4/8/8/4n3/q7/k7/8/8 b - - 0 1",
+      "sideToMove": "black",
+      "goal": "mate_in_1",
+      "solutionUci": [
+        "a4d7"
+      ],
+      "solutionSan": [
+        "Qd7#"
+      ],
+      "theme": "mate-in-one",
+      "material": "QN",
+      "attackingPiece": "queen",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gicowd-0157",
+      "day": 157,
+      "fen": "8/8/8/2K5/k7/8/7Q/8 w - - 0 1",
+      "sideToMove": "white",
+      "goal": "mate_in_1",
+      "solutionUci": [
+        "h2a2"
+      ],
+      "solutionSan": [
+        "Qa2#"
+      ],
+      "theme": "mate-in-one",
+      "material": "Q",
+      "attackingPiece": "queen",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gicowd-0158",
+      "day": 158,
+      "fen": "r7/8/8/8/8/2k5/8/2K5 b - - 0 1",
+      "sideToMove": "black",
+      "goal": "mate_in_1",
+      "solutionUci": [
+        "a8a1"
+      ],
+      "solutionSan": [
+        "Ra1#"
+      ],
+      "theme": "mate-in-one",
+      "material": "R",
+      "attackingPiece": "rook",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gicowd-0159",
+      "day": 159,
+      "fen": "8/8/8/Q3B3/8/5K2/8/5k2 w - - 0 1",
+      "sideToMove": "white",
+      "goal": "mate_in_1",
+      "solutionUci": [
+        "a5a1"
+      ],
+      "solutionSan": [
+        "Qa1#"
+      ],
+      "theme": "mate-in-one",
+      "material": "QB",
+      "attackingPiece": "queen",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gicowd-0160",
+      "day": 160,
+      "fen": "8/8/1r6/8/6q1/8/8/K3k3 b - - 0 1",
+      "sideToMove": "black",
+      "goal": "mate_in_1",
+      "solutionUci": [
+        "g4a4"
+      ],
+      "solutionSan": [
+        "Qa4#"
+      ],
+      "theme": "mate-in-one",
+      "material": "QR",
+      "attackingPiece": "queen",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gicowd-0161",
+      "day": 161,
+      "fen": "8/8/8/8/8/1K5R/8/1k6 w - - 0 1",
+      "sideToMove": "white",
+      "goal": "mate_in_1",
+      "solutionUci": [
+        "h3h1"
+      ],
+      "solutionSan": [
+        "Rh1#"
+      ],
+      "theme": "mate-in-one",
+      "material": "R",
+      "attackingPiece": "rook",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gicowd-0162",
+      "day": 162,
+      "fen": "8/5q2/8/4n3/8/8/2k5/K7 b - - 0 1",
+      "sideToMove": "black",
+      "goal": "mate_in_1",
+      "solutionUci": [
+        "f7a7"
+      ],
+      "solutionSan": [
+        "Qa7#"
+      ],
+      "theme": "mate-in-one",
+      "material": "QN",
+      "attackingPiece": "queen",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gicowd-0163",
+      "day": 163,
+      "fen": "2K5/8/8/6Q1/8/8/6R1/4k3 w - - 0 1",
+      "sideToMove": "white",
+      "goal": "mate_in_1",
+      "solutionUci": [
+        "g5c1"
+      ],
+      "solutionSan": [
+        "Qc1#"
+      ],
+      "theme": "mate-in-one",
+      "material": "QR",
+      "attackingPiece": "queen",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gicowd-0164",
+      "day": 164,
+      "fen": "8/3q4/8/8/8/8/6r1/4K1k1 b - - 0 1",
+      "sideToMove": "black",
+      "goal": "mate_in_1",
+      "solutionUci": [
+        "d7d2"
+      ],
+      "solutionSan": [
+        "Qd2#"
+      ],
+      "theme": "mate-in-one",
+      "material": "QR",
+      "attackingPiece": "queen",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gicowd-0165",
+      "day": 165,
+      "fen": "8/8/8/8/4Q3/5K2/8/5k2 w - - 0 1",
+      "sideToMove": "white",
+      "goal": "mate_in_1",
+      "solutionUci": [
+        "e4b1"
+      ],
+      "solutionSan": [
+        "Qb1#"
+      ],
+      "theme": "mate-in-one",
+      "material": "Q",
+      "attackingPiece": "queen",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gicowd-0166",
+      "day": 166,
+      "fen": "8/8/8/8/3n4/8/1q6/k3K3 b - - 0 1",
+      "sideToMove": "black",
+      "goal": "mate_in_1",
+      "solutionUci": [
+        "b2e2"
+      ],
+      "solutionSan": [
+        "Qe2#"
+      ],
+      "theme": "mate-in-one",
+      "material": "QN",
+      "attackingPiece": "queen",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gicowd-0167",
+      "day": 167,
+      "fen": "7k/8/6R1/8/8/3K4/8/4R3 w - - 0 1",
+      "sideToMove": "white",
+      "goal": "mate_in_1",
+      "solutionUci": [
+        "e1h1"
+      ],
+      "solutionSan": [
+        "Rh1#"
+      ],
+      "theme": "mate-in-one",
+      "material": "RR",
+      "attackingPiece": "rook",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gicowd-0168",
+      "day": 168,
+      "fen": "4q3/2k5/K7/8/8/8/8/8 b - - 0 1",
+      "sideToMove": "black",
+      "goal": "mate_in_1",
+      "solutionUci": [
+        "e8a4"
+      ],
+      "solutionSan": [
+        "Qa4#"
+      ],
+      "theme": "mate-in-one",
+      "material": "Q",
+      "attackingPiece": "queen",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gicowd-0169",
+      "day": 169,
+      "fen": "8/8/6R1/8/8/2K5/8/2k5 w - - 0 1",
+      "sideToMove": "white",
+      "goal": "mate_in_1",
+      "solutionUci": [
+        "g6g1"
+      ],
+      "solutionSan": [
+        "Rg1#"
+      ],
+      "theme": "mate-in-one",
+      "material": "R",
+      "attackingPiece": "rook",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gicowd-0170",
+      "day": 170,
+      "fen": "2K5/8/2k5/8/8/4q3/8/8 b - - 0 1",
+      "sideToMove": "black",
+      "goal": "mate_in_1",
+      "solutionUci": [
+        "e3e8"
+      ],
+      "solutionSan": [
+        "Qe8#"
+      ],
+      "theme": "mate-in-one",
+      "material": "Q",
+      "attackingPiece": "queen",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gicowd-0171",
+      "day": 171,
+      "fen": "8/8/8/5K2/4Q3/4N3/8/2k5 w - - 0 1",
+      "sideToMove": "white",
+      "goal": "mate_in_1",
+      "solutionUci": [
+        "e4c2"
+      ],
+      "solutionSan": [
+        "Qc2#"
+      ],
+      "theme": "mate-in-one",
+      "material": "QN",
+      "attackingPiece": "queen",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gicowd-0172",
+      "day": 172,
+      "fen": "4K3/8/5k2/8/6q1/8/8/8 b - - 0 1",
+      "sideToMove": "black",
+      "goal": "mate_in_1",
+      "solutionUci": [
+        "g4c8"
+      ],
+      "solutionSan": [
+        "Qc8#"
+      ],
+      "theme": "mate-in-one",
+      "material": "Q",
+      "attackingPiece": "queen",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gicowd-0173",
+      "day": 173,
+      "fen": "5k2/8/4K3/8/8/8/1Q6/8 w - - 0 1",
+      "sideToMove": "white",
+      "goal": "mate_in_1",
+      "solutionUci": [
+        "b2h8"
+      ],
+      "solutionSan": [
+        "Qh8#"
+      ],
+      "theme": "mate-in-one",
+      "material": "Q",
+      "attackingPiece": "queen",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gicowd-0174",
+      "day": 174,
+      "fen": "5K2/7r/8/8/8/6k1/8/1r6 b - - 0 1",
+      "sideToMove": "black",
+      "goal": "mate_in_1",
+      "solutionUci": [
+        "b1b8"
+      ],
+      "solutionSan": [
+        "Rb8#"
+      ],
+      "theme": "mate-in-one",
+      "material": "RR",
+      "attackingPiece": "rook",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gicowd-0175",
+      "day": 175,
+      "fen": "8/8/8/8/R7/4K3/8/4k3 w - - 0 1",
+      "sideToMove": "white",
+      "goal": "mate_in_1",
+      "solutionUci": [
+        "a4a1"
+      ],
+      "solutionSan": [
+        "Ra1#"
+      ],
+      "theme": "mate-in-one",
+      "material": "R",
+      "attackingPiece": "rook",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gicowd-0176",
+      "day": 176,
+      "fen": "6K1/8/7k/8/8/4q3/8/8 b - - 0 1",
+      "sideToMove": "black",
+      "goal": "mate_in_1",
+      "solutionUci": [
+        "e3e8"
+      ],
+      "solutionSan": [
+        "Qe8#"
+      ],
+      "theme": "mate-in-one",
+      "material": "Q",
+      "attackingPiece": "queen",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gicowd-0177",
+      "day": 177,
+      "fen": "2K4k/8/8/8/8/3R4/6R1/8 w - - 0 1",
+      "sideToMove": "white",
+      "goal": "mate_in_1",
+      "solutionUci": [
+        "d3h3"
+      ],
+      "solutionSan": [
+        "Rh3#"
+      ],
+      "theme": "mate-in-one",
+      "material": "RR",
+      "attackingPiece": "rook",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gicowd-0178",
+      "day": 178,
+      "fen": "8/3r4/8/8/K1k3r1/8/8/8 b - - 0 1",
+      "sideToMove": "black",
+      "goal": "mate_in_1",
+      "solutionUci": [
+        "d7a7"
+      ],
+      "solutionSan": [
+        "Ra7#"
+      ],
+      "theme": "mate-in-one",
+      "material": "RR",
+      "attackingPiece": "rook",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gicowd-0179",
+      "day": 179,
+      "fen": "1Q6/8/8/8/8/4K3/4R3/k7 w - - 0 1",
+      "sideToMove": "white",
+      "goal": "mate_in_1",
+      "solutionUci": [
+        "b8b2"
+      ],
+      "solutionSan": [
+        "Qb2#"
+      ],
+      "theme": "mate-in-one",
+      "material": "QR",
+      "attackingPiece": "queen",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gicowd-0180",
+      "day": 180,
+      "fen": "8/K1k5/8/8/7r/8/8/8 b - - 0 1",
+      "sideToMove": "black",
+      "goal": "mate_in_1",
+      "solutionUci": [
+        "h4a4"
+      ],
+      "solutionSan": [
+        "Ra4#"
+      ],
+      "theme": "mate-in-one",
+      "material": "R",
+      "attackingPiece": "rook",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gicowd-0181",
+      "day": 181,
+      "fen": "6R1/3Q4/8/5K2/8/8/8/7k w - - 0 1",
+      "sideToMove": "white",
+      "goal": "mate_in_1",
+      "solutionUci": [
+        "d7h7"
+      ],
+      "solutionSan": [
+        "Qh7#"
+      ],
+      "theme": "mate-in-one",
+      "material": "QR",
+      "attackingPiece": "queen",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gicowd-0182",
+      "day": 182,
+      "fen": "1r6/8/6q1/k7/8/8/8/K7 b - - 0 1",
+      "sideToMove": "black",
+      "goal": "mate_in_1",
+      "solutionUci": [
+        "g6b1"
+      ],
+      "solutionSan": [
+        "Qb1#"
+      ],
+      "theme": "mate-in-one",
+      "material": "QR",
+      "attackingPiece": "queen",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gicowd-0183",
+      "day": 183,
+      "fen": "5k2/8/5K2/8/8/R7/8/8 w - - 0 1",
+      "sideToMove": "white",
+      "goal": "mate_in_1",
+      "solutionUci": [
+        "a3a8"
+      ],
+      "solutionSan": [
+        "Ra8#"
+      ],
+      "theme": "mate-in-one",
+      "material": "R",
+      "attackingPiece": "rook",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gicowd-0184",
+      "day": 184,
+      "fen": "8/8/8/8/7r/2k5/8/2K5 b - - 0 1",
+      "sideToMove": "black",
+      "goal": "mate_in_1",
+      "solutionUci": [
+        "h4h1"
+      ],
+      "solutionSan": [
+        "Rh1#"
+      ],
+      "theme": "mate-in-one",
+      "material": "R",
+      "attackingPiece": "rook",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gicowd-0185",
+      "day": 185,
+      "fen": "k7/8/K7/8/8/8/8/2R5 w - - 0 1",
+      "sideToMove": "white",
+      "goal": "mate_in_1",
+      "solutionUci": [
+        "c1c8"
+      ],
+      "solutionSan": [
+        "Rc8#"
+      ],
+      "theme": "mate-in-one",
+      "material": "R",
+      "attackingPiece": "rook",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gicowd-0186",
+      "day": 186,
+      "fen": "8/8/8/8/1r6/7k/8/7K b - - 0 1",
+      "sideToMove": "black",
+      "goal": "mate_in_1",
+      "solutionUci": [
+        "b4b1"
+      ],
+      "solutionSan": [
+        "Rb1#"
+      ],
+      "theme": "mate-in-one",
+      "material": "R",
+      "attackingPiece": "rook",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gicowd-0187",
+      "day": 187,
+      "fen": "k7/8/1K6/4R3/8/8/8/8 w - - 0 1",
+      "sideToMove": "white",
+      "goal": "mate_in_1",
+      "solutionUci": [
+        "e5e8"
+      ],
+      "solutionSan": [
+        "Re8#"
+      ],
+      "theme": "mate-in-one",
+      "material": "R",
+      "attackingPiece": "rook",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gicowd-0188",
+      "day": 188,
+      "fen": "8/8/8/8/8/2k5/r7/2K5 b - - 0 1",
+      "sideToMove": "black",
+      "goal": "mate_in_1",
+      "solutionUci": [
+        "a2a1"
+      ],
+      "solutionSan": [
+        "Ra1#"
+      ],
+      "theme": "mate-in-one",
+      "material": "R",
+      "attackingPiece": "rook",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gicowd-0189",
+      "day": 189,
+      "fen": "8/8/5K2/8/5R2/8/4R3/2k5 w - - 0 1",
+      "sideToMove": "white",
+      "goal": "mate_in_1",
+      "solutionUci": [
+        "f4f1"
+      ],
+      "solutionSan": [
+        "Rf1#"
+      ],
+      "theme": "mate-in-one",
+      "material": "RR",
+      "attackingPiece": "rook",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gicowd-0190",
+      "day": 190,
+      "fen": "8/8/3k4/8/4r3/8/6r1/K7 b - - 0 1",
+      "sideToMove": "black",
+      "goal": "mate_in_1",
+      "solutionUci": [
+        "e4e1"
+      ],
+      "solutionSan": [
+        "Re1#"
+      ],
+      "theme": "mate-in-one",
+      "material": "RR",
+      "attackingPiece": "rook",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gicowd-0191",
+      "day": 191,
+      "fen": "8/8/7R/8/8/1K6/8/k7 w - - 0 1",
+      "sideToMove": "white",
+      "goal": "mate_in_1",
+      "solutionUci": [
+        "h6h1"
+      ],
+      "solutionSan": [
+        "Rh1#"
+      ],
+      "theme": "mate-in-one",
+      "material": "R",
+      "attackingPiece": "rook",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gicowd-0192",
+      "day": 192,
+      "fen": "8/4n3/2k5/K7/8/8/8/2q5 b - - 0 1",
+      "sideToMove": "black",
+      "goal": "mate_in_1",
+      "solutionUci": [
+        "c1a3"
+      ],
+      "solutionSan": [
+        "Qa3#"
+      ],
+      "theme": "mate-in-one",
+      "material": "QN",
+      "attackingPiece": "queen",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gicowd-0193",
+      "day": 193,
+      "fen": "1R6/8/8/8/8/8/8/k1K5 w - - 0 1",
+      "sideToMove": "white",
+      "goal": "mate_in_1",
+      "solutionUci": [
+        "b8a8"
+      ],
+      "solutionSan": [
+        "Ra8#"
+      ],
+      "theme": "mate-in-one",
+      "material": "R",
+      "attackingPiece": "rook",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gicowd-0194",
+      "day": 194,
+      "fen": "K1k5/8/8/8/5r2/8/8/8 b - - 0 1",
+      "sideToMove": "black",
+      "goal": "mate_in_1",
+      "solutionUci": [
+        "f4a4"
+      ],
+      "solutionSan": [
+        "Ra4#"
+      ],
+      "theme": "mate-in-one",
+      "material": "R",
+      "attackingPiece": "rook",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gicowd-0195",
+      "day": 195,
+      "fen": "k7/8/K7/8/8/8/8/3Q4 w - - 0 1",
+      "sideToMove": "white",
+      "goal": "mate_in_1",
+      "solutionUci": [
+        "d1d8"
+      ],
+      "solutionSan": [
+        "Qd8#"
+      ],
+      "theme": "mate-in-one",
+      "material": "Q",
+      "attackingPiece": "queen",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gicowd-0196",
+      "day": 196,
+      "fen": "8/8/8/8/5q2/5k2/8/4K3 b - - 0 1",
+      "sideToMove": "black",
+      "goal": "mate_in_1",
+      "solutionUci": [
+        "f4c1"
+      ],
+      "solutionSan": [
+        "Qc1#"
+      ],
+      "theme": "mate-in-one",
+      "material": "Q",
+      "attackingPiece": "queen",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gicowd-0197",
+      "day": 197,
+      "fen": "6Nk/8/7K/8/6Q1/8/8/8 w - - 0 1",
+      "sideToMove": "white",
+      "goal": "mate_in_1",
+      "solutionUci": [
+        "g4g7"
+      ],
+      "solutionSan": [
+        "Qg7#"
+      ],
+      "theme": "mate-in-one",
+      "material": "QN",
+      "attackingPiece": "queen",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gicowd-0198",
+      "day": 198,
+      "fen": "8/K7/8/8/8/2r5/k7/1r6 b - - 0 1",
+      "sideToMove": "black",
+      "goal": "mate_in_1",
+      "solutionUci": [
+        "c3a3"
+      ],
+      "solutionSan": [
+        "Ra3#"
+      ],
+      "theme": "mate-in-one",
+      "material": "RR",
+      "attackingPiece": "rook",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gicowd-0199",
+      "day": 199,
+      "fen": "8/7Q/8/8/8/7K/8/7k w - - 0 1",
+      "sideToMove": "white",
+      "goal": "mate_in_1",
+      "solutionUci": [
+        "h7b1"
+      ],
+      "solutionSan": [
+        "Qb1#"
+      ],
+      "theme": "mate-in-one",
+      "material": "Q",
+      "attackingPiece": "queen",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gicowd-0200",
+      "day": 200,
+      "fen": "4K3/6q1/6n1/6k1/8/8/8/8 b - - 0 1",
+      "sideToMove": "black",
+      "goal": "mate_in_1",
+      "solutionUci": [
+        "g7e7"
+      ],
+      "solutionSan": [
+        "Qe7#"
+      ],
+      "theme": "mate-in-one",
+      "material": "QN",
+      "attackingPiece": "queen",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gicowd-0201",
+      "day": 201,
+      "fen": "8/Q7/8/8/8/K7/2R5/5k2 w - - 0 1",
+      "sideToMove": "white",
+      "goal": "mate_in_1",
+      "solutionUci": [
+        "a7f2"
+      ],
+      "solutionSan": [
+        "Qf2#"
+      ],
+      "theme": "mate-in-one",
+      "material": "QR",
+      "attackingPiece": "queen",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gicowd-0202",
+      "day": 202,
+      "fen": "6r1/8/8/8/8/8/5k2/7K b - - 0 1",
+      "sideToMove": "black",
+      "goal": "mate_in_1",
+      "solutionUci": [
+        "g8h8"
+      ],
+      "solutionSan": [
+        "Rh8#"
+      ],
+      "theme": "mate-in-one",
+      "material": "R",
+      "attackingPiece": "rook",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gicowd-0203",
+      "day": 203,
+      "fen": "8/8/8/8/2N1K3/2Q5/k7/8 w - - 0 1",
+      "sideToMove": "white",
+      "goal": "mate_in_1",
+      "solutionUci": [
+        "c3b2"
+      ],
+      "solutionSan": [
+        "Qb2#"
+      ],
+      "theme": "mate-in-one",
+      "material": "QN",
+      "attackingPiece": "queen",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gicowd-0204",
+      "day": 204,
+      "fen": "8/7K/8/6r1/8/2qk4/8/8 b - - 0 1",
+      "sideToMove": "black",
+      "goal": "mate_in_1",
+      "solutionUci": [
+        "c3g7"
+      ],
+      "solutionSan": [
+        "Qg7#"
+      ],
+      "theme": "mate-in-one",
+      "material": "QR",
+      "attackingPiece": "queen",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gicowd-0205",
+      "day": 205,
+      "fen": "8/8/1K6/8/7k/8/4Q3/3B4 w - - 0 1",
+      "sideToMove": "white",
+      "goal": "mate_in_1",
+      "solutionUci": [
+        "e2g4"
+      ],
+      "solutionSan": [
+        "Qg4#"
+      ],
+      "theme": "mate-in-one",
+      "material": "QB",
+      "attackingPiece": "queen",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gicowd-0206",
+      "day": 206,
+      "fen": "7K/4r3/8/8/7k/8/1r6/8 b - - 0 1",
+      "sideToMove": "black",
+      "goal": "mate_in_1",
+      "solutionUci": [
+        "b2b8"
+      ],
+      "solutionSan": [
+        "Rb8#"
+      ],
+      "theme": "mate-in-one",
+      "material": "RR",
+      "attackingPiece": "rook",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gicowd-0207",
+      "day": 207,
+      "fen": "3K4/8/8/6R1/5R2/8/7k/8 w - - 0 1",
+      "sideToMove": "white",
+      "goal": "mate_in_1",
+      "solutionUci": [
+        "f4h4"
+      ],
+      "solutionSan": [
+        "Rh4#"
+      ],
+      "theme": "mate-in-one",
+      "material": "RR",
+      "attackingPiece": "rook",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gicowd-0208",
+      "day": 208,
+      "fen": "8/7r/8/K1k5/8/8/8/8 b - - 0 1",
+      "sideToMove": "black",
+      "goal": "mate_in_1",
+      "solutionUci": [
+        "h7a7"
+      ],
+      "solutionSan": [
+        "Ra7#"
+      ],
+      "theme": "mate-in-one",
+      "material": "R",
+      "attackingPiece": "rook",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gicowd-0209",
+      "day": 209,
+      "fen": "7k/8/6K1/8/8/8/8/5R2 w - - 0 1",
+      "sideToMove": "white",
+      "goal": "mate_in_1",
+      "solutionUci": [
+        "f1f8"
+      ],
+      "solutionSan": [
+        "Rf8#"
+      ],
+      "theme": "mate-in-one",
+      "material": "R",
+      "attackingPiece": "rook",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gicowd-0210",
+      "day": 210,
+      "fen": "4K3/8/8/2q3b1/8/8/1k6/8 b - - 0 1",
+      "sideToMove": "black",
+      "goal": "mate_in_1",
+      "solutionUci": [
+        "c5e7"
+      ],
+      "solutionSan": [
+        "Qe7#"
+      ],
+      "theme": "mate-in-one",
+      "material": "QB",
+      "attackingPiece": "queen",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gicowd-0211",
+      "day": 211,
+      "fen": "5k2/8/1Q4K1/8/8/8/8/8 w - - 0 1",
+      "sideToMove": "white",
+      "goal": "mate_in_1",
+      "solutionUci": [
+        "b6d8"
+      ],
+      "solutionSan": [
+        "Qd8#"
+      ],
+      "theme": "mate-in-one",
+      "material": "Q",
+      "attackingPiece": "queen",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gicowd-0212",
+      "day": 212,
+      "fen": "8/8/2r5/8/8/7k/8/7K b - - 0 1",
+      "sideToMove": "black",
+      "goal": "mate_in_1",
+      "solutionUci": [
+        "c6c1"
+      ],
+      "solutionSan": [
+        "Rc1#"
+      ],
+      "theme": "mate-in-one",
+      "material": "R",
+      "attackingPiece": "rook",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gicowd-0213",
+      "day": 213,
+      "fen": "2K5/5Q2/8/8/8/8/5R2/k7 w - - 0 1",
+      "sideToMove": "white",
+      "goal": "mate_in_1",
+      "solutionUci": [
+        "f7a2"
+      ],
+      "solutionSan": [
+        "Qa2#"
+      ],
+      "theme": "mate-in-one",
+      "material": "QR",
+      "attackingPiece": "queen",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gicowd-0214",
+      "day": 214,
+      "fen": "8/K4k2/8/8/4r3/8/8/1q6 b - - 0 1",
+      "sideToMove": "black",
+      "goal": "mate_in_1",
+      "solutionUci": [
+        "e4a4"
+      ],
+      "solutionSan": [
+        "Ra4#"
+      ],
+      "theme": "mate-in-one",
+      "material": "QR",
+      "attackingPiece": "rook",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gicowd-0215",
+      "day": 215,
+      "fen": "8/8/8/7k/2K5/6R1/Q7/8 w - - 0 1",
+      "sideToMove": "white",
+      "goal": "mate_in_1",
+      "solutionUci": [
+        "a2h2"
+      ],
+      "solutionSan": [
+        "Qh2#"
+      ],
+      "theme": "mate-in-one",
+      "material": "QR",
+      "attackingPiece": "queen",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gicowd-0216",
+      "day": 216,
+      "fen": "8/8/8/3r4/8/8/2k5/K7 b - - 0 1",
+      "sideToMove": "black",
+      "goal": "mate_in_1",
+      "solutionUci": [
+        "d5a5"
+      ],
+      "solutionSan": [
+        "Ra5#"
+      ],
+      "theme": "mate-in-one",
+      "material": "R",
+      "attackingPiece": "rook",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gicowd-0217",
+      "day": 217,
+      "fen": "1K6/8/8/8/8/6R1/7k/2Q5 w - - 0 1",
+      "sideToMove": "white",
+      "goal": "mate_in_1",
+      "solutionUci": [
+        "c1g1"
+      ],
+      "solutionSan": [
+        "Qg1#"
+      ],
+      "theme": "mate-in-one",
+      "material": "QR",
+      "attackingPiece": "queen",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gicowd-0218",
+      "day": 218,
+      "fen": "2K5/4q3/3k4/8/8/8/8/8 b - - 0 1",
+      "sideToMove": "black",
+      "goal": "mate_in_1",
+      "solutionUci": [
+        "e7c7"
+      ],
+      "solutionSan": [
+        "Qc7#"
+      ],
+      "theme": "mate-in-one",
+      "material": "Q",
+      "attackingPiece": "queen",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gicowd-0219",
+      "day": 219,
+      "fen": "7k/8/7K/8/7Q/8/8/8 w - - 0 1",
+      "sideToMove": "white",
+      "goal": "mate_in_1",
+      "solutionUci": [
+        "h4d8"
+      ],
+      "solutionSan": [
+        "Qd8#"
+      ],
+      "theme": "mate-in-one",
+      "material": "Q",
+      "attackingPiece": "queen",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gicowd-0220",
+      "day": 220,
+      "fen": "4q3/8/8/5K1k/3b4/8/8/8 b - - 0 1",
+      "sideToMove": "black",
+      "goal": "mate_in_1",
+      "solutionUci": [
+        "e8e5"
+      ],
+      "solutionSan": [
+        "Qe5#"
+      ],
+      "theme": "mate-in-one",
+      "material": "QB",
+      "attackingPiece": "queen",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gicowd-0221",
+      "day": 221,
+      "fen": "8/1K6/1B6/5Q2/8/8/8/7k w - - 0 1",
+      "sideToMove": "white",
+      "goal": "mate_in_1",
+      "solutionUci": [
+        "f5h3"
+      ],
+      "solutionSan": [
+        "Qh3#"
+      ],
+      "theme": "mate-in-one",
+      "material": "QB",
+      "attackingPiece": "queen",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gicowd-0222",
+      "day": 222,
+      "fen": "8/2r5/8/8/8/5k1K/8/8 b - - 0 1",
+      "sideToMove": "black",
+      "goal": "mate_in_1",
+      "solutionUci": [
+        "c7h7"
+      ],
+      "solutionSan": [
+        "Rh7#"
+      ],
+      "theme": "mate-in-one",
+      "material": "R",
+      "attackingPiece": "rook",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gicowd-0223",
+      "day": 223,
+      "fen": "2k5/K4R2/8/8/8/1Q6/8/8 w - - 0 1",
+      "sideToMove": "white",
+      "goal": "mate_in_1",
+      "solutionUci": [
+        "b3b8"
+      ],
+      "solutionSan": [
+        "Qb8#"
+      ],
+      "theme": "mate-in-one",
+      "material": "QR",
+      "attackingPiece": "queen",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gicowd-0224",
+      "day": 224,
+      "fen": "8/3q4/8/8/8/6k1/8/5K2 b - - 0 1",
+      "sideToMove": "black",
+      "goal": "mate_in_1",
+      "solutionUci": [
+        "d7d1"
+      ],
+      "solutionSan": [
+        "Qd1#"
+      ],
+      "theme": "mate-in-one",
+      "material": "Q",
+      "attackingPiece": "queen",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gicowd-0225",
+      "day": 225,
+      "fen": "8/8/8/2R5/8/6K1/8/6k1 w - - 0 1",
+      "sideToMove": "white",
+      "goal": "mate_in_1",
+      "solutionUci": [
+        "c5c1"
+      ],
+      "solutionSan": [
+        "Rc1#"
+      ],
+      "theme": "mate-in-one",
+      "material": "R",
+      "attackingPiece": "rook",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gicowd-0226",
+      "day": 226,
+      "fen": "4K3/8/4k3/8/8/1r6/8/8 b - - 0 1",
+      "sideToMove": "black",
+      "goal": "mate_in_1",
+      "solutionUci": [
+        "b3b8"
+      ],
+      "solutionSan": [
+        "Rb8#"
+      ],
+      "theme": "mate-in-one",
+      "material": "R",
+      "attackingPiece": "rook",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gicowd-0227",
+      "day": 227,
+      "fen": "6k1/4K3/8/8/3B4/8/2Q5/8 w - - 0 1",
+      "sideToMove": "white",
+      "goal": "mate_in_1",
+      "solutionUci": [
+        "c2g6"
+      ],
+      "solutionSan": [
+        "Qg6#"
+      ],
+      "theme": "mate-in-one",
+      "material": "QB",
+      "attackingPiece": "queen",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gicowd-0228",
+      "day": 228,
+      "fen": "3K4/5q2/7r/8/8/8/2k5/8 b - - 0 1",
+      "sideToMove": "black",
+      "goal": "mate_in_1",
+      "solutionUci": [
+        "h6h8"
+      ],
+      "solutionSan": [
+        "Rh8#"
+      ],
+      "theme": "mate-in-one",
+      "material": "QR",
+      "attackingPiece": "rook",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gicowd-0229",
+      "day": 229,
+      "fen": "3k4/8/3K4/8/8/6Q1/8/8 w - - 0 1",
+      "sideToMove": "white",
+      "goal": "mate_in_1",
+      "solutionUci": [
+        "g3g8"
+      ],
+      "solutionSan": [
+        "Qg8#"
+      ],
+      "theme": "mate-in-one",
+      "material": "Q",
+      "attackingPiece": "queen",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gicowd-0230",
+      "day": 230,
+      "fen": "2K5/7q/8/4r3/8/2k5/8/8 b - - 0 1",
+      "sideToMove": "black",
+      "goal": "mate_in_1",
+      "solutionUci": [
+        "e5e8"
+      ],
+      "solutionSan": [
+        "Re8#"
+      ],
+      "theme": "mate-in-one",
+      "material": "QR",
+      "attackingPiece": "rook",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gicowd-0231",
+      "day": 231,
+      "fen": "8/8/8/8/3Q1K1k/8/8/8 w - - 0 1",
+      "sideToMove": "white",
+      "goal": "mate_in_1",
+      "solutionUci": [
+        "d4h8"
+      ],
+      "solutionSan": [
+        "Qh8#"
+      ],
+      "theme": "mate-in-one",
+      "material": "Q",
+      "attackingPiece": "queen",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gicowd-0232",
+      "day": 232,
+      "fen": "K7/8/k7/8/8/7r/8/8 b - - 0 1",
+      "sideToMove": "black",
+      "goal": "mate_in_1",
+      "solutionUci": [
+        "h3h8"
+      ],
+      "solutionSan": [
+        "Rh8#"
+      ],
+      "theme": "mate-in-one",
+      "material": "R",
+      "attackingPiece": "rook",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gicowd-0233",
+      "day": 233,
+      "fen": "8/3Q4/7R/8/8/7K/8/7k w - - 0 1",
+      "sideToMove": "white",
+      "goal": "mate_in_1",
+      "solutionUci": [
+        "d7d1"
+      ],
+      "solutionSan": [
+        "Qd1#"
+      ],
+      "theme": "mate-in-one",
+      "material": "QR",
+      "attackingPiece": "queen",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gicowd-0234",
+      "day": 234,
+      "fen": "3kr3/8/8/8/8/8/2r5/7K b - - 0 1",
+      "sideToMove": "black",
+      "goal": "mate_in_1",
+      "solutionUci": [
+        "e8e1"
+      ],
+      "solutionSan": [
+        "Re1#"
+      ],
+      "theme": "mate-in-one",
+      "material": "RR",
+      "attackingPiece": "rook",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gicowd-0235",
+      "day": 235,
+      "fen": "8/8/8/8/2R5/7K/8/7k w - - 0 1",
+      "sideToMove": "white",
+      "goal": "mate_in_1",
+      "solutionUci": [
+        "c4c1"
+      ],
+      "solutionSan": [
+        "Rc1#"
+      ],
+      "theme": "mate-in-one",
+      "material": "R",
+      "attackingPiece": "rook",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gicowd-0236",
+      "day": 236,
+      "fen": "8/K7/1r6/8/1q6/8/8/7k b - - 0 1",
+      "sideToMove": "black",
+      "goal": "mate_in_1",
+      "solutionUci": [
+        "b4a5"
+      ],
+      "solutionSan": [
+        "Qa5#"
+      ],
+      "theme": "mate-in-one",
+      "material": "QR",
+      "attackingPiece": "queen",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gicowd-0237",
+      "day": 237,
+      "fen": "7k/5K2/8/Q7/8/8/8/8 w - - 0 1",
+      "sideToMove": "white",
+      "goal": "mate_in_1",
+      "solutionUci": [
+        "a5h5"
+      ],
+      "solutionSan": [
+        "Qh5#"
+      ],
+      "theme": "mate-in-one",
+      "material": "Q",
+      "attackingPiece": "queen",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gicowd-0238",
+      "day": 238,
+      "fen": "1K6/8/4k3/n2q4/8/8/8/8 b - - 0 1",
+      "sideToMove": "black",
+      "goal": "mate_in_1",
+      "solutionUci": [
+        "d5b7"
+      ],
+      "solutionSan": [
+        "Qb7#"
+      ],
+      "theme": "mate-in-one",
+      "material": "QN",
+      "attackingPiece": "queen",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gicowd-0239",
+      "day": 239,
+      "fen": "8/7Q/8/8/8/4K3/8/3k4 w - - 0 1",
+      "sideToMove": "white",
+      "goal": "mate_in_1",
+      "solutionUci": [
+        "h7b1"
+      ],
+      "solutionSan": [
+        "Qb1#"
+      ],
+      "theme": "mate-in-one",
+      "material": "Q",
+      "attackingPiece": "queen",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gicowd-0240",
+      "day": 240,
+      "fen": "5k2/7K/8/2q5/8/8/8/8 b - - 0 1",
+      "sideToMove": "black",
+      "goal": "mate_in_1",
+      "solutionUci": [
+        "c5h5"
+      ],
+      "solutionSan": [
+        "Qh5#"
+      ],
+      "theme": "mate-in-one",
+      "material": "Q",
+      "attackingPiece": "queen",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gicowd-0241",
+      "day": 241,
+      "fen": "8/8/8/8/8/4K3/R7/4k3 w - - 0 1",
+      "sideToMove": "white",
+      "goal": "mate_in_1",
+      "solutionUci": [
+        "a2a1"
+      ],
+      "solutionSan": [
+        "Ra1#"
+      ],
+      "theme": "mate-in-one",
+      "material": "R",
+      "attackingPiece": "rook",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gicowd-0242",
+      "day": 242,
+      "fen": "8/1q6/2b5/7K/5k2/8/8/8 b - - 0 1",
+      "sideToMove": "black",
+      "goal": "mate_in_1",
+      "solutionUci": [
+        "b7h7"
+      ],
+      "solutionSan": [
+        "Qh7#"
+      ],
+      "theme": "mate-in-one",
+      "material": "QB",
+      "attackingPiece": "queen",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gicowd-0243",
+      "day": 243,
+      "fen": "8/7k/1K6/8/6R1/2R5/8/8 w - - 0 1",
+      "sideToMove": "white",
+      "goal": "mate_in_1",
+      "solutionUci": [
+        "c3h3"
+      ],
+      "solutionSan": [
+        "Rh3#"
+      ],
+      "theme": "mate-in-one",
+      "material": "RR",
+      "attackingPiece": "rook",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gicowd-0244",
+      "day": 244,
+      "fen": "1k4b1/7q/3K4/8/8/8/8/8 b - - 0 1",
+      "sideToMove": "black",
+      "goal": "mate_in_1",
+      "solutionUci": [
+        "h7c7"
+      ],
+      "solutionSan": [
+        "Qc7#"
+      ],
+      "theme": "mate-in-one",
+      "material": "QB",
+      "attackingPiece": "queen",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gicowd-0245",
+      "day": 245,
+      "fen": "1k6/7Q/8/7K/8/4R3/8/8 w - - 0 1",
+      "sideToMove": "white",
+      "goal": "mate_in_1",
+      "solutionUci": [
+        "e3e8"
+      ],
+      "solutionSan": [
+        "Re8#"
+      ],
+      "theme": "mate-in-one",
+      "material": "QR",
+      "attackingPiece": "rook",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gicowd-0246",
+      "day": 246,
+      "fen": "8/8/5q2/8/8/5k2/8/5K2 b - - 0 1",
+      "sideToMove": "black",
+      "goal": "mate_in_1",
+      "solutionUci": [
+        "f6a1"
+      ],
+      "solutionSan": [
+        "Qa1#"
+      ],
+      "theme": "mate-in-one",
+      "material": "Q",
+      "attackingPiece": "queen",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gicowd-0247",
+      "day": 247,
+      "fen": "8/8/8/8/8/3K4/6R1/3k4 w - - 0 1",
+      "sideToMove": "white",
+      "goal": "mate_in_1",
+      "solutionUci": [
+        "g2g1"
+      ],
+      "solutionSan": [
+        "Rg1#"
+      ],
+      "theme": "mate-in-one",
+      "material": "R",
+      "attackingPiece": "rook",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gicowd-0248",
+      "day": 248,
+      "fen": "K1k5/8/8/8/4r3/8/8/8 b - - 0 1",
+      "sideToMove": "black",
+      "goal": "mate_in_1",
+      "solutionUci": [
+        "e4a4"
+      ],
+      "solutionSan": [
+        "Ra4#"
+      ],
+      "theme": "mate-in-one",
+      "material": "R",
+      "attackingPiece": "rook",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gicowd-0249",
+      "day": 249,
+      "fen": "8/8/8/5R2/7k/8/6K1/3R4 w - - 0 1",
+      "sideToMove": "white",
+      "goal": "mate_in_1",
+      "solutionUci": [
+        "d1d4"
+      ],
+      "solutionSan": [
+        "Rd4#"
+      ],
+      "theme": "mate-in-one",
+      "material": "RR",
+      "attackingPiece": "rook",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gicowd-0250",
+      "day": 250,
+      "fen": "8/k7/2K5/r7/3q4/8/8/8 b - - 0 1",
+      "sideToMove": "black",
+      "goal": "mate_in_1",
+      "solutionUci": [
+        "a5c5"
+      ],
+      "solutionSan": [
+        "Rc5#"
+      ],
+      "theme": "mate-in-one",
+      "material": "QR",
+      "attackingPiece": "rook",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gicowd-0251",
+      "day": 251,
+      "fen": "8/8/4Q3/8/8/1K6/8/2k5 w - - 0 1",
+      "sideToMove": "white",
+      "goal": "mate_in_1",
+      "solutionUci": [
+        "e6e1"
+      ],
+      "solutionSan": [
+        "Qe1#"
+      ],
+      "theme": "mate-in-one",
+      "material": "Q",
+      "attackingPiece": "queen",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gicowd-0252",
+      "day": 252,
+      "fen": "8/2r5/8/8/6r1/8/7K/4k3 b - - 0 1",
+      "sideToMove": "black",
+      "goal": "mate_in_1",
+      "solutionUci": [
+        "c7h7"
+      ],
+      "solutionSan": [
+        "Rh7#"
+      ],
+      "theme": "mate-in-one",
+      "material": "RR",
+      "attackingPiece": "rook",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gicowd-0253",
+      "day": 253,
+      "fen": "8/8/8/8/3N1K2/7k/8/3Q4 w - - 0 1",
+      "sideToMove": "white",
+      "goal": "mate_in_1",
+      "solutionUci": [
+        "d1h1"
+      ],
+      "solutionSan": [
+        "Qh1#"
+      ],
+      "theme": "mate-in-one",
+      "material": "QN",
+      "attackingPiece": "queen",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gicowd-0254",
+      "day": 254,
+      "fen": "4k3/8/8/8/8/q7/8/1K5b b - - 0 1",
+      "sideToMove": "black",
+      "goal": "mate_in_1",
+      "solutionUci": [
+        "h1e4"
+      ],
+      "solutionSan": [
+        "Be4#"
+      ],
+      "theme": "mate-in-one",
+      "material": "QB",
+      "attackingPiece": "bishop",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gicowd-0255",
+      "day": 255,
+      "fen": "8/8/8/8/8/1NK5/4k3/6Q1 w - - 0 1",
+      "sideToMove": "white",
+      "goal": "mate_in_1",
+      "solutionUci": [
+        "b3d4"
+      ],
+      "solutionSan": [
+        "Nd4#"
+      ],
+      "theme": "mate-in-one",
+      "material": "QN",
+      "attackingPiece": "knight",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gicowd-0256",
+      "day": 256,
+      "fen": "8/q7/8/8/8/3k4/8/4K3 b - - 0 1",
+      "sideToMove": "black",
+      "goal": "mate_in_1",
+      "solutionUci": [
+        "a7g1"
+      ],
+      "solutionSan": [
+        "Qg1#"
+      ],
+      "theme": "mate-in-one",
+      "material": "Q",
+      "attackingPiece": "queen",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gicowd-0257",
+      "day": 257,
+      "fen": "4k3/8/3K4/8/2B5/Q7/8/8 w - - 0 1",
+      "sideToMove": "white",
+      "goal": "mate_in_1",
+      "solutionUci": [
+        "a3a8"
+      ],
+      "solutionSan": [
+        "Qa8#"
+      ],
+      "theme": "mate-in-one",
+      "material": "QB",
+      "attackingPiece": "queen",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gicowd-0258",
+      "day": 258,
+      "fen": "6K1/8/6k1/8/8/8/8/3r4 b - - 0 1",
+      "sideToMove": "black",
+      "goal": "mate_in_1",
+      "solutionUci": [
+        "d1d8"
+      ],
+      "solutionSan": [
+        "Rd8#"
+      ],
+      "theme": "mate-in-one",
+      "material": "R",
+      "attackingPiece": "rook",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gicowd-0259",
+      "day": 259,
+      "fen": "2k5/6R1/2K5/8/8/8/8/8 w - - 0 1",
+      "sideToMove": "white",
+      "goal": "mate_in_1",
+      "solutionUci": [
+        "g7g8"
+      ],
+      "solutionSan": [
+        "Rg8#"
+      ],
+      "theme": "mate-in-one",
+      "material": "R",
+      "attackingPiece": "rook",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gicowd-0260",
+      "day": 260,
+      "fen": "8/8/K7/3n4/1qk5/8/8/8 b - - 0 1",
+      "sideToMove": "black",
+      "goal": "mate_in_1",
+      "solutionUci": [
+        "b4b6"
+      ],
+      "solutionSan": [
+        "Qb6#"
+      ],
+      "theme": "mate-in-one",
+      "material": "QN",
+      "attackingPiece": "queen",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gicowd-0261",
+      "day": 261,
+      "fen": "8/8/8/8/8/8/5K1k/1Q6 w - - 0 1",
+      "sideToMove": "white",
+      "goal": "mate_in_1",
+      "solutionUci": [
+        "b1h7"
+      ],
+      "solutionSan": [
+        "Qh7#"
+      ],
+      "theme": "mate-in-one",
+      "material": "Q",
+      "attackingPiece": "queen",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gicowd-0262",
+      "day": 262,
+      "fen": "7K/5k2/8/8/8/8/3r4/8 b - - 0 1",
+      "sideToMove": "black",
+      "goal": "mate_in_1",
+      "solutionUci": [
+        "d2h2"
+      ],
+      "solutionSan": [
+        "Rh2#"
+      ],
+      "theme": "mate-in-one",
+      "material": "R",
+      "attackingPiece": "rook",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gicowd-0263",
+      "day": 263,
+      "fen": "2k5/8/2K5/8/8/1Q6/8/8 w - - 0 1",
+      "sideToMove": "white",
+      "goal": "mate_in_1",
+      "solutionUci": [
+        "b3g8"
+      ],
+      "solutionSan": [
+        "Qg8#"
+      ],
+      "theme": "mate-in-one",
+      "material": "Q",
+      "attackingPiece": "queen",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gicowd-0264",
+      "day": 264,
+      "fen": "8/1k3q2/8/8/8/8/3r4/7K b - - 0 1",
+      "sideToMove": "black",
+      "goal": "mate_in_1",
+      "solutionUci": [
+        "f7f1"
+      ],
+      "solutionSan": [
+        "Qf1#"
+      ],
+      "theme": "mate-in-one",
+      "material": "QR",
+      "attackingPiece": "queen",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gicowd-0265",
+      "day": 265,
+      "fen": "8/7k/5K2/8/8/6Q1/8/8 w - - 0 1",
+      "sideToMove": "white",
+      "goal": "mate_in_1",
+      "solutionUci": [
+        "g3g7"
+      ],
+      "solutionSan": [
+        "Qg7#"
+      ],
+      "theme": "mate-in-one",
+      "material": "Q",
+      "attackingPiece": "queen",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gicowd-0266",
+      "day": 266,
+      "fen": "8/8/7K/8/6q1/2r5/3k4/8 b - - 0 1",
+      "sideToMove": "black",
+      "goal": "mate_in_1",
+      "solutionUci": [
+        "c3h3"
+      ],
+      "solutionSan": [
+        "Rh3#"
+      ],
+      "theme": "mate-in-one",
+      "material": "QR",
+      "attackingPiece": "rook",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gicowd-0267",
+      "day": 267,
+      "fen": "k7/8/7K/8/3R4/1R6/8/8 w - - 0 1",
+      "sideToMove": "white",
+      "goal": "mate_in_1",
+      "solutionUci": [
+        "d4a4"
+      ],
+      "solutionSan": [
+        "Ra4#"
+      ],
+      "theme": "mate-in-one",
+      "material": "RR",
+      "attackingPiece": "rook",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gicowd-0268",
+      "day": 268,
+      "fen": "2K5/8/3k4/8/1r1q4/8/8/8 b - - 0 1",
+      "sideToMove": "black",
+      "goal": "mate_in_1",
+      "solutionUci": [
+        "d4h8"
+      ],
+      "solutionSan": [
+        "Qh8#"
+      ],
+      "theme": "mate-in-one",
+      "material": "QR",
+      "attackingPiece": "queen",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gicowd-0269",
+      "day": 269,
+      "fen": "k7/8/K7/8/8/6Q1/8/8 w - - 0 1",
+      "sideToMove": "white",
+      "goal": "mate_in_1",
+      "solutionUci": [
+        "g3g8"
+      ],
+      "solutionSan": [
+        "Qg8#"
+      ],
+      "theme": "mate-in-one",
+      "material": "Q",
+      "attackingPiece": "queen",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gicowd-0270",
+      "day": 270,
+      "fen": "6k1/8/6bK/3q4/8/8/8/8 b - - 0 1",
+      "sideToMove": "black",
+      "goal": "mate_in_1",
+      "solutionUci": [
+        "d5h5"
+      ],
+      "solutionSan": [
+        "Qh5#"
+      ],
+      "theme": "mate-in-one",
+      "material": "QB",
+      "attackingPiece": "queen",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gicowd-0271",
+      "day": 271,
+      "fen": "8/3R4/1Q6/8/8/8/k6K/8 w - - 0 1",
+      "sideToMove": "white",
+      "goal": "mate_in_1",
+      "solutionUci": [
+        "d7a7"
+      ],
+      "solutionSan": [
+        "Ra7#"
+      ],
+      "theme": "mate-in-one",
+      "material": "QR",
+      "attackingPiece": "rook",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gicowd-0272",
+      "day": 272,
+      "fen": "8/8/8/8/8/5r2/2k5/K7 b - - 0 1",
+      "sideToMove": "black",
+      "goal": "mate_in_1",
+      "solutionUci": [
+        "f3a3"
+      ],
+      "solutionSan": [
+        "Ra3#"
+      ],
+      "theme": "mate-in-one",
+      "material": "R",
+      "attackingPiece": "rook",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gicowd-0273",
+      "day": 273,
+      "fen": "7Q/8/8/8/2K5/k7/8/8 w - - 0 1",
+      "sideToMove": "white",
+      "goal": "mate_in_1",
+      "solutionUci": [
+        "h8a1"
+      ],
+      "solutionSan": [
+        "Qa1#"
+      ],
+      "theme": "mate-in-one",
+      "material": "Q",
+      "attackingPiece": "queen",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gicowd-0274",
+      "day": 274,
+      "fen": "8/8/8/3q4/8/7k/8/6K1 b - - 0 1",
+      "sideToMove": "black",
+      "goal": "mate_in_1",
+      "solutionUci": [
+        "d5g2"
+      ],
+      "solutionSan": [
+        "Qg2#"
+      ],
+      "theme": "mate-in-one",
+      "material": "Q",
+      "attackingPiece": "queen",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gicowd-0275",
+      "day": 275,
+      "fen": "8/6R1/8/8/8/3K4/8/3k4 w - - 0 1",
+      "sideToMove": "white",
+      "goal": "mate_in_1",
+      "solutionUci": [
+        "g7g1"
+      ],
+      "solutionSan": [
+        "Rg1#"
+      ],
+      "theme": "mate-in-one",
+      "material": "R",
+      "attackingPiece": "rook",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gicowd-0276",
+      "day": 276,
+      "fen": "1q2r3/8/8/8/2k5/K7/8/8 b - - 0 1",
+      "sideToMove": "black",
+      "goal": "mate_in_1",
+      "solutionUci": [
+        "b8b3"
+      ],
+      "solutionSan": [
+        "Qb3#"
+      ],
+      "theme": "mate-in-one",
+      "material": "QR",
+      "attackingPiece": "queen",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gicowd-0277",
+      "day": 277,
+      "fen": "7k/8/6K1/8/8/8/2R5/8 w - - 0 1",
+      "sideToMove": "white",
+      "goal": "mate_in_1",
+      "solutionUci": [
+        "c2c8"
+      ],
+      "solutionSan": [
+        "Rc8#"
+      ],
+      "theme": "mate-in-one",
+      "material": "R",
+      "attackingPiece": "rook",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gicowd-0278",
+      "day": 278,
+      "fen": "7K/5k2/8/8/1r6/8/8/8 b - - 0 1",
+      "sideToMove": "black",
+      "goal": "mate_in_1",
+      "solutionUci": [
+        "b4h4"
+      ],
+      "solutionSan": [
+        "Rh4#"
+      ],
+      "theme": "mate-in-one",
+      "material": "R",
+      "attackingPiece": "rook",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gicowd-0279",
+      "day": 279,
+      "fen": "5k2/2Q1R2K/8/8/8/8/8/8 w - - 0 1",
+      "sideToMove": "white",
+      "goal": "mate_in_1",
+      "solutionUci": [
+        "c7d8"
+      ],
+      "solutionSan": [
+        "Qd8#"
+      ],
+      "theme": "mate-in-one",
+      "material": "QR",
+      "attackingPiece": "queen",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gicowd-0280",
+      "day": 280,
+      "fen": "8/8/5r2/8/8/3k4/4r3/2K5 b - - 0 1",
+      "sideToMove": "black",
+      "goal": "mate_in_1",
+      "solutionUci": [
+        "f6f1"
+      ],
+      "solutionSan": [
+        "Rf1#"
+      ],
+      "theme": "mate-in-one",
+      "material": "RR",
+      "attackingPiece": "rook",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gicowd-0281",
+      "day": 281,
+      "fen": "8/8/2K2Q2/7k/B7/8/8/8 w - - 0 1",
+      "sideToMove": "white",
+      "goal": "mate_in_1",
+      "solutionUci": [
+        "a4d1"
+      ],
+      "solutionSan": [
+        "Bd1#"
+      ],
+      "theme": "mate-in-one",
+      "material": "QB",
+      "attackingPiece": "bishop",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gicowd-0282",
+      "day": 282,
+      "fen": "8/8/8/3k3K/5q2/6r1/8/8 b - - 0 1",
+      "sideToMove": "black",
+      "goal": "mate_in_1",
+      "solutionUci": [
+        "f4g5"
+      ],
+      "solutionSan": [
+        "Qg5#"
+      ],
+      "theme": "mate-in-one",
+      "material": "QR",
+      "attackingPiece": "queen",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gicowd-0283",
+      "day": 283,
+      "fen": "8/7Q/8/8/8/8/k1K5/8 w - - 0 1",
+      "sideToMove": "white",
+      "goal": "mate_in_1",
+      "solutionUci": [
+        "h7a7"
+      ],
+      "solutionSan": [
+        "Qa7#"
+      ],
+      "theme": "mate-in-one",
+      "material": "Q",
+      "attackingPiece": "queen",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gicowd-0284",
+      "day": 284,
+      "fen": "8/5k1K/8/8/8/8/2r5/8 b - - 0 1",
+      "sideToMove": "black",
+      "goal": "mate_in_1",
+      "solutionUci": [
+        "c2h2"
+      ],
+      "solutionSan": [
+        "Rh2#"
+      ],
+      "theme": "mate-in-one",
+      "material": "R",
+      "attackingPiece": "rook",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gicowd-0285",
+      "day": 285,
+      "fen": "6R1/8/8/8/8/2Q5/7k/K7 w - - 0 1",
+      "sideToMove": "white",
+      "goal": "mate_in_1",
+      "solutionUci": [
+        "c3h8"
+      ],
+      "solutionSan": [
+        "Qh8#"
+      ],
+      "theme": "mate-in-one",
+      "material": "QR",
+      "attackingPiece": "queen",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gicowd-0286",
+      "day": 286,
+      "fen": "8/2kq4/K7/8/8/8/8/8 b - - 0 1",
+      "sideToMove": "black",
+      "goal": "mate_in_1",
+      "solutionUci": [
+        "d7a4"
+      ],
+      "solutionSan": [
+        "Qa4#"
+      ],
+      "theme": "mate-in-one",
+      "material": "Q",
+      "attackingPiece": "queen",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gicowd-0287",
+      "day": 287,
+      "fen": "6k1/8/6K1/8/8/4R3/8/8 w - - 0 1",
+      "sideToMove": "white",
+      "goal": "mate_in_1",
+      "solutionUci": [
+        "e3e8"
+      ],
+      "solutionSan": [
+        "Re8#"
+      ],
+      "theme": "mate-in-one",
+      "material": "R",
+      "attackingPiece": "rook",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gicowd-0288",
+      "day": 288,
+      "fen": "8/r7/8/8/8/6k1/8/7K b - - 0 1",
+      "sideToMove": "black",
+      "goal": "mate_in_1",
+      "solutionUci": [
+        "a7a1"
+      ],
+      "solutionSan": [
+        "Ra1#"
+      ],
+      "theme": "mate-in-one",
+      "material": "R",
+      "attackingPiece": "rook",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gicowd-0289",
+      "day": 289,
+      "fen": "5Q2/8/8/8/8/2K5/8/3k4 w - - 0 1",
+      "sideToMove": "white",
+      "goal": "mate_in_1",
+      "solutionUci": [
+        "f8f1"
+      ],
+      "solutionSan": [
+        "Qf1#"
+      ],
+      "theme": "mate-in-one",
+      "material": "Q",
+      "attackingPiece": "queen",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gicowd-0290",
+      "day": 290,
+      "fen": "1k6/1r6/8/8/K7/8/8/2q5 b - - 0 1",
+      "sideToMove": "black",
+      "goal": "mate_in_1",
+      "solutionUci": [
+        "c1a1"
+      ],
+      "solutionSan": [
+        "Qa1#"
+      ],
+      "theme": "mate-in-one",
+      "material": "QR",
+      "attackingPiece": "queen",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gicowd-0291",
+      "day": 291,
+      "fen": "8/8/8/8/k1K5/8/8/1R6 w - - 0 1",
+      "sideToMove": "white",
+      "goal": "mate_in_1",
+      "solutionUci": [
+        "b1a1"
+      ],
+      "solutionSan": [
+        "Ra1#"
+      ],
+      "theme": "mate-in-one",
+      "material": "R",
+      "attackingPiece": "rook",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gicowd-0292",
+      "day": 292,
+      "fen": "8/8/8/8/8/8/7K/q4kr1 b - - 0 1",
+      "sideToMove": "black",
+      "goal": "mate_in_1",
+      "solutionUci": [
+        "a1h8"
+      ],
+      "solutionSan": [
+        "Qh8#"
+      ],
+      "theme": "mate-in-one",
+      "material": "QR",
+      "attackingPiece": "queen",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gicowd-0293",
+      "day": 293,
+      "fen": "8/8/8/7B/7k/8/6Q1/K7 w - - 0 1",
+      "sideToMove": "white",
+      "goal": "mate_in_1",
+      "solutionUci": [
+        "g2g4"
+      ],
+      "solutionSan": [
+        "Qg4#"
+      ],
+      "theme": "mate-in-one",
+      "material": "QB",
+      "attackingPiece": "queen",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gicowd-0294",
+      "day": 294,
+      "fen": "8/8/8/8/8/8/K1k5/4q3 b - - 0 1",
+      "sideToMove": "black",
+      "goal": "mate_in_1",
+      "solutionUci": [
+        "e1a5"
+      ],
+      "solutionSan": [
+        "Qa5#"
+      ],
+      "theme": "mate-in-one",
+      "material": "Q",
+      "attackingPiece": "queen",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gicowd-0295",
+      "day": 295,
+      "fen": "7k/5K2/8/8/8/8/Q7/8 w - - 0 1",
+      "sideToMove": "white",
+      "goal": "mate_in_1",
+      "solutionUci": [
+        "a2h2"
+      ],
+      "solutionSan": [
+        "Qh2#"
+      ],
+      "theme": "mate-in-one",
+      "material": "Q",
+      "attackingPiece": "queen",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gicowd-0296",
+      "day": 296,
+      "fen": "8/8/8/6r1/5k2/8/7q/4K3 b - - 0 1",
+      "sideToMove": "black",
+      "goal": "mate_in_1",
+      "solutionUci": [
+        "g5g1"
+      ],
+      "solutionSan": [
+        "Rg1#"
+      ],
+      "theme": "mate-in-one",
+      "material": "QR",
+      "attackingPiece": "rook",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gicowd-0297",
+      "day": 297,
+      "fen": "8/8/6K1/7R/6k1/7R/8/8 w - - 0 1",
+      "sideToMove": "white",
+      "goal": "mate_in_1",
+      "solutionUci": [
+        "h5h4"
+      ],
+      "solutionSan": [
+        "R5h4#"
+      ],
+      "theme": "mate-in-one",
+      "material": "RR",
+      "attackingPiece": "rook",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gicowd-0298",
+      "day": 298,
+      "fen": "8/8/4k3/7r/8/8/3r4/K7 b - - 0 1",
+      "sideToMove": "black",
+      "goal": "mate_in_1",
+      "solutionUci": [
+        "h5h1"
+      ],
+      "solutionSan": [
+        "Rh1#"
+      ],
+      "theme": "mate-in-one",
+      "material": "RR",
+      "attackingPiece": "rook",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gicowd-0299",
+      "day": 299,
+      "fen": "8/8/8/8/8/2Q5/5K1k/3B4 w - - 0 1",
+      "sideToMove": "white",
+      "goal": "mate_in_1",
+      "solutionUci": [
+        "c3h8"
+      ],
+      "solutionSan": [
+        "Qh8#"
+      ],
+      "theme": "mate-in-one",
+      "material": "QB",
+      "attackingPiece": "queen",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gicowd-0300",
+      "day": 300,
+      "fen": "7K/8/8/q7/6r1/2k5/8/8 b - - 0 1",
+      "sideToMove": "black",
+      "goal": "mate_in_1",
+      "solutionUci": [
+        "a5h5"
+      ],
+      "solutionSan": [
+        "Qh5#"
+      ],
+      "theme": "mate-in-one",
+      "material": "QR",
+      "attackingPiece": "queen",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gicowd-0301",
+      "day": 301,
+      "fen": "8/8/8/8/3Q4/8/6R1/1K2k3 w - - 0 1",
+      "sideToMove": "white",
+      "goal": "mate_in_1",
+      "solutionUci": [
+        "d4g1"
+      ],
+      "solutionSan": [
+        "Qg1#"
+      ],
+      "theme": "mate-in-one",
+      "material": "QR",
+      "attackingPiece": "queen",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gicowd-0302",
+      "day": 302,
+      "fen": "8/8/8/1r6/8/6k1/8/6K1 b - - 0 1",
+      "sideToMove": "black",
+      "goal": "mate_in_1",
+      "solutionUci": [
+        "b5b1"
+      ],
+      "solutionSan": [
+        "Rb1#"
+      ],
+      "theme": "mate-in-one",
+      "material": "R",
+      "attackingPiece": "rook",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gicowd-0303",
+      "day": 303,
+      "fen": "8/k1K5/8/8/5Q2/8/8/8 w - - 0 1",
+      "sideToMove": "white",
+      "goal": "mate_in_1",
+      "solutionUci": [
+        "f4a4"
+      ],
+      "solutionSan": [
+        "Qa4#"
+      ],
+      "theme": "mate-in-one",
+      "material": "Q",
+      "attackingPiece": "queen",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gicowd-0304",
+      "day": 304,
+      "fen": "2q5/K7/2k5/8/8/8/8/5b2 b - - 0 1",
+      "sideToMove": "black",
+      "goal": "mate_in_1",
+      "solutionUci": [
+        "c8b7"
+      ],
+      "solutionSan": [
+        "Qb7#"
+      ],
+      "theme": "mate-in-one",
+      "material": "QB",
+      "attackingPiece": "queen",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gicowd-0305",
+      "day": 305,
+      "fen": "6R1/8/8/8/8/K7/8/k7 w - - 0 1",
+      "sideToMove": "white",
+      "goal": "mate_in_1",
+      "solutionUci": [
+        "g8g1"
+      ],
+      "solutionSan": [
+        "Rg1#"
+      ],
+      "theme": "mate-in-one",
+      "material": "R",
+      "attackingPiece": "rook",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gicowd-0306",
+      "day": 306,
+      "fen": "1K6/8/1k6/8/6q1/8/8/8 b - - 0 1",
+      "sideToMove": "black",
+      "goal": "mate_in_1",
+      "solutionUci": [
+        "g4g8"
+      ],
+      "solutionSan": [
+        "Qg8#"
+      ],
+      "theme": "mate-in-one",
+      "material": "Q",
+      "attackingPiece": "queen",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gicowd-0307",
+      "day": 307,
+      "fen": "8/8/8/8/2R5/6K1/8/6k1 w - - 0 1",
+      "sideToMove": "white",
+      "goal": "mate_in_1",
+      "solutionUci": [
+        "c4c1"
+      ],
+      "solutionSan": [
+        "Rc1#"
+      ],
+      "theme": "mate-in-one",
+      "material": "R",
+      "attackingPiece": "rook",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gicowd-0308",
+      "day": 308,
+      "fen": "4r3/8/8/8/8/8/8/K1k5 b - - 0 1",
+      "sideToMove": "black",
+      "goal": "mate_in_1",
+      "solutionUci": [
+        "e8a8"
+      ],
+      "solutionSan": [
+        "Ra8#"
+      ],
+      "theme": "mate-in-one",
+      "material": "R",
+      "attackingPiece": "rook",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gicowd-0309",
+      "day": 309,
+      "fen": "8/8/8/8/8/3R4/8/k1K5 w - - 0 1",
+      "sideToMove": "white",
+      "goal": "mate_in_1",
+      "solutionUci": [
+        "d3a3"
+      ],
+      "solutionSan": [
+        "Ra3#"
+      ],
+      "theme": "mate-in-one",
+      "material": "R",
+      "attackingPiece": "rook",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gicowd-0310",
+      "day": 310,
+      "fen": "5q2/7b/8/8/8/8/3k4/K7 b - - 0 1",
+      "sideToMove": "black",
+      "goal": "mate_in_1",
+      "solutionUci": [
+        "f8a3"
+      ],
+      "solutionSan": [
+        "Qa3#"
+      ],
+      "theme": "mate-in-one",
+      "material": "QB",
+      "attackingPiece": "queen",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gicowd-0311",
+      "day": 311,
+      "fen": "1Q3K1k/8/8/8/8/8/8/8 w - - 0 1",
+      "sideToMove": "white",
+      "goal": "mate_in_1",
+      "solutionUci": [
+        "b8h2"
+      ],
+      "solutionSan": [
+        "Qh2#"
+      ],
+      "theme": "mate-in-one",
+      "material": "Q",
+      "attackingPiece": "queen",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gicowd-0312",
+      "day": 312,
+      "fen": "8/8/8/8/3r4/1k6/8/1K6 b - - 0 1",
+      "sideToMove": "black",
+      "goal": "mate_in_1",
+      "solutionUci": [
+        "d4d1"
+      ],
+      "solutionSan": [
+        "Rd1#"
+      ],
+      "theme": "mate-in-one",
+      "material": "R",
+      "attackingPiece": "rook",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gicowd-0313",
+      "day": 313,
+      "fen": "8/8/8/8/8/1Q6/2N2K2/7k w - - 0 1",
+      "sideToMove": "white",
+      "goal": "mate_in_1",
+      "solutionUci": [
+        "b3h3"
+      ],
+      "solutionSan": [
+        "Qh3#"
+      ],
+      "theme": "mate-in-one",
+      "material": "QN",
+      "attackingPiece": "queen",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gicowd-0314",
+      "day": 314,
+      "fen": "7K/5k2/8/8/8/6r1/8/8 b - - 0 1",
+      "sideToMove": "black",
+      "goal": "mate_in_1",
+      "solutionUci": [
+        "g3h3"
+      ],
+      "solutionSan": [
+        "Rh3#"
+      ],
+      "theme": "mate-in-one",
+      "material": "R",
+      "attackingPiece": "rook",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gicowd-0315",
+      "day": 315,
+      "fen": "3K4/8/8/6Q1/8/1R6/8/7k w - - 0 1",
+      "sideToMove": "white",
+      "goal": "mate_in_1",
+      "solutionUci": [
+        "b3h3"
+      ],
+      "solutionSan": [
+        "Rh3#"
+      ],
+      "theme": "mate-in-one",
+      "material": "QR",
+      "attackingPiece": "rook",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gicowd-0316",
+      "day": 316,
+      "fen": "8/8/8/4r3/8/8/8/K1k5 b - - 0 1",
+      "sideToMove": "black",
+      "goal": "mate_in_1",
+      "solutionUci": [
+        "e5a5"
+      ],
+      "solutionSan": [
+        "Ra5#"
+      ],
+      "theme": "mate-in-one",
+      "material": "R",
+      "attackingPiece": "rook",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gicowd-0317",
+      "day": 317,
+      "fen": "k7/8/1Q4R1/8/8/8/4K3/8 w - - 0 1",
+      "sideToMove": "white",
+      "goal": "mate_in_1",
+      "solutionUci": [
+        "g6g8"
+      ],
+      "solutionSan": [
+        "Rg8#"
+      ],
+      "theme": "mate-in-one",
+      "material": "QR",
+      "attackingPiece": "rook",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gicowd-0318",
+      "day": 318,
+      "fen": "8/8/8/8/8/3r4/8/5k1K b - - 0 1",
+      "sideToMove": "black",
+      "goal": "mate_in_1",
+      "solutionUci": [
+        "d3h3"
+      ],
+      "solutionSan": [
+        "Rh3#"
+      ],
+      "theme": "mate-in-one",
+      "material": "R",
+      "attackingPiece": "rook",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gicowd-0319",
+      "day": 319,
+      "fen": "3k4/8/3K4/8/8/5R2/8/8 w - - 0 1",
+      "sideToMove": "white",
+      "goal": "mate_in_1",
+      "solutionUci": [
+        "f3f8"
+      ],
+      "solutionSan": [
+        "Rf8#"
+      ],
+      "theme": "mate-in-one",
+      "material": "R",
+      "attackingPiece": "rook",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gicowd-0320",
+      "day": 320,
+      "fen": "1K6/8/k7/8/8/5q2/8/8 b - - 0 1",
+      "sideToMove": "black",
+      "goal": "mate_in_1",
+      "solutionUci": [
+        "f3b7"
+      ],
+      "solutionSan": [
+        "Qb7#"
+      ],
+      "theme": "mate-in-one",
+      "material": "Q",
+      "attackingPiece": "queen",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gicowd-0321",
+      "day": 321,
+      "fen": "7k/4R3/8/8/4K3/8/5R2/8 w - - 0 1",
+      "sideToMove": "white",
+      "goal": "mate_in_1",
+      "solutionUci": [
+        "f2f8"
+      ],
+      "solutionSan": [
+        "Rf8#"
+      ],
+      "theme": "mate-in-one",
+      "material": "RR",
+      "attackingPiece": "rook",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gicowd-0322",
+      "day": 322,
+      "fen": "8/r7/8/8/8/3k4/8/3K4 b - - 0 1",
+      "sideToMove": "black",
+      "goal": "mate_in_1",
+      "solutionUci": [
+        "a7a1"
+      ],
+      "solutionSan": [
+        "Ra1#"
+      ],
+      "theme": "mate-in-one",
+      "material": "R",
+      "attackingPiece": "rook",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gicowd-0323",
+      "day": 323,
+      "fen": "7k/8/7K/8/8/8/8/7Q w - - 0 1",
+      "sideToMove": "white",
+      "goal": "mate_in_1",
+      "solutionUci": [
+        "h1a8"
+      ],
+      "solutionSan": [
+        "Qa8#"
+      ],
+      "theme": "mate-in-one",
+      "material": "Q",
+      "attackingPiece": "queen",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gicowd-0324",
+      "day": 324,
+      "fen": "8/8/7q/4K3/2b5/6k1/8/8 b - - 0 1",
+      "sideToMove": "black",
+      "goal": "mate_in_1",
+      "solutionUci": [
+        "h6f4"
+      ],
+      "solutionSan": [
+        "Qf4#"
+      ],
+      "theme": "mate-in-one",
+      "material": "QB",
+      "attackingPiece": "queen",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gicowd-0325",
+      "day": 325,
+      "fen": "8/8/5K1k/8/1R6/8/8/8 w - - 0 1",
+      "sideToMove": "white",
+      "goal": "mate_in_1",
+      "solutionUci": [
+        "b4h4"
+      ],
+      "solutionSan": [
+        "Rh4#"
+      ],
+      "theme": "mate-in-one",
+      "material": "R",
+      "attackingPiece": "rook",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gicowd-0326",
+      "day": 326,
+      "fen": "6r1/8/1k6/8/8/8/7r/1K6 b - - 0 1",
+      "sideToMove": "black",
+      "goal": "mate_in_1",
+      "solutionUci": [
+        "g8g1"
+      ],
+      "solutionSan": [
+        "Rg1#"
+      ],
+      "theme": "mate-in-one",
+      "material": "RR",
+      "attackingPiece": "rook",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gicowd-0327",
+      "day": 327,
+      "fen": "8/8/8/7Q/8/8/8/k1K5 w - - 0 1",
+      "sideToMove": "white",
+      "goal": "mate_in_1",
+      "solutionUci": [
+        "h5a5"
+      ],
+      "solutionSan": [
+        "Qa5#"
+      ],
+      "theme": "mate-in-one",
+      "material": "Q",
+      "attackingPiece": "queen",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gicowd-0328",
+      "day": 328,
+      "fen": "8/q7/8/2n5/8/5k2/8/5K2 b - - 0 1",
+      "sideToMove": "black",
+      "goal": "mate_in_1",
+      "solutionUci": [
+        "a7a1"
+      ],
+      "solutionSan": [
+        "Qa1#"
+      ],
+      "theme": "mate-in-one",
+      "material": "QN",
+      "attackingPiece": "queen",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gicowd-0329",
+      "day": 329,
+      "fen": "k7/8/K7/2R5/8/8/8/8 w - - 0 1",
+      "sideToMove": "white",
+      "goal": "mate_in_1",
+      "solutionUci": [
+        "c5c8"
+      ],
+      "solutionSan": [
+        "Rc8#"
+      ],
+      "theme": "mate-in-one",
+      "material": "R",
+      "attackingPiece": "rook",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gicowd-0330",
+      "day": 330,
+      "fen": "8/8/2k5/K7/8/8/8/1q6 b - - 0 1",
+      "sideToMove": "black",
+      "goal": "mate_in_1",
+      "solutionUci": [
+        "b1b5"
+      ],
+      "solutionSan": [
+        "Qb5#"
+      ],
+      "theme": "mate-in-one",
+      "material": "Q",
+      "attackingPiece": "queen",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gicowd-0331",
+      "day": 331,
+      "fen": "4Q3/2K5/k7/8/8/8/6N1/8 w - - 0 1",
+      "sideToMove": "white",
+      "goal": "mate_in_1",
+      "solutionUci": [
+        "e8a4"
+      ],
+      "solutionSan": [
+        "Qa4#"
+      ],
+      "theme": "mate-in-one",
+      "material": "QN",
+      "attackingPiece": "queen",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gicowd-0332",
+      "day": 332,
+      "fen": "8/8/8/1q6/3n4/8/8/2k1K3 b - - 0 1",
+      "sideToMove": "black",
+      "goal": "mate_in_1",
+      "solutionUci": [
+        "b5e2"
+      ],
+      "solutionSan": [
+        "Qe2#"
+      ],
+      "theme": "mate-in-one",
+      "material": "QN",
+      "attackingPiece": "queen",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gicowd-0333",
+      "day": 333,
+      "fen": "8/8/5K2/7k/8/8/8/2Q5 w - - 0 1",
+      "sideToMove": "white",
+      "goal": "mate_in_1",
+      "solutionUci": [
+        "c1g5"
+      ],
+      "solutionSan": [
+        "Qg5#"
+      ],
+      "theme": "mate-in-one",
+      "material": "Q",
+      "attackingPiece": "queen",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gicowd-0334",
+      "day": 334,
+      "fen": "5q2/8/8/8/8/1k6/8/1K6 b - - 0 1",
+      "sideToMove": "black",
+      "goal": "mate_in_1",
+      "solutionUci": [
+        "f8f1"
+      ],
+      "solutionSan": [
+        "Qf1#"
+      ],
+      "theme": "mate-in-one",
+      "material": "Q",
+      "attackingPiece": "queen",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gicowd-0335",
+      "day": 335,
+      "fen": "4k3/6Q1/8/8/1B6/8/8/1K6 w - - 0 1",
+      "sideToMove": "white",
+      "goal": "mate_in_1",
+      "solutionUci": [
+        "g7e7"
+      ],
+      "solutionSan": [
+        "Qe7#"
+      ],
+      "theme": "mate-in-one",
+      "material": "QB",
+      "attackingPiece": "queen",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gicowd-0336",
+      "day": 336,
+      "fen": "8/8/5q2/b7/4k3/8/4K3/8 b - - 0 1",
+      "sideToMove": "black",
+      "goal": "mate_in_1",
+      "solutionUci": [
+        "f6f3"
+      ],
+      "solutionSan": [
+        "Qf3#"
+      ],
+      "theme": "mate-in-one",
+      "material": "QB",
+      "attackingPiece": "queen",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gicowd-0337",
+      "day": 337,
+      "fen": "8/8/8/6R1/8/5K1k/8/8 w - - 0 1",
+      "sideToMove": "white",
+      "goal": "mate_in_1",
+      "solutionUci": [
+        "g5h5"
+      ],
+      "solutionSan": [
+        "Rh5#"
+      ],
+      "theme": "mate-in-one",
+      "material": "R",
+      "attackingPiece": "rook",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gicowd-0338",
+      "day": 338,
+      "fen": "8/8/8/8/8/3q4/5k1K/8 b - - 0 1",
+      "sideToMove": "black",
+      "goal": "mate_in_1",
+      "solutionUci": [
+        "d3h7"
+      ],
+      "solutionSan": [
+        "Qh7#"
+      ],
+      "theme": "mate-in-one",
+      "material": "Q",
+      "attackingPiece": "queen",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gicowd-0339",
+      "day": 339,
+      "fen": "3R4/5K2/8/8/8/1Q6/8/2k5 w - - 0 1",
+      "sideToMove": "white",
+      "goal": "mate_in_1",
+      "solutionUci": [
+        "d8d1"
+      ],
+      "solutionSan": [
+        "Rd1#"
+      ],
+      "theme": "mate-in-one",
+      "material": "QR",
+      "attackingPiece": "rook",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gicowd-0340",
+      "day": 340,
+      "fen": "8/7K/k7/8/8/6r1/8/3r4 b - - 0 1",
+      "sideToMove": "black",
+      "goal": "mate_in_1",
+      "solutionUci": [
+        "d1h1"
+      ],
+      "solutionSan": [
+        "Rh1#"
+      ],
+      "theme": "mate-in-one",
+      "material": "RR",
+      "attackingPiece": "rook",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gicowd-0341",
+      "day": 341,
+      "fen": "8/8/8/8/8/1K6/6Q1/2k5 w - - 0 1",
+      "sideToMove": "white",
+      "goal": "mate_in_1",
+      "solutionUci": [
+        "g2c2"
+      ],
+      "solutionSan": [
+        "Qc2#"
+      ],
+      "theme": "mate-in-one",
+      "material": "Q",
+      "attackingPiece": "queen",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gicowd-0342",
+      "day": 342,
+      "fen": "8/8/8/1r6/8/5q1k/K7/8 b - - 0 1",
+      "sideToMove": "black",
+      "goal": "mate_in_1",
+      "solutionUci": [
+        "f3a8"
+      ],
+      "solutionSan": [
+        "Qa8#"
+      ],
+      "theme": "mate-in-one",
+      "material": "QR",
+      "attackingPiece": "queen",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gicowd-0343",
+      "day": 343,
+      "fen": "8/3R4/1k6/3Q4/2K5/8/8/8 w - - 0 1",
+      "sideToMove": "white",
+      "goal": "mate_in_1",
+      "solutionUci": [
+        "d5b5"
+      ],
+      "solutionSan": [
+        "Qb5#"
+      ],
+      "theme": "mate-in-one",
+      "material": "QR",
+      "attackingPiece": "queen",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gicowd-0344",
+      "day": 344,
+      "fen": "8/8/8/8/8/5kq1/8/7K b - - 0 1",
+      "sideToMove": "black",
+      "goal": "mate_in_1",
+      "solutionUci": [
+        "g3g2"
+      ],
+      "solutionSan": [
+        "Qg2#"
+      ],
+      "theme": "mate-in-one",
+      "material": "Q",
+      "attackingPiece": "queen",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gicowd-0345",
+      "day": 345,
+      "fen": "8/7k/8/6R1/8/8/1R6/4K3 w - - 0 1",
+      "sideToMove": "white",
+      "goal": "mate_in_1",
+      "solutionUci": [
+        "b2h2"
+      ],
+      "solutionSan": [
+        "Rh2#"
+      ],
+      "theme": "mate-in-one",
+      "material": "RR",
+      "attackingPiece": "rook",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gicowd-0346",
+      "day": 346,
+      "fen": "2K5/6q1/7r/8/8/8/6k1/8 b - - 0 1",
+      "sideToMove": "black",
+      "goal": "mate_in_1",
+      "solutionUci": [
+        "h6h8"
+      ],
+      "solutionSan": [
+        "Rh8#"
+      ],
+      "theme": "mate-in-one",
+      "material": "QR",
+      "attackingPiece": "rook",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gicowd-0347",
+      "day": 347,
+      "fen": "7k/8/7K/8/8/8/2R5/8 w - - 0 1",
+      "sideToMove": "white",
+      "goal": "mate_in_1",
+      "solutionUci": [
+        "c2c8"
+      ],
+      "solutionSan": [
+        "Rc8#"
+      ],
+      "theme": "mate-in-one",
+      "material": "R",
+      "attackingPiece": "rook",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gicowd-0348",
+      "day": 348,
+      "fen": "8/8/3q4/8/8/k7/8/1K6 b - - 0 1",
+      "sideToMove": "black",
+      "goal": "mate_in_1",
+      "solutionUci": [
+        "d6d1"
+      ],
+      "solutionSan": [
+        "Qd1#"
+      ],
+      "theme": "mate-in-one",
+      "material": "Q",
+      "attackingPiece": "queen",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gicowd-0349",
+      "day": 349,
+      "fen": "k7/3R3K/8/8/8/8/8/4Q3 w - - 0 1",
+      "sideToMove": "white",
+      "goal": "mate_in_1",
+      "solutionUci": [
+        "e1e8"
+      ],
+      "solutionSan": [
+        "Qe8#"
+      ],
+      "theme": "mate-in-one",
+      "material": "QR",
+      "attackingPiece": "queen",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gicowd-0350",
+      "day": 350,
+      "fen": "3K4/6q1/4k3/8/8/8/8/8 b - - 0 1",
+      "sideToMove": "black",
+      "goal": "mate_in_1",
+      "solutionUci": [
+        "g7d7"
+      ],
+      "solutionSan": [
+        "Qd7#"
+      ],
+      "theme": "mate-in-one",
+      "material": "Q",
+      "attackingPiece": "queen",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gicowd-0351",
+      "day": 351,
+      "fen": "2k5/8/1QK5/8/8/8/8/8 w - - 0 1",
+      "sideToMove": "white",
+      "goal": "mate_in_1",
+      "solutionUci": [
+        "b6c7"
+      ],
+      "solutionSan": [
+        "Qc7#"
+      ],
+      "theme": "mate-in-one",
+      "material": "Q",
+      "attackingPiece": "queen",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gicowd-0352",
+      "day": 352,
+      "fen": "8/7q/8/8/2kb4/K7/8/8 b - - 0 1",
+      "sideToMove": "black",
+      "goal": "mate_in_1",
+      "solutionUci": [
+        "h7a7"
+      ],
+      "solutionSan": [
+        "Qa7#"
+      ],
+      "theme": "mate-in-one",
+      "material": "QB",
+      "attackingPiece": "queen",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gicowd-0353",
+      "day": 353,
+      "fen": "4Q3/8/8/8/8/1K6/8/2k5 w - - 0 1",
+      "sideToMove": "white",
+      "goal": "mate_in_1",
+      "solutionUci": [
+        "e8e1"
+      ],
+      "solutionSan": [
+        "Qe1#"
+      ],
+      "theme": "mate-in-one",
+      "material": "Q",
+      "attackingPiece": "queen",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gicowd-0354",
+      "day": 354,
+      "fen": "K1k5/8/8/8/8/8/8/6q1 b - - 0 1",
+      "sideToMove": "black",
+      "goal": "mate_in_1",
+      "solutionUci": [
+        "g1a1"
+      ],
+      "solutionSan": [
+        "Qa1#"
+      ],
+      "theme": "mate-in-one",
+      "material": "Q",
+      "attackingPiece": "queen",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gicowd-0355",
+      "day": 355,
+      "fen": "5k2/8/5K2/8/8/8/2Q5/8 w - - 0 1",
+      "sideToMove": "white",
+      "goal": "mate_in_1",
+      "solutionUci": [
+        "c2c8"
+      ],
+      "solutionSan": [
+        "Qc8#"
+      ],
+      "theme": "mate-in-one",
+      "material": "Q",
+      "attackingPiece": "queen",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gicowd-0356",
+      "day": 356,
+      "fen": "8/1k6/7r/8/8/8/r7/4K3 b - - 0 1",
+      "sideToMove": "black",
+      "goal": "mate_in_1",
+      "solutionUci": [
+        "h6h1"
+      ],
+      "solutionSan": [
+        "Rh1#"
+      ],
+      "theme": "mate-in-one",
+      "material": "RR",
+      "attackingPiece": "rook",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gicowd-0357",
+      "day": 357,
+      "fen": "2k5/8/2K5/8/3Q4/8/8/8 w - - 0 1",
+      "sideToMove": "white",
+      "goal": "mate_in_1",
+      "solutionUci": [
+        "d4h8"
+      ],
+      "solutionSan": [
+        "Qh8#"
+      ],
+      "theme": "mate-in-one",
+      "material": "Q",
+      "attackingPiece": "queen",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gicowd-0358",
+      "day": 358,
+      "fen": "K7/5r1k/8/8/8/8/4q3/8 b - - 0 1",
+      "sideToMove": "black",
+      "goal": "mate_in_1",
+      "solutionUci": [
+        "e2e8"
+      ],
+      "solutionSan": [
+        "Qe8#"
+      ],
+      "theme": "mate-in-one",
+      "material": "QR",
+      "attackingPiece": "queen",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gicowd-0359",
+      "day": 359,
+      "fen": "7k/8/7K/8/2R5/8/8/8 w - - 0 1",
+      "sideToMove": "white",
+      "goal": "mate_in_1",
+      "solutionUci": [
+        "c4c8"
+      ],
+      "solutionSan": [
+        "Rc8#"
+      ],
+      "theme": "mate-in-one",
+      "material": "R",
+      "attackingPiece": "rook",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gicowd-0360",
+      "day": 360,
+      "fen": "4bK2/7q/8/8/3k4/8/8/8 b - - 0 1",
+      "sideToMove": "black",
+      "goal": "mate_in_1",
+      "solutionUci": [
+        "h7f7"
+      ],
+      "solutionSan": [
+        "Qf7#"
+      ],
+      "theme": "mate-in-one",
+      "material": "QB",
+      "attackingPiece": "queen",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gicowd-0361",
+      "day": 361,
+      "fen": "8/8/1R6/2k5/8/2K5/6Q1/8 w - - 0 1",
+      "sideToMove": "white",
+      "goal": "mate_in_1",
+      "solutionUci": [
+        "g2c6"
+      ],
+      "solutionSan": [
+        "Qc6#"
+      ],
+      "theme": "mate-in-one",
+      "material": "QR",
+      "attackingPiece": "queen",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gicowd-0362",
+      "day": 362,
+      "fen": "K7/2k5/8/6r1/8/8/8/8 b - - 0 1",
+      "sideToMove": "black",
+      "goal": "mate_in_1",
+      "solutionUci": [
+        "g5a5"
+      ],
+      "solutionSan": [
+        "Ra5#"
+      ],
+      "theme": "mate-in-one",
+      "material": "R",
+      "attackingPiece": "rook",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gicowd-0363",
+      "day": 363,
+      "fen": "4K2k/8/8/6R1/8/R7/8/8 w - - 0 1",
+      "sideToMove": "white",
+      "goal": "mate_in_1",
+      "solutionUci": [
+        "a3h3"
+      ],
+      "solutionSan": [
+        "Rh3#"
+      ],
+      "theme": "mate-in-one",
+      "material": "RR",
+      "attackingPiece": "rook",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gicowd-0364",
+      "day": 364,
+      "fen": "8/8/6q1/8/8/8/K1k5/8 b - - 0 1",
+      "sideToMove": "black",
+      "goal": "mate_in_1",
+      "solutionUci": [
+        "g6a6"
+      ],
+      "solutionSan": [
+        "Qa6#"
+      ],
+      "theme": "mate-in-one",
+      "material": "Q",
+      "attackingPiece": "queen",
+      "difficulty": "easy"
+    },
+    {
+      "id": "gicowd-0365",
+      "day": 365,
+      "fen": "7B/8/k1K5/3Q4/8/8/8/8 w - - 0 1",
+      "sideToMove": "white",
+      "goal": "mate_in_1",
+      "solutionUci": [
+        "d5a2"
+      ],
+      "solutionSan": [
+        "Qa2#"
+      ],
+      "theme": "mate-in-one",
+      "material": "QB",
+      "attackingPiece": "queen",
+      "difficulty": "easy"
+    }
+  ]
+}

@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="referrer" content="no-referrer">
+  <meta name="description" content="Ежедневная шахматная задача Gicowd. Мат в один ход.">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; connect-src 'self'; font-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'">
+  <meta name="color-scheme" content="light dark">
+  <title>Gicowd Chess — Daily Puzzle</title>
+  <link rel="icon" type="image/svg+xml" href="../../favicon.svg">
+  <link rel="stylesheet" href="./puzzle.css">
+  <script src="./chess-core.js" defer></script>
+  <script src="./puzzle.js" defer></script>
+</head>
+<body>
+  <div class="ambient" aria-hidden="true"></div>
+  <header class="topbar">
+    <a class="brand" href="../../" aria-label="Gicowd home">gicowd<span>.</span></a>
+    <div class="crumbs"><a href="../../">home</a><span>/</span><span>chess</span><span>/</span><strong>puzzle</strong></div>
+    <button class="icon-button" id="theme-toggle" type="button" aria-label="Переключить тему" title="Тема">◐</button>
+  </header>
+
+  <main class="layout" id="app" aria-busy="true">
+    <section class="board-column" aria-label="Шахматная задача">
+      <div class="section-top">
+        <div>
+          <div class="eyebrow" id="puzzle-kind">DAILY CHALLENGE</div>
+          <h1>Daily puzzle<span class="period">.</span></h1>
+        </div>
+        <div class="puzzle-number" id="puzzle-number">— / 365</div>
+      </div>
+      <div class="board-frame"><div class="board" id="board" role="group" aria-label="Шахматная доска"></div></div>
+      <div class="board-bottom">
+        <span class="turn-indicator"><i id="turn-dot" class="turn-dot"></i><span id="turn-label">Загрузка позиции…</span></span>
+        <span class="board-help">Перетащи фигуру или выбери её и нажми клетку назначения</span>
+      </div>
+    </section>
+
+    <aside class="side-column">
+      <div class="task-meta">
+        <div class="eyebrow" id="date-label">TODAY</div>
+        <h2>Мат в один ход</h2>
+        <p class="task-description">Найди ход, который сразу ставит мат.</p>
+      </div>
+      <div class="status-line" id="status" role="status" aria-live="polite">Загружаем задачу…</div>
+      <div class="actions">
+        <button class="button button-primary" id="hint-button" type="button" disabled>Подсказка</button>
+        <button class="button" id="solution-button" type="button" disabled>Показать решение</button>
+        <button class="button button-next" id="next-button" type="button" disabled>Следующая задача <span aria-hidden="true">→</span></button>
+        <button class="button button-today" id="today-button" type="button" hidden>Вернуться к задаче дня</button>
+      </div>
+      <div class="stats">
+        <div class="stat"><span class="stat-value" id="solved-count">0</span><span class="stat-label">решено</span></div>
+        <div class="stat"><span class="stat-value" id="streak-count">0</span><span class="stat-label">дней подряд</span></div>
+        <div class="stat"><span class="stat-value">365</span><span class="stat-label">в коллекции</span></div>
+      </div>
+      <progress class="progress-track" id="progress-fill" max="365" value="0" aria-label="Прогресс коллекции"></progress>
+      <div class="progress-caption"><span>Твоя коллекция</span><span id="progress-caption">0 из 365</span></div>
+      <div class="hint-panel" id="hint-panel" hidden><span class="eyebrow">HINT</span><p id="hint-text"></p></div>
+      <div class="result-panel" id="result-panel" hidden>
+        <span class="result-mark" id="result-mark">✓</span>
+        <div><strong id="result-title">Мат!</strong><p id="result-detail">Отличный ход.</p></div>
+      </div>
+      <div class="microcopy">Без аккаунта. Прогресс хранится только в этом браузере.</div>
+    </aside>
+  </main>
+  <footer class="footer"><span>GICOWD / CHESS</span><span>365 small chess moments.</span></footer>
+</body>
+</html>

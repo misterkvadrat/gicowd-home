@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Gicowd — a little bit of everything: discoveries, games and useful tools.">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; connect-src 'none'; base-uri 'self'; form-action 'none'; object-src 'none'">
+<meta name="color-scheme" content="light dark">
+<title>Gicowd — A little bit of everything</title>
+<link rel="icon" type="image/svg+xml" href="./favicon.svg">
+<link rel="stylesheet" href="./home.css?v=2">
+<script defer src="./ambient.js?v=2"></script>
+<script defer src="./home.js?v=2"></script>
+</head>
+<body>
+<div class="ambient" aria-hidden="true"><div id="field"><div class="glow"></div></div></div>
+<header class="topbar">
+  <a class="brand" href="./" aria-current="page">gicowd<span>.</span></a>
+  <span class="tagline" data-ru="понемногу всего интересного" data-en="a little bit of everything">понемногу всего интересного</span>
+  <button id="lang" type="button" aria-label="Switch language">EN</button>
+</header>
+<main>
+  <section class="panel" aria-labelledby="title">
+    <div class="hero">
+      <img class="logo" src="./favicon.svg" alt="" width="104" height="104">
+      <div><div class="eyebrow" data-ru="МАЛЕНЬКИЙ ПОРТАЛ В БОЛЬШОЙ ИНТЕРНЕТ" data-en="A SMALL PORTAL TO THE BIG INTERNET">МАЛЕНЬКИЙ ПОРТАЛ В БОЛЬШОЙ ИНТЕРНЕТ</div><h1 id="title">gicowd<span>.</span></h1><p data-ru="Открывай новое. Играй. Пользуйся полезным." data-en="Discover something new. Play. Use useful things.">Открывай новое. Играй. Пользуйся полезным.</p></div>
+    </div>
+    <a class="daily-feature" href="./chess/puzzle/">
+      <div class="daily-copy"><span class="eyebrow" data-ru="СЕГОДНЯШНЯЯ ЗАДАЧА" data-en="TODAY'S CHALLENGE">СЕГОДНЯШНЯЯ ЗАДАЧА</span><b data-ru="Шахматная разминка" data-en="A little chess warm-up">Шахматная разминка</b><small data-ru="365 простых задач · мат в один ход" data-en="365 casual puzzles · mate in one">365 простых задач · мат в один ход</small></div>
+      <span class="daily-cta" data-ru="Решить" data-en="Solve">Решить</span>
+      <span class="daily-arrow" aria-hidden="true">↗</span>
+    </a>
+    <nav class="projects" aria-label="Gicowd sections">
+      <a class="project" href="./chess/puzzle/">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 20h10M10 17h6l-1-4 3-3-2-3-4 1-2-4-3 2 1 4-3 3 3 2z"/></svg>
+        <span><b>Chess</b><small data-ru="Задача дня и шахматная разминка" data-en="Daily puzzle and chess warm-up">Задача дня и шахматная разминка</small><small class="domain">gicowd / chess</small></span><span class="arrow" aria-hidden="true">↗</span>
+      </a>
+      <a class="project" href="https://tools.gicowd.cyou/">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 3h7v7H3zM14 3h7v7h-7zM3 14h7v7H3zM14 14h7v7h-7z"/></svg>
+        <span><b>Tools</b><small data-ru="Бесплатные веб-инструменты" data-en="Free web utilities">Бесплатные веб-инструменты</small><small class="domain">tools.gicowd.cyou</small></span><span class="arrow" aria-hidden="true">↗</span>
+      </a>
+      <div class="project upcoming">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v14H4zM8 9h8M8 13h5"/></svg>
+        <span><b>Discover</b><small data-ru="Музыка, статьи, игры и открытия дня" data-en="Music, articles, games and daily discoveries">Музыка, статьи, игры и открытия дня</small></span><span class="status" data-ru="Скоро" data-en="Soon">Скоро</span>
+      </div>
+      <div class="project upcoming">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v14H4zM4 9h16M8 5v4"/></svg>
+        <span><b>Feed</b><small data-ru="Подборка каналов и интересных публикаций" data-en="Curated channels and interesting posts">Подборка каналов и интересных публикаций</small></span><span class="status" data-ru="Скоро" data-en="Soon">Скоро</span>
+      </div>
+    </nav>
+    <footer>
+      <a href="https://buymeacoffee.gicowd.cyou/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 8h13v5a6.5 6.5 0 0 1-13 0V8Zm13 1h2a3 3 0 0 1 0 6h-2M3 21h16M8 3v2m5-2v2"/></svg>Buy me a coffee <span aria-hidden="true">↗</span></a>
+      <a href="https://github.com/misterkvadrat/gicowd-home">GitHub <span aria-hidden="true">↗</span></a>
+    </footer>
+  </section>
+</main>
+</body>
+</html>
