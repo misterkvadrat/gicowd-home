@@ -2,7 +2,7 @@
 const $=id=>document.getElementById(id);
 const PIECE_TYPES={K:'king',Q:'queen',R:'rook',B:'bishop',N:'knight',P:'pawn',k:'king',q:'queen',r:'rook',b:'bishop',n:'knight',p:'pawn'};
 const PIECE_NAMES={K:'белый король',Q:'белый ферзь',R:'белая ладья',B:'белый слон',N:'белый конь',P:'белая пешка',k:'чёрный король',q:'чёрный ферзь',r:'чёрная ладья',b:'чёрный слон',n:'чёрный конь',p:'чёрная пешка'};
-const CHANNELS={top:'Top rated',bullet:'Bullet',blitz:'Blitz',rapid:'Rapid',classical:'Classical'};
+const CHANNELS=new Set(['top','bullet','blitz','rapid','classical']);
 const FILES='abcdefgh';
 const select=$('channel'),boardHost=$('board');
 let controller=null,reconnectTimer=null,requestId=0,currentGame=null,currentChannel='blitz';
@@ -109,8 +109,6 @@ function renderClocks(){
 function setConnection(message,state){
  $('connection-status').textContent=message;
  $('connection-dot').className='connection-dot'+(state?' '+state:'');
- $('live-dot').className='live-dot'+(state==='live'?' is-live':'');
- $('live-label').textContent=state==='live'?'LIVE':state==='error'?'OFFLINE':'CONNECTING';
 }
 function clearGame(){
  currentGame=null;renderBoard();renderPlayers();
@@ -152,7 +150,7 @@ function scheduleReconnect(id,delay){
 async function startFeed(){
  if(controller)controller.abort();
  clearTimeout(reconnectTimer);
- const id=++requestId,channel=select.value in CHANNELS?select.value:'top';
+ const id=++requestId,channel=CHANNELS.has(select.value)?select.value:'top';
  currentChannel=channel;
  $('open-lichess').href=channel==='top'?'https://lichess.org/tv':'https://lichess.org/tv/'+channel;
  clearGame();setConnection('Подключаемся к Lichess…','');
