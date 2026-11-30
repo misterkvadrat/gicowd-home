@@ -250,19 +250,8 @@
       try { localStorage.setItem('gicowd.theme', next); } catch (_) {}
     });
   }
-  function initAmbient() {
-    let frame = 0;
-    document.addEventListener('pointermove', event => {
-      if (event.pointerType && event.pointerType !== 'mouse') return;
-      if (frame) cancelAnimationFrame(frame);
-      frame = requestAnimationFrame(() => {
-        document.documentElement.style.setProperty('--pointer-x', event.clientX + 'px');
-        document.documentElement.style.setProperty('--pointer-y', event.clientY + 'px'); frame = 0;
-      });
-    }, { passive: true });
-  }
   async function init() {
-    initTheme(); initAmbient();
+    initTheme();
     $('hint-button').addEventListener('click', showHint);
     $('solution-button').addEventListener('click', showSolution);
     $('next-button').addEventListener('click', goNext);
