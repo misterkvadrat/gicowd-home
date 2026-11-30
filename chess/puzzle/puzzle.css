@@ -194,3 +194,6 @@ h1,h2{color:#17223b}
  .layout{width:calc(100% - 24px);padding:5px 0}
  .board-frame{padding:6px}
 }
+
+@media(max-width:900px){.board-frame{width:min(100%,42dvh);max-width:none}}
+@media(max-height:720px) and (max-width:900px){.board-frame{width:min(100%,40dvh)}}
