@@ -9,13 +9,13 @@
   <meta name="color-scheme" content="light dark">
   <title>Gicowd Chess — Daily Puzzle</title>
   <link rel="icon" type="image/svg+xml" href="../../favicon.svg">
-  <link rel="stylesheet" href="./puzzle.css?v=7">
+  <link rel="stylesheet" href="./puzzle.css?v=8">
   <link rel="stylesheet" href="../pieces.css?v=1">
   <link rel="stylesheet" href="../../themes.css?v=1">
   <script defer src="../../ambient.js?v=2"></script>
     <script defer src="../../gradient-theme.js?v=1"></script>
   <script defer src="./chess-core.js"></script>
-  <script defer src="./puzzle.js?v=3"></script>
+  <script defer src="./puzzle.js?v=4"></script>
 </head>
 <body>
   <div class="ambient" aria-hidden="true"><div id="field"><div class="glow"></div></div></div>
@@ -33,10 +33,9 @@
         <div class="puzzle-number" id="puzzle-number">— / 365</div>
       </div>
       <div class="board-frame"><div class="board" id="board" role="group" aria-label="Шахматная доска"></div></div>
-      <div class="board-bottom"><span class="turn-indicator"><i id="turn-dot" class="turn-dot"></i><span id="turn-label">Загрузка позиции…</span></span></div>
     </section>
     <aside class="side-column">
-      <div class="task-meta"><div class="eyebrow" id="date-label">TODAY</div><h2>Мат в один ход</h2></div>
+      <div class="task-meta"><h2>Мат в один ход</h2></div>
       <div class="status-line" id="status" role="status" aria-live="polite">Загружаем задачу…</div>
       <div class="actions">
         <button class="button button-primary" id="hint-button" type="button" disabled>Подсказка</button>
