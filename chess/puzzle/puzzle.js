@@ -240,17 +240,7 @@
   }
   function goNext() { loadPuzzle(puzzleIndex + 1, false); }
   function goToday() { loadPuzzle(dailyIndex, true); }
-  function initTheme() {
-    const root = document.documentElement;
-    try { const saved = localStorage.getItem('gicowd.theme'); if (saved === 'dark' || saved === 'light') root.dataset.theme = saved; } catch (_) {}
-    $('theme-toggle').addEventListener('click', () => {
-      const current = root.dataset.theme || (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
-      const next = current === 'dark' ? 'light' : 'dark'; root.dataset.theme = next;
-      try { localStorage.setItem('gicowd.theme', next); } catch (_) {}
-    });
-  }
   async function init() {
-    initTheme();
     $('hint-button').addEventListener('click', showHint);
     $('solution-button').addEventListener('click', showSolution);
     $('next-button').addEventListener('click', goNext);
