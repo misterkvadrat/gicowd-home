@@ -52,8 +52,8 @@ h1{margin:0;color:#17223b;font-size:clamp(28px,3.5vw,42px);line-height:1.02;lett
  .topbar,.layout{width:calc(100% - 28px)}.topbar{height:52px}
  .layout{grid-template-columns:minmax(0,1fr);grid-template-rows:minmax(0,1fr) auto;gap:8px;padding:7px 0}
  .board-column{gap:5px}h1{font-size:23px}.live-badge{padding:5px 7px;font-size:10px}
- .board-frame{width:min(100%,42dvh,calc(100dvh - 330px));max-width:none}
- .player-card{width:min(100%,42dvh,calc(100dvh - 330px));min-height:30px;padding:3px 8px}
+ .board-frame{width:min(100%,42dvh);max-width:none}
+ .player-card{width:min(100%,42dvh);min-height:30px;padding:3px 8px}
  .player-name{font-size:10px}.player-rating{font-size:9px}.clock{font-size:11px;padding:4px 6px}
  .side-column{display:grid;grid-template-columns:minmax(0,1fr) minmax(130px,.75fr);grid-template-rows:auto auto;gap:6px;align-items:center;overflow:hidden}
  .channel-control{grid-column:2;grid-row:1}.channel-control select{padding:7px 8px;font-size:11px}
@@ -65,7 +65,7 @@ h1{margin:0;color:#17223b;font-size:clamp(28px,3.5vw,42px);line-height:1.02;lett
  .topbar,.layout{width:calc(100% - 20px)}.topbar{height:48px}
  .crumbs{gap:8px;font-size:16px}.crumbs span{font-size:16px}.brand{font-size:18px}
  .layout{gap:5px;padding-block:5px}
- .board-frame,.player-card{width:min(100%,40dvh,calc(100dvh - 320px))}
+ .board-frame,.player-card{width:min(100%,40dvh)}
  .board-frame{padding:7px}.player-card{min-height:27px}
  .player-name{font-size:9px}.player-rating{font-size:8px}.clock{font-size:10px}
  .side-column{gap:5px}.square .coord{font-size:7px}
