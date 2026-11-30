@@ -154,7 +154,6 @@ async function startFeed(){
  clearTimeout(reconnectTimer);
  const id=++requestId,channel=select.value in CHANNELS?select.value:'top';
  currentChannel=channel;
- $('channel-title').textContent=CHANNELS[channel];
  $('open-lichess').href=channel==='top'?'https://lichess.org/tv':'https://lichess.org/tv/'+channel;
  clearGame();setConnection('Подключаемся к Lichess…','');
  controller=new AbortController();
