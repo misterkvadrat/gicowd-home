@@ -9,15 +9,17 @@
 <meta name="color-scheme" content="light dark">
 <title>Gicowd — A little bit of everything</title>
 <link rel="icon" type="image/svg+xml" href="./favicon.svg">
-<link rel="stylesheet" href="./home.css?v=8">
+<link rel="stylesheet" href="./home.css?v=9">
+<link rel="stylesheet" href="./themes.css?v=1">
 <script defer src="./ambient.js?v=2"></script>
 <script defer src="./home.js?v=2"></script>
+<script defer src="./gradient-theme.js?v=1"></script>
 </head>
 <body>
 <div class="ambient" aria-hidden="true"><div id="field"><div class="glow"></div></div></div>
 <header class="topbar">
   <a class="brand" href="./" aria-current="page">gicowd</a>
-  <button id="lang" type="button" aria-label="Switch language">EN</button>
+  <div class="topbar-tools"><select class="gradient-select" id="gradient-theme" aria-label="Цвет градиента"><option value="violet">Violet</option><option value="sunset">Sunset</option><option value="ocean">Ocean</option><option value="aurora">Aurora</option></select><button id="lang" type="button" aria-label="Switch language">EN</button></div>
 </header>
 <main>
   <section class="panel" aria-labelledby="title">
