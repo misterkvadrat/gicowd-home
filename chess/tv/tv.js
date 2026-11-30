@@ -1,6 +1,6 @@
 (()=>{'use strict';
 const $=id=>document.getElementById(id);
-const PIECES={K:'♔',Q:'♕',R:'♖',B:'♗',N:'♘',P:'♙',k:'♚',q:'♛',r:'♜',b:'♝',n:'♞',p:'♟'};
+const PIECE_TYPES={K:'king',Q:'queen',R:'rook',B:'bishop',N:'knight',P:'pawn',k:'king',q:'queen',r:'rook',b:'bishop',n:'knight',p:'pawn'};
 const PIECE_NAMES={K:'белый король',Q:'белый ферзь',R:'белая ладья',B:'белый слон',N:'белый конь',P:'белая пешка',k:'чёрный король',q:'чёрный ферзь',r:'чёрная ладья',b:'чёрный слон',n:'чёрный конь',p:'чёрная пешка'};
 const CHANNELS={top:'Top rated',bullet:'Bullet',blitz:'Blitz',rapid:'Rapid',classical:'Classical'};
 const FILES='abcdefgh';
@@ -14,7 +14,7 @@ function parseFen(fen){
   let file=0;
   for(const char of row){
    if(/[1-8]/.test(char)){file+=Number(char);continue;}
-   if(!PIECES[char]||file>7)continue;
+   if(!PIECE_TYPES[char]||file>7)continue;
    board[(7-rowIndex)*8+file]=char;file++;
   }
   if(file!==8)throw new Error('Invalid FEN rank');
@@ -51,8 +51,8 @@ function renderBoard(){
   if(index===to)square.classList.add('last-to');
   if(piece){
    const glyph=document.createElement('span');
-   glyph.className='piece '+(piece===piece.toUpperCase()?'white':'black');
-   glyph.textContent=PIECES[piece];glyph.setAttribute('aria-hidden','true');square.append(glyph);
+   glyph.className='piece '+PIECE_TYPES[piece]+' '+(piece===piece.toUpperCase()?'white':'black');
+   glyph.setAttribute('aria-hidden','true');square.append(glyph);
   }
   if(file===(orientation==='black'?7:0)){
    const coord=document.createElement('span');coord.className='coord rank';coord.textContent=String(rank+1);square.append(coord);
