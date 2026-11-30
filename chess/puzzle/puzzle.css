@@ -136,4 +136,27 @@ h2{margin:7px 0 5px;font-size:clamp(21px,2.5vw,28px);letter-spacing:-.035em;line
  .stat-value{font-size:15px}
  .progress-caption{display:none}
 }
+@media(max-width:900px) and (orientation:landscape){
+ body{grid-template-rows:48px minmax(0,1fr)}
+ .topbar{height:48px;width:calc(100% - 24px)}
+ .layout{width:calc(100% - 24px);grid-template-columns:minmax(0,1fr) minmax(220px,.82fr);grid-template-rows:minmax(0,1fr);gap:14px;padding:5px 0}
+ .board-column{gap:5px}
+ .section-top h1{font-size:21px}
+ .board-frame{width:min(100%,calc(100dvh - 100px),48vw);max-width:none}
+ .board-help{display:none}
+ .side-column{display:flex;justify-content:center;gap:0}
+ .task-meta{padding-bottom:7px}
+ h2{font-size:17px;margin:3px 0}
+ .task-description{font-size:10px}
+ .status-line{min-height:29px;font-size:11px}
+ .actions{gap:5px;padding:5px 0}
+ .button{min-height:30px;padding:5px 7px;font-size:10px}
+ .stat{padding-block:4px}
+ .stat-value{font-size:15px}
+ .stat-label{font-size:9px}
+ .progress-track{margin-top:6px}
+ .progress-caption{display:none}
+ .microcopy{display:none}
+ .hint-panel,.result-panel{margin-top:5px;padding:6px 8px}
+}
 @media(prefers-reduced-motion:reduce){.glow{animation:none}#field{transform:none!important}*,*::before,*::after{scroll-behavior:auto!important;transition-duration:.01ms!important;animation-duration:.01ms!important}}
