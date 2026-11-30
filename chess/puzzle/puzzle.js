@@ -2,10 +2,10 @@
   'use strict';
   const $ = id => document.getElementById(id);
   const PIECES = {
-    K: ['king', 'король'], Q: ['queen', 'ферзь'], R: ['rook', 'ладья'], B: ['bishop', 'слон'], N: ['knight', 'конь'],
-    k: ['king', 'король'], q: ['queen', 'ферзь'], r: ['rook', 'ладья'], b: ['bishop', 'слон'], n: ['knight', 'конь']
+    K: ['king', 'король'], Q: ['queen', 'ферзь'], R: ['rook', 'ладья'], B: ['bishop', 'слон'], N: ['knight', 'конь'], P: ['pawn', 'пешка'],
+    k: ['king', 'король'], q: ['queen', 'ферзь'], r: ['rook', 'ладья'], b: ['bishop', 'слон'], n: ['knight', 'конь'], p: ['pawn', 'пешка']
   };
-  const PIECE_NAMES = { king: 'королём', queen: 'ферзём', rook: 'ладьёй', bishop: 'слоном', knight: 'конём' };
+  const PIECE_NAMES = { king: 'королём', queen: 'ферзём', rook: 'ладьёй', bishop: 'слоном', knight: 'конём', pawn: 'пешкой' };
   const STORAGE_KEY = 'gicowd.chess.daily.v1';
   const core = window.GicowdChess;
   let puzzles = [], puzzle = null, puzzleIndex = 0, dailyIndex = 0;
@@ -42,9 +42,6 @@
     const today = utcDateKey(), yesterday = utcDateKey(new Date(Date.now() - 86400000));
     return progress.lastDailyDate === today || progress.lastDailyDate === yesterday ? progress.streak : 0;
   }
-  function formatDate() {
-    return new Intl.DateTimeFormat('ru-RU', { day: 'numeric', month: 'long', timeZone: 'UTC' }).format(new Date());
-  }
   function updateStats() {
     const count = new Set(progress.solvedIds).size;
     $('solved-count').textContent = count;
@@ -53,10 +50,6 @@
     $('progress-caption').textContent = count + ' из ' + puzzles.length;
   }
   function setStatus(text) { $('status').textContent = text; }
-  function setTurnLabel() {
-    $('turn-label').textContent = solved || revealed ? 'Позиция завершена' : 'Ход ' + (turn === 'w' ? 'белых' : 'чёрных');
-    $('turn-dot').className = 'turn-dot ' + (turn === 'w' ? 'white' : 'black');
-  }
   function displaySquares() {
     const result = [];
     for (let row = 0; row < 8; row++) for (let col = 0; col < 8; col++) {
@@ -131,7 +124,6 @@
       });
       host.append(square);
     }
-    setTurnLabel();
   }
   function handleSquareClick(index) {
     if (suppressClick || solved || revealed || resetTimer !== null) return;
@@ -206,8 +198,6 @@
     selectedSquare = null; legalTargets = []; lastMove = null;
     solved = false; revealed = false; hintUsed = false;
     $('puzzle-number').textContent = (puzzleIndex + 1) + ' / ' + puzzles.length;
-    $('puzzle-kind').textContent = isDaily ? 'DAILY CHALLENGE' : 'PRACTICE';
-    $('date-label').textContent = isDaily ? formatDate().toUpperCase() : 'PRACTICE · #' + (puzzleIndex + 1);
     $('hint-panel').hidden = true; $('result-panel').hidden = true; $('hint-text').textContent = '';
     if (isDaily && progress.dailySolvedDates.includes(utcDateKey())) {
       const from = core.squareToIndex(puzzle.solutionUci[0].slice(0, 2));
@@ -257,7 +247,7 @@
     } catch (error) {
       console.error(error);
       $('status').textContent = 'Не удалось загрузить задачи. Проверь, что папка /chess/data/ загружена вместе со страницей.';
-      $('turn-label').textContent = 'Нет данных'; $('app').setAttribute('aria-busy', 'false');
+      $('app').setAttribute('aria-busy', 'false');
     }
   }
   init();
