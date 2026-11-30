@@ -102,3 +102,7 @@ body.paused .glow{animation-play-state:paused}
  footer{padding-block:5px}
 }
 @media(prefers-reduced-motion:reduce){.glow{animation:none}#field{transform:none!important}*{scroll-behavior:auto!important;transition-duration:.01ms!important;animation-duration:.01ms!important}}
+/* Keep the interface paper-white on every gradient preset. */
+:root{color-scheme:light;--paper:#f8faffef;--ink:#192238;--muted:#26334a;--line:#c8d0e0;--next:#e8edf8;--shadow:#28354f1c}
+.topbar{width:min(760px,100%);padding:8px 12px;background:#f8faff;border:1px solid #c8d0e0;box-shadow:0 8px 26px rgba(25,35,55,.06)}
+.topbar .brand{color:#192238}
