@@ -5,25 +5,27 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="referrer" content="no-referrer">
   <meta name="description" content="Ежедневная шахматная задача Gicowd. Мат в один ход.">
-  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; connect-src 'self'; font-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'self'; font-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'">
   <meta name="color-scheme" content="light dark">
   <title>Gicowd Chess — Daily Puzzle</title>
   <link rel="icon" type="image/svg+xml" href="../../favicon.svg">
-  <link rel="stylesheet" href="./puzzle.css?v=2">
-  <script src="./chess-core.js" defer></script>
-  <script src="./puzzle.js?v=2" defer></script>
+  <link rel="stylesheet" href="./puzzle.css?v=3">
+  <script defer src="../../ambient.js?v=2"></script>
+  <script defer src="./chess-core.js"></script>
+  <script defer src="./puzzle.js?v=2"></script>
 </head>
 <body>
-  <div class="ambient" aria-hidden="true"></div>
+  <div class="ambient" aria-hidden="true"><div id="field"><div class="glow"></div></div></div>
   <header class="topbar">
-    <a class="brand" href="../../" aria-label="Gicowd home">gicowd<span>.</span></a>
-    <div class="crumbs"><a href="../../">home</a><span>/</span><a href="../">chess</a><span>/</span><strong>puzzle</strong></div>
+    <nav class="crumbs" aria-label="Breadcrumb">
+      <a class="brand" href="../../">gicowd</a><span>/</span><a href="../">chess</a><span>/</span><strong aria-current="page">puzzle</strong>
+    </nav>
     <button class="icon-button" id="theme-toggle" type="button" aria-label="Переключить тему" title="Тема">◐</button>
   </header>
   <main class="layout" id="app" aria-busy="true">
     <section class="board-column" aria-label="Шахматная задача">
       <div class="section-top">
-        <div><div class="eyebrow" id="puzzle-kind">DAILY CHALLENGE</div><h1>Daily puzzle<span class="period">.</span></h1></div>
+        <div><div class="eyebrow" id="puzzle-kind">DAILY CHALLENGE</div><h1>Daily puzzle</h1></div>
         <div class="puzzle-number" id="puzzle-number">— / 365</div>
       </div>
       <div class="board-frame"><div class="board" id="board" role="group" aria-label="Шахматная доска"></div></div>
@@ -46,6 +48,5 @@
       <div class="microcopy">Без аккаунта. Прогресс хранится только в этом браузере.</div>
     </aside>
   </main>
-  <footer class="footer"><span>GICOWD / CHESS</span><span>365 small chess moments.</span></footer>
 </body>
 </html>
