@@ -9,18 +9,22 @@
   <meta name="color-scheme" content="light dark">
   <title>Gicowd Chess — Daily Puzzle</title>
   <link rel="icon" type="image/svg+xml" href="../../favicon.svg">
-  <link rel="stylesheet" href="./puzzle.css?v=5">
+  <link rel="stylesheet" href="./puzzle.css?v=6">
+  <link rel="stylesheet" href="../pieces.css?v=1">
+  <link rel="stylesheet" href="../../themes.css?v=1">
   <script defer src="../../ambient.js?v=2"></script>
+  <script defer src="../../gradient-theme.js?v=1"></script>
   <script defer src="./chess-core.js"></script>
   <script defer src="./puzzle.js?v=2"></script>
 </head>
 <body>
   <div class="ambient" aria-hidden="true"><div id="field"><div class="glow"></div></div></div>
+  <div class="page-shell">
   <header class="topbar">
     <nav class="crumbs" aria-label="Breadcrumb">
       <a class="brand" href="../../">gicowd</a><span>/</span><a href="../">chess</a><span>/</span><strong aria-current="page">puzzle</strong>
     </nav>
-    <button class="icon-button" id="theme-toggle" type="button" aria-label="Переключить тему" title="Тема">◐</button>
+    <select class="gradient-select" id="gradient-theme" aria-label="Цвет градиента"><option value="violet">Violet</option><option value="sunset">Sunset</option><option value="ocean">Ocean</option><option value="aurora">Aurora</option></select>
   </header>
   <main class="layout" id="app" aria-busy="true">
     <section class="board-column" aria-label="Шахматная задача">
@@ -29,10 +33,10 @@
         <div class="puzzle-number" id="puzzle-number">— / 365</div>
       </div>
       <div class="board-frame"><div class="board" id="board" role="group" aria-label="Шахматная доска"></div></div>
-      <div class="board-bottom"><span class="turn-indicator"><i id="turn-dot" class="turn-dot"></i><span id="turn-label">Загрузка позиции…</span></span><span class="board-help">Перетащи фигуру или выбери её и нажми клетку назначения</span></div>
+      <div class="board-bottom"><span class="turn-indicator"><i id="turn-dot" class="turn-dot"></i><span id="turn-label">Загрузка позиции…</span></span></div>
     </section>
     <aside class="side-column">
-      <div class="task-meta"><div class="eyebrow" id="date-label">TODAY</div><h2>Мат в один ход</h2><p class="task-description">Найди ход, который сразу ставит мат.</p></div>
+      <div class="task-meta"><div class="eyebrow" id="date-label">TODAY</div><h2>Мат в один ход</h2></div>
       <div class="status-line" id="status" role="status" aria-live="polite">Загружаем задачу…</div>
       <div class="actions">
         <button class="button button-primary" id="hint-button" type="button" disabled>Подсказка</button>
@@ -45,8 +49,9 @@
       <div class="progress-caption"><span>Твоя коллекция</span><span id="progress-caption">0 из 365</span></div>
       <div class="hint-panel" id="hint-panel" hidden><span class="eyebrow">HINT</span><p id="hint-text"></p></div>
       <div class="result-panel" id="result-panel" hidden><span class="result-mark" id="result-mark">✓</span><div><strong id="result-title">Мат!</strong><p id="result-detail">Отличный ход.</p></div></div>
-      <div class="microcopy">Без аккаунта. Прогресс хранится только в этом браузере.</div>
+
     </aside>
   </main>
+  </div>
 </body>
 </html>
