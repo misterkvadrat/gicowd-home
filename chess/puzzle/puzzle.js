@@ -2,8 +2,8 @@
   'use strict';
   const $ = id => document.getElementById(id);
   const PIECES = {
-    K: ['♔', 'король'], Q: ['♕', 'ферзь'], R: ['♖', 'ладья'], B: ['♗', 'слон'], N: ['♘', 'конь'],
-    k: ['♚', 'король'], q: ['♛', 'ферзь'], r: ['♜', 'ладья'], b: ['♝', 'слон'], n: ['♞', 'конь']
+    K: ['king', 'король'], Q: ['queen', 'ферзь'], R: ['rook', 'ладья'], B: ['bishop', 'слон'], N: ['knight', 'конь'],
+    k: ['king', 'король'], q: ['queen', 'ферзь'], r: ['rook', 'ладья'], b: ['bishop', 'слон'], n: ['knight', 'конь']
   };
   const PIECE_NAMES = { king: 'королём', queen: 'ферзём', rook: 'ладьёй', bishop: 'слоном', knight: 'конём' };
   const STORAGE_KEY = 'gicowd.chess.daily.v1';
@@ -94,8 +94,7 @@
       const piece = board[index];
       if (piece) {
         const span = document.createElement('span');
-        span.className = 'piece ' + (core.colorOf(piece) === 'w' ? 'white' : 'black');
-        span.textContent = PIECES[piece][0];
+        span.className = 'piece ' + PIECES[piece][0] + ' ' + (core.colorOf(piece) === 'w' ? 'white' : 'black');
         span.setAttribute('aria-hidden', 'true');
         square.append(span);
         square.draggable = !solved && !revealed && resetTimer === null && core.colorOf(piece) === turn;
