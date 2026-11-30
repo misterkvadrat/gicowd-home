@@ -3,29 +3,68 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="description" content="Смотри живые шахматные партии на Gicowd Chess TV.">
+<meta name="description" content="Живые шахматные партии Lichess TV в оформлении Gicowd.">
 <meta name="referrer" content="no-referrer">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; frame-src https://lichess.org; connect-src 'self'; base-uri 'self'; form-action 'none'; object-src 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'self' https://lichess.org; base-uri 'self'; form-action 'none'; object-src 'none'">
 <meta name="color-scheme" content="light dark">
 <title>Gicowd Chess — Lichess TV</title>
 <link rel="icon" type="image/svg+xml" href="../../favicon.svg">
-<link rel="stylesheet" href="./tv.css?v=2">
+<link rel="stylesheet" href="./tv.css?v=3">
 <script defer src="../../ambient.js?v=2"></script>
-<script defer src="./tv.js?v=1"></script>
+<script defer src="./tv.js?v=2"></script>
 </head>
 <body>
 <div class="ambient" aria-hidden="true"><div id="field"><div class="glow"></div></div></div>
 <header class="topbar">
-  <nav class="crumbs" aria-label="Breadcrumb"><a class="brand" href="../../">gicowd</a><span>/</span><a href="../">chess</a><span>/</span><strong aria-current="page">tv</strong></nav>
-  <a class="back" href="../">Chess home</a>
+  <nav class="crumbs" aria-label="Breadcrumb">
+    <a class="brand" href="../../">gicowd</a><span>/</span><a href="../">chess</a><span>/</span><strong aria-current="page">tv</strong>
+  </nav>
 </header>
-<main class="wrap">
-  <section class="intro"><div class="eyebrow">LIVE CHESS · LICHESS TV</div><h1>Lichess TV</h1><p>Смотри текущие партии. Выбери контроль времени — трансляция переключится прямо здесь.</p></section>
-  <section class="viewer" aria-label="Lichess TV player">
-    <div class="toolbar"><label for="channel">Канал</label><select id="channel"><option value="top">Top rated</option><option value="bullet">Bullet</option><option value="blitz" selected>Blitz</option><option value="rapid">Rapid</option><option value="classical">Classical</option></select><a id="open-lichess" href="https://lichess.org/tv/blitz" target="_blank" rel="noopener noreferrer">Открыть на Lichess ↗</a></div>
-    <div class="frame-wrap"><iframe id="tv-frame" title="Lichess TV — live chess games" src="https://lichess.org/tv/blitz/frame?theme=blue&amp;bg=system" loading="lazy" referrerpolicy="no-referrer" allowfullscreen></iframe></div>
-    <p class="note">Трансляция предоставляется Lichess и загружается с их сайта. Если встроенный плеер не открылся, воспользуйся ссылкой выше.</p>
+<main class="layout" id="tv-app" aria-busy="true">
+  <section class="board-column" aria-label="Живая шахматная партия">
+    <div class="section-top">
+      <div><div class="eyebrow">LIVE CHESS · LICHESS TV</div><h1>Lichess TV</h1></div>
+      <div class="live-badge"><i class="live-dot" id="live-dot"></i><span id="live-label">Подключение</span></div>
+    </div>
+    <div class="player-card" id="player-top">
+      <span class="player-marker"></span>
+      <span class="player-meta"><b class="player-name">Ожидаем партию</b><small class="player-rating">Lichess TV</small></span>
+      <span class="clock">--:--</span>
+    </div>
+    <div class="board-frame"><div class="board" id="board" role="grid" aria-label="Шахматная доска Lichess TV"></div></div>
+    <div class="player-card" id="player-bottom">
+      <span class="player-marker"></span>
+      <span class="player-meta"><b class="player-name">Ожидаем партию</b><small class="player-rating">Lichess TV</small></span>
+      <span class="clock">--:--</span>
+    </div>
   </section>
+  <aside class="side-column">
+    <div class="task-meta">
+      <div class="eyebrow">ТЕКУЩАЯ ТРАНСЛЯЦИЯ</div>
+      <h2 id="channel-title">Blitz</h2>
+      <p class="task-description">Лучшие текущие партии на Lichess. Позиция и часы обновляются автоматически.</p>
+    </div>
+    <div class="channel-control">
+      <label for="channel">Канал</label>
+      <select id="channel">
+        <option value="top">Top rated</option>
+        <option value="bullet">Bullet</option>
+        <option value="blitz" selected>Blitz</option>
+        <option value="rapid">Rapid</option>
+        <option value="classical">Classical</option>
+      </select>
+    </div>
+    <div class="connection-panel" role="status" aria-live="polite">
+      <i class="connection-dot" id="connection-dot"></i>
+      <span id="connection-status">Подключаемся к Lichess…</span>
+    </div>
+    <div class="game-meta">
+      <span class="eyebrow">ТЕКУЩАЯ ПАРТИЯ</span>
+      <span class="game-id" id="game-id">Ожидаем данные трансляции</span>
+    </div>
+    <a class="external-link" id="open-lichess" href="https://lichess.org/tv/blitz" target="_blank" rel="noopener noreferrer">Открыть на Lichess <span aria-hidden="true">↗</span></a>
+    <p class="microcopy">Партии транслируются Lichess. Доска, фигуры и интерфейс — Gicowd.</p>
+  </aside>
 </main>
 </body>
 </html>
