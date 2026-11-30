@@ -142,7 +142,7 @@ h2{margin:7px 0 5px;font-size:clamp(21px,2.5vw,28px);letter-spacing:-.035em;line
  .layout{width:calc(100% - 24px);grid-template-columns:minmax(0,1fr) minmax(220px,.82fr);grid-template-rows:minmax(0,1fr);gap:14px;padding:5px 0}
  .board-column{gap:5px}
  .section-top h1{font-size:21px}
- .board-frame{width:min(100%,calc(100dvh - 100px),48vw);max-width:none}
+ .board-frame{width:min(100%,calc(100dvh - 130px),48vw);max-width:none}
  .board-help{display:none}
  .side-column{display:flex;justify-content:center;gap:0}
  .task-meta{padding-bottom:7px}
