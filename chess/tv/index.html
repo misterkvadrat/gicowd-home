@@ -9,24 +9,23 @@
 <meta name="color-scheme" content="light dark">
 <title>Gicowd Chess — Lichess TV</title>
 <link rel="icon" type="image/svg+xml" href="../../favicon.svg">
-<link rel="stylesheet" href="./tv.css?v=1">
+<link rel="stylesheet" href="./tv.css?v=2">
+<script defer src="../../ambient.js?v=2"></script>
 <script defer src="./tv.js?v=1"></script>
 </head>
 <body>
-<div class="ambient" aria-hidden="true"></div>
+<div class="ambient" aria-hidden="true"><div id="field"><div class="glow"></div></div></div>
 <header class="topbar">
-  <a class="brand" href="../../">gicowd<span>.</span></a>
-  <nav class="crumbs" aria-label="Breadcrumb"><a href="../../">home</a><span>/</span><a href="../">chess</a><span>/</span><strong>tv</strong></nav>
+  <nav class="crumbs" aria-label="Breadcrumb"><a class="brand" href="../../">gicowd</a><span>/</span><a href="../">chess</a><span>/</span><strong aria-current="page">tv</strong></nav>
   <a class="back" href="../">Chess home</a>
 </header>
 <main class="wrap">
-  <section class="intro"><div class="eyebrow">LIVE CHESS · LICHESS TV</div><h1>Lichess TV<span>.</span></h1><p>Смотри текущие партии. Выбери контроль времени — трансляция переключится прямо здесь.</p></section>
+  <section class="intro"><div class="eyebrow">LIVE CHESS · LICHESS TV</div><h1>Lichess TV</h1><p>Смотри текущие партии. Выбери контроль времени — трансляция переключится прямо здесь.</p></section>
   <section class="viewer" aria-label="Lichess TV player">
     <div class="toolbar"><label for="channel">Канал</label><select id="channel"><option value="top">Top rated</option><option value="bullet">Bullet</option><option value="blitz" selected>Blitz</option><option value="rapid">Rapid</option><option value="classical">Classical</option></select><a id="open-lichess" href="https://lichess.org/tv/blitz" target="_blank" rel="noopener noreferrer">Открыть на Lichess ↗</a></div>
     <div class="frame-wrap"><iframe id="tv-frame" title="Lichess TV — live chess games" src="https://lichess.org/tv/blitz/frame?theme=blue&amp;bg=system" loading="lazy" referrerpolicy="no-referrer" allowfullscreen></iframe></div>
     <p class="note">Трансляция предоставляется Lichess и загружается с их сайта. Если встроенный плеер не открылся, воспользуйся ссылкой выше.</p>
   </section>
 </main>
-<footer class="footer"><span>GICOWD / CHESS / TV</span><span>Live games, powered by Lichess.</span></footer>
 </body>
 </html>
