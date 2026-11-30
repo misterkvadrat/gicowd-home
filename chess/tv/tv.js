@@ -87,7 +87,7 @@ function renderPlayers(){
  const black=currentGame.players.find(p=>p.color==='black')||null;
  const topColor=currentGame.orientation==='black'?'white':'black';
  const top=topColor==='white'?white:black,bottom=topColor==='white'?black:white;
- const topActive=currentGame.turn===topColor,bottomActive=currentGame.turn!==' '&&currentGame.turn===(topColor==='white'?'black':'white');
+ const topActive=currentGame.turn===topColor,bottomActive=currentGame.turn===(topColor==='white'?'black':'white');
  paintPlayer('player-top',top,topColor,topActive);
  paintPlayer('player-bottom',bottom,topColor==='white'?'black':'white',bottomActive);
  renderClocks();
