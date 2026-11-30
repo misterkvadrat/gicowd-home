@@ -77,7 +77,7 @@ function paintPlayer(id,player,color,active,clockText){
  card.className='player-card '+color;
  card.querySelector('.player-marker').className='player-marker '+color;
  card.querySelector('.player-name').textContent=player?playerName(player):'Ожидаем партию';
- card.querySelector('.player-rating').textContent=player?(player.rating?String(player.rating)+' рейтинг':'Lichess player'):'Lichess TV';
+ card.querySelector('.player-rating').textContent=player&&player.rating?String(player.rating):'';
  const clock=card.querySelector('.clock');
  clock.textContent=clockText||'--:--';clock.classList.toggle('running',!!active);
 }
@@ -114,7 +114,6 @@ function setConnection(message,state){
 }
 function clearGame(){
  currentGame=null;renderBoard();renderPlayers();
- $('game-id').textContent='Ожидаем данные трансляции';
  $('open-lichess').href=currentChannel==='top'?'https://lichess.org/tv':'https://lichess.org/tv/'+currentChannel;
 }
 function setFeatured(data){
@@ -126,7 +125,6 @@ function setFeatured(data){
   fen:data.fen,lastMove:'',turn:(data.fen.split(/\s+/)[1]==='b'?'black':'white'),
   wc:Number(white.seconds)||0,bc:Number(black.seconds)||0,clockUpdatedAt:Date.now()
  };
- $('game-id').textContent=currentGame.id?'Game '+currentGame.id:'Live game';
  $('open-lichess').href=currentGame.id?'https://lichess.org/'+encodeURIComponent(currentGame.id):'https://lichess.org/tv/'+currentChannel;
  renderBoard();renderPlayers();setConnection('Трансляция подключена','live');
 }
