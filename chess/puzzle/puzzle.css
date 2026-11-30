@@ -39,9 +39,6 @@ h1{margin:6px 0 0;font-size:clamp(28px,3.6vw,42px);line-height:1.02;letter-spaci
 .square .coord{position:absolute;z-index:3;font:9px/1 ui-monospace,monospace;opacity:.65;pointer-events:none}
 .square .coord.rank{top:4px;left:4px}.square .coord.file{right:4px;bottom:4px}
 .square.light .coord{color:#586272}.square.dark .coord{color:#f4f6fa}
-.board-bottom{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:0 1px;min-height:16px;flex:none}
-.turn-indicator{display:inline-flex;align-items:center;gap:8px;font-size:11px;color:var(--muted);white-space:nowrap}
-.turn-dot{width:8px;height:8px;display:inline-block}.turn-dot.white{background:#f5f5f5;border:1px solid #8b94a3}.turn-dot.black{background:#252a33;border:1px solid #252a33}
 .board-help{color:var(--muted);font-size:10px;text-align:right}
 .side-column{min-width:0;max-height:100%;display:flex;flex-direction:column;justify-content:center;overflow:hidden;padding:0}
 .task-meta{padding-bottom:17px;border-bottom:1px solid var(--line);flex:none}
@@ -170,7 +167,6 @@ body{height:100dvh;min-height:0;display:grid;place-items:center;grid-template-ro
 .board-frame{padding:9px;background:#fff;border:1px solid #d8dee8;box-shadow:0 8px 24px rgba(25,35,55,.08)}
 #puzzle-kind,#date-label,.board-help,.microcopy,.task-description,.hint-panel .eyebrow{display:none!important}
 .puzzle-number,.turn-indicator,.stat-label,.progress-caption,.status-line{color:#17223b}
-.board-bottom{padding:0 2px}
 .task-meta{padding-bottom:14px}
 h1,h2{color:#17223b}
 .hint-panel,.result-panel{background:#edf1fa}
