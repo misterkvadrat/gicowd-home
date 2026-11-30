@@ -10,8 +10,7 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--ink);outline-offset
 .breadcrumbs span{opacity:.72;color:var(--muted);font-size:18px}
 .breadcrumbs strong{color:var(--ink);font-weight:400}
 .breadcrumbs a:hover,.breadcrumbs a:focus-visible{color:inherit;text-decoration:underline;text-underline-offset:4px}
-.breadcrumbs .brand{font-size:21px}
- .breadcrumbs .brand{font-size:18px}
+.breadcrumbs .brand{font-size:18px}
 .brand{display:inline-block;font-weight:800;font-size:23px;letter-spacing:normal;font-kerning:normal;line-height:1;color:var(--ink);white-space:nowrap}
 #lang{font:600 12px system-ui;color:var(--muted);background:var(--paper);border:1px solid var(--line);border-radius:0;cursor:pointer;padding:7px 12px;min-width:40px}
 #lang:hover{color:var(--ink)}
@@ -52,7 +51,8 @@ body.paused .glow{animation-play-state:paused}
 @media(max-width:600px){
  body{padding:9px;gap:8px}
  .topbar{width:100%}
- .brand{font-size:18px}
+ .brand{font-size:21px}
+ .breadcrumbs .brand{font-size:18px}
  .panel{width:100%}
  .hero{gap:13px;padding:17px 16px 14px}
  .logo{width:56px}
